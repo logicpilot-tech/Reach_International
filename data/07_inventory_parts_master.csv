@@ -1,0 +1,134 @@
+PartID,PartName,Category,UnitCost_INR,CurrentStock,ReorderLevel,SafetyStock,Warehouse,LeadTimeDays
+PRT-0001,Hydraulic Hose - Type 1,Hydraulic,16304.03,31,26,16,Mumbai Central WH,13
+PRT-0002,Hydraulic Hose - Type 2,Hydraulic,6500.04,1,22,14,Delhi NCR WH,10
+PRT-0003,Hydraulic Hose - Type 3,Hydraulic,5052.59,45,39,21,Delhi NCR WH,16
+PRT-0004,Hydraulic Hose - Type 4,Hydraulic,9982.94,55,35,17,Pune WH,16
+PRT-0005,Hydraulic Hose - Type 5,Hydraulic,4048.61,12,34,21,Pune WH,14
+PRT-0006,Hydraulic Hose - Type 6,Hydraulic,9878.24,53,25,11,Pune WH,11
+PRT-0007,Hydraulic Pump - Type 1,Hydraulic,17649.34,34,24,11,Ahmedabad WH,21
+PRT-0008,Hydraulic Pump - Type 2,Hydraulic,17469.16,20,8,3,Ahmedabad WH,23
+PRT-0009,Hydraulic Pump - Type 3,Hydraulic,16414.63,8,6,3,Mumbai Central WH,15
+PRT-0010,Hydraulic Pump - Type 4,Hydraulic,7708.75,58,24,13,Ahmedabad WH,19
+PRT-0011,Hydraulic Cylinder Seal Kit - Type 1,Hydraulic,7641.06,16,5,2,Chennai WH,10
+PRT-0012,Hydraulic Cylinder Seal Kit - Type 2,Hydraulic,11239.8,59,39,26,Mumbai Central WH,15
+PRT-0013,Hydraulic Cylinder Seal Kit - Type 3,Hydraulic,14873.69,46,31,19,Mumbai Central WH,18
+PRT-0014,Hydraulic Filter - Type 1,Hydraulic,4775.6,20,12,6,Mumbai Central WH,23
+PRT-0015,Hydraulic Filter - Type 2,Hydraulic,8833.89,38,25,13,Ahmedabad WH,11
+PRT-0016,Hydraulic Filter - Type 3,Hydraulic,16725.53,25,19,12,Pune WH,18
+PRT-0017,Control Valve - Type 1,Hydraulic,17530.75,20,27,18,Ahmedabad WH,5
+PRT-0018,Control Valve - Type 2,Hydraulic,11462.35,51,31,18,Ahmedabad WH,4
+PRT-0019,Control Valve - Type 3,Hydraulic,2520.78,20,11,7,Chennai WH,22
+PRT-0020,Battery (Traction) - Type 1,Electrical,4006.05,43,23,10,Pune WH,3
+PRT-0021,Battery (Traction) - Type 2,Electrical,9138.48,43,35,22,Ahmedabad WH,7
+PRT-0022,Battery (Traction) - Type 3,Electrical,26698.97,6,26,10,Delhi NCR WH,9
+PRT-0023,Battery (Traction) - Type 4,Electrical,28944.31,24,15,9,Mumbai Central WH,13
+PRT-0024,Battery (Traction) - Type 5,Electrical,29466.25,8,11,7,Pune WH,10
+PRT-0025,Battery (Traction) - Type 6,Electrical,39292.76,64,28,15,Pune WH,22
+PRT-0026,Charger Unit - Type 1,Electrical,21629.93,17,11,7,Chennai WH,9
+PRT-0027,Charger Unit - Type 2,Electrical,11247.48,11,18,11,Delhi NCR WH,9
+PRT-0028,Charger Unit - Type 3,Electrical,34816.78,22,30,14,Delhi NCR WH,19
+PRT-0029,Charger Unit - Type 4,Electrical,10047.17,94,34,14,Mumbai Central WH,20
+PRT-0030,Contactor - Type 1,Electrical,17941.51,48,33,15,Pune WH,19
+PRT-0031,Contactor - Type 2,Electrical,7406.89,44,19,12,Delhi NCR WH,4
+PRT-0032,Contactor - Type 3,Electrical,29572.85,49,32,17,Pune WH,12
+PRT-0033,Contactor - Type 4,Electrical,38305.77,39,31,20,Pune WH,10
+PRT-0034,Contactor - Type 5,Electrical,34696.05,37,18,12,Chennai WH,24
+PRT-0035,Wiring Harness - Type 1,Electrical,26722.98,12,9,4,Mumbai Central WH,4
+PRT-0036,Wiring Harness - Type 2,Electrical,3400.01,54,30,20,Mumbai Central WH,8
+PRT-0037,Wiring Harness - Type 3,Electrical,18946.74,87,37,16,Ahmedabad WH,21
+PRT-0038,Control Board (PCB) - Type 1,Electrical,30804.18,37,21,12,Delhi NCR WH,11
+PRT-0039,Control Board (PCB) - Type 2,Electrical,39557.81,86,38,17,Delhi NCR WH,21
+PRT-0040,Control Board (PCB) - Type 3,Electrical,23387.56,11,12,5,Delhi NCR WH,13
+PRT-0041,Control Board (PCB) - Type 4,Electrical,34721.26,35,29,18,Chennai WH,10
+PRT-0042,Control Board (PCB) - Type 5,Electrical,9131.0,17,10,4,Pune WH,5
+PRT-0043,Engine Oil Filter - Type 1,Engine,2824.53,32,38,26,Pune WH,12
+PRT-0044,Engine Oil Filter - Type 2,Engine,3281.65,83,23,9,Chennai WH,20
+PRT-0045,Engine Oil Filter - Type 3,Engine,3918.01,12,5,2,Ahmedabad WH,15
+PRT-0046,Air Filter - Type 1,Engine,5827.23,21,37,17,Pune WH,22
+PRT-0047,Air Filter - Type 2,Engine,6852.47,9,10,5,Ahmedabad WH,11
+PRT-0048,Air Filter - Type 3,Engine,5201.58,42,28,15,Delhi NCR WH,14
+PRT-0049,Fuel Filter - Type 1,Engine,7664.67,26,16,6,Delhi NCR WH,21
+PRT-0050,Fuel Filter - Type 2,Engine,6116.75,7,8,3,Mumbai Central WH,8
+PRT-0051,Fuel Filter - Type 3,Engine,4247.46,31,20,13,Pune WH,8
+PRT-0052,Diesel Injector - Type 1,Engine,1030.31,76,35,16,Pune WH,21
+PRT-0053,Diesel Injector - Type 2,Engine,7004.03,11,15,7,Pune WH,20
+PRT-0054,Diesel Injector - Type 3,Engine,7429.9,39,31,14,Pune WH,11
+PRT-0055,Diesel Injector - Type 4,Engine,4498.22,6,7,3,Delhi NCR WH,8
+PRT-0056,Radiator - Type 1,Engine,7037.79,6,6,3,Pune WH,19
+PRT-0057,Radiator - Type 2,Engine,7002.14,40,37,19,Mumbai Central WH,6
+PRT-0058,Radiator - Type 3,Engine,1567.14,40,35,14,Delhi NCR WH,11
+PRT-0059,Radiator - Type 4,Engine,4340.29,2,10,4,Mumbai Central WH,11
+PRT-0060,Timing Belt - Type 1,Engine,8344.77,7,19,11,Pune WH,19
+PRT-0061,Timing Belt - Type 2,Engine,8021.3,13,34,22,Delhi NCR WH,11
+PRT-0062,Timing Belt - Type 3,Engine,5303.28,36,26,14,Pune WH,18
+PRT-0063,Timing Belt - Type 4,Engine,7722.74,39,19,8,Mumbai Central WH,24
+PRT-0064,Timing Belt - Type 5,Engine,8127.84,36,20,8,Delhi NCR WH,8
+PRT-0065,Timing Belt - Type 6,Engine,6302.43,49,31,18,Pune WH,9
+PRT-0066,Solid Tyre - Front - Type 1,Tyres/Wheels,9275.82,24,11,6,Pune WH,23
+PRT-0067,Solid Tyre - Front - Type 2,Tyres/Wheels,6575.87,23,15,9,Ahmedabad WH,18
+PRT-0068,Solid Tyre - Front - Type 3,Tyres/Wheels,13610.59,38,36,17,Chennai WH,4
+PRT-0069,Solid Tyre - Front - Type 4,Tyres/Wheels,4308.68,30,35,15,Chennai WH,13
+PRT-0070,Solid Tyre - Front - Type 5,Tyres/Wheels,6366.34,40,23,10,Mumbai Central WH,21
+PRT-0071,Solid Tyre - Front - Type 6,Tyres/Wheels,12585.78,59,21,11,Ahmedabad WH,19
+PRT-0072,Solid Tyre - Rear - Type 1,Tyres/Wheels,8258.08,10,7,2,Mumbai Central WH,6
+PRT-0073,Solid Tyre - Rear - Type 2,Tyres/Wheels,9583.78,26,26,16,Ahmedabad WH,4
+PRT-0074,Solid Tyre - Rear - Type 3,Tyres/Wheels,8654.83,49,33,21,Delhi NCR WH,14
+PRT-0075,Solid Tyre - Rear - Type 4,Tyres/Wheels,7408.94,32,11,4,Ahmedabad WH,17
+PRT-0076,Solid Tyre - Rear - Type 5,Tyres/Wheels,12416.13,49,37,18,Ahmedabad WH,13
+PRT-0077,Solid Tyre - Rear - Type 6,Tyres/Wheels,8613.81,52,21,9,Ahmedabad WH,15
+PRT-0078,Wheel Bearing - Type 1,Tyres/Wheels,6764.73,8,21,9,Delhi NCR WH,16
+PRT-0079,Wheel Bearing - Type 2,Tyres/Wheels,6487.61,86,28,12,Pune WH,10
+PRT-0080,Wheel Bearing - Type 3,Tyres/Wheels,6976.66,15,12,7,Ahmedabad WH,7
+PRT-0081,Wheel Bearing - Type 4,Tyres/Wheels,6157.73,25,36,20,Chennai WH,6
+PRT-0082,Wheel Bearing - Type 5,Tyres/Wheels,13712.91,0,10,4,Delhi NCR WH,21
+PRT-0083,Wheel Bearing - Type 6,Tyres/Wheels,9921.92,17,16,8,Ahmedabad WH,19
+PRT-0084,Caster Wheel - Type 1,Tyres/Wheels,7816.48,40,28,19,Pune WH,12
+PRT-0085,Caster Wheel - Type 2,Tyres/Wheels,13372.2,25,12,6,Chennai WH,7
+PRT-0086,Caster Wheel - Type 3,Tyres/Wheels,11416.93,34,18,11,Ahmedabad WH,8
+PRT-0087,Caster Wheel - Type 4,Tyres/Wheels,7428.91,43,32,13,Mumbai Central WH,6
+PRT-0088,Caster Wheel - Type 5,Tyres/Wheels,7745.35,113,31,15,Chennai WH,15
+PRT-0089,Caster Wheel - Type 6,Tyres/Wheels,13682.11,39,32,22,Pune WH,12
+PRT-0090,Boom Pin & Bush Kit - Type 1,Structural,13707.14,23,15,7,Pune WH,11
+PRT-0091,Boom Pin & Bush Kit - Type 2,Structural,2665.8,7,6,4,Delhi NCR WH,7
+PRT-0092,Boom Pin & Bush Kit - Type 3,Structural,19871.96,44,37,18,Mumbai Central WH,21
+PRT-0093,Boom Pin & Bush Kit - Type 4,Structural,4439.87,27,12,6,Mumbai Central WH,4
+PRT-0094,Boom Pin & Bush Kit - Type 5,Structural,3287.92,16,13,8,Ahmedabad WH,23
+PRT-0095,Chain Assembly - Type 1,Structural,3884.89,70,33,20,Delhi NCR WH,17
+PRT-0096,Chain Assembly - Type 2,Structural,19214.39,18,11,5,Pune WH,3
+PRT-0097,Chain Assembly - Type 3,Structural,19272.13,85,39,18,Pune WH,12
+PRT-0098,Chain Assembly - Type 4,Structural,2333.45,53,22,12,Delhi NCR WH,23
+PRT-0099,Chain Assembly - Type 5,Structural,18547.75,27,38,21,Chennai WH,12
+PRT-0100,Fork (Load) - Type 1,Structural,21482.77,14,13,6,Mumbai Central WH,10
+PRT-0101,Fork (Load) - Type 2,Structural,11676.75,14,6,3,Ahmedabad WH,22
+PRT-0102,Fork (Load) - Type 3,Structural,7228.63,74,25,15,Pune WH,15
+PRT-0103,Fork (Load) - Type 4,Structural,9084.61,39,26,10,Ahmedabad WH,16
+PRT-0104,Fork (Load) - Type 5,Structural,19696.22,28,33,22,Mumbai Central WH,16
+PRT-0105,Fork (Load) - Type 6,Structural,12004.94,53,35,15,Mumbai Central WH,20
+PRT-0106,Mast Roller - Type 1,Structural,5123.43,72,37,19,Chennai WH,7
+PRT-0107,Mast Roller - Type 2,Structural,20012.03,25,20,9,Chennai WH,13
+PRT-0108,Mast Roller - Type 3,Structural,4046.19,18,18,7,Ahmedabad WH,24
+PRT-0109,Mast Roller - Type 4,Structural,11016.8,6,8,3,Pune WH,14
+PRT-0110,Mast Roller - Type 5,Structural,10108.48,56,33,17,Chennai WH,5
+PRT-0111,Mast Roller - Type 6,Structural,21830.82,40,31,16,Ahmedabad WH,14
+PRT-0112,Outrigger Pad - Type 1,Structural,10947.63,88,37,25,Pune WH,20
+PRT-0113,Outrigger Pad - Type 2,Structural,21886.3,0,29,12,Pune WH,4
+PRT-0114,Outrigger Pad - Type 3,Structural,13726.01,22,27,13,Delhi NCR WH,12
+PRT-0115,Engine Oil (15L Drum) - Type 1,Consumables,1134.54,20,14,6,Chennai WH,24
+PRT-0116,Engine Oil (15L Drum) - Type 2,Consumables,1144.85,15,7,3,Mumbai Central WH,21
+PRT-0117,Engine Oil (15L Drum) - Type 3,Consumables,475.82,26,15,8,Delhi NCR WH,19
+PRT-0118,Grease Cartridge - Type 1,Consumables,1238.02,23,27,15,Ahmedabad WH,23
+PRT-0119,Grease Cartridge - Type 2,Consumables,2696.62,11,5,2,Chennai WH,4
+PRT-0120,Grease Cartridge - Type 3,Consumables,1438.45,21,22,12,Ahmedabad WH,14
+PRT-0121,Grease Cartridge - Type 4,Consumables,2878.8,48,16,8,Ahmedabad WH,9
+PRT-0122,Grease Cartridge - Type 5,Consumables,1855.01,37,34,21,Mumbai Central WH,13
+PRT-0123,Grease Cartridge - Type 6,Consumables,568.33,34,38,20,Delhi NCR WH,11
+PRT-0124,Brake Pads - Type 1,Consumables,3464.77,44,27,11,Pune WH,23
+PRT-0125,Brake Pads - Type 2,Consumables,434.08,0,7,2,Pune WH,3
+PRT-0126,Brake Pads - Type 3,Consumables,1448.48,22,15,10,Ahmedabad WH,4
+PRT-0127,Safety Harness - Type 1,Consumables,1350.43,78,29,12,Chennai WH,6
+PRT-0128,Safety Harness - Type 2,Consumables,1101.53,3,18,12,Delhi NCR WH,21
+PRT-0129,Safety Harness - Type 3,Consumables,2153.69,22,16,9,Delhi NCR WH,5
+PRT-0130,Safety Harness - Type 4,Consumables,2215.77,51,29,13,Mumbai Central WH,21
+PRT-0131,Warning Light Kit - Type 1,Consumables,1981.72,77,30,20,Chennai WH,22
+PRT-0132,Warning Light Kit - Type 2,Consumables,740.08,22,17,9,Chennai WH,16
+PRT-0133,Warning Light Kit - Type 3,Consumables,1533.95,38,31,16,Pune WH,9

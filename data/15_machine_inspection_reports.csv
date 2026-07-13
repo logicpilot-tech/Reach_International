@@ -1,0 +1,1021 @@
+InspectionID,MachineID,InspectionDate,InspectorID,OverallHealthScore,ConditionRating,ItemsFlagged,CertifiedFitForRental
+INSP-000001,EQ-0001,2023-07-01,TECH-037,75,Fair,Hydraulic System; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000002,EQ-0001,2023-10-01,TECH-031,86,Good,Tyres; Structural Frame,Yes
+INSP-000003,EQ-0001,2024-01-01,TECH-026,83,Good,None,Yes
+INSP-000004,EQ-0001,2024-04-01,TECH-004,84,Good,Structural Frame,Yes
+INSP-000005,EQ-0001,2024-07-01,TECH-034,80,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000006,EQ-0001,2024-10-01,TECH-038,76,Fair,Hydraulic System; Electrical Wiring; Structural Frame; Safety Harness Points,Yes
+INSP-000007,EQ-0001,2025-01-01,TECH-012,79,Good,Tyres; Electrical Wiring; Structural Frame,Yes
+INSP-000008,EQ-0001,2025-07-01,TECH-030,84,Good,Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000009,EQ-0001,2025-10-01,TECH-009,72,Fair,Hydraulic System; Brakes; Electrical Wiring; Fluid Levels,Yes
+INSP-000010,EQ-0001,2026-01-01,TECH-035,80,Good,Hydraulic System; Tyres; Warning Lights/Alarms,Yes
+INSP-000011,EQ-0001,2026-04-01,TECH-019,76,Fair,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000012,EQ-0002,2023-07-01,TECH-008,77,Fair,Brakes; Tyres,Yes
+INSP-000013,EQ-0002,2023-10-01,TECH-036,80,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000014,EQ-0002,2024-01-01,TECH-020,77,Fair,None,Yes
+INSP-000015,EQ-0002,2024-07-01,TECH-008,75,Fair,Hydraulic System; Safety Harness Points,Yes
+INSP-000016,EQ-0002,2024-10-01,TECH-035,78,Good,Tyres,Yes
+INSP-000017,EQ-0002,2025-01-01,TECH-027,78,Good,Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000018,EQ-0002,2025-04-01,TECH-032,76,Fair,Hydraulic System; Tyres; Electrical Wiring,Yes
+INSP-000019,EQ-0002,2025-07-01,TECH-013,84,Good,Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000020,EQ-0002,2025-10-01,TECH-021,81,Good,Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000021,EQ-0002,2026-01-01,TECH-039,75,Fair,None,Yes
+INSP-000022,EQ-0002,2026-04-01,TECH-033,79,Good,Hydraulic System; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000023,EQ-0003,2023-07-01,TECH-006,70,Fair,Hydraulic System; Brakes; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000024,EQ-0003,2023-10-01,TECH-022,82,Good,Structural Frame,Yes
+INSP-000025,EQ-0003,2024-01-01,TECH-012,79,Good,Brakes; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000026,EQ-0003,2024-04-01,TECH-040,79,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000027,EQ-0003,2024-07-01,TECH-002,82,Good,Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000028,EQ-0003,2024-10-01,TECH-001,74,Fair,Brakes; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000029,EQ-0003,2025-01-01,TECH-035,67,Fair,Hydraulic System; Brakes; Tyres; Electrical Wiring; Safety Harness Points; Fluid Levels,Yes
+INSP-000030,EQ-0003,2025-04-01,TECH-017,83,Good,Brakes; Safety Harness Points,Yes
+INSP-000031,EQ-0003,2025-07-01,TECH-039,82,Good,Hydraulic System; Brakes,Yes
+INSP-000032,EQ-0003,2026-01-01,TECH-026,78,Good,Brakes; Structural Frame,Yes
+INSP-000033,EQ-0003,2026-04-01,TECH-005,79,Good,Warning Lights/Alarms,Yes
+INSP-000034,EQ-0004,2023-07-01,TECH-016,86,Good,Fluid Levels,Yes
+INSP-000035,EQ-0004,2023-10-01,TECH-014,79,Good,None,Yes
+INSP-000036,EQ-0004,2024-01-01,TECH-013,82,Good,Structural Frame,Yes
+INSP-000037,EQ-0004,2024-07-01,TECH-035,78,Good,Hydraulic System; Electrical Wiring,Yes
+INSP-000038,EQ-0004,2024-10-01,TECH-039,76,Fair,Tyres; Structural Frame; Fluid Levels,Yes
+INSP-000039,EQ-0004,2025-01-01,TECH-007,75,Fair,Electrical Wiring; Safety Harness Points,Yes
+INSP-000040,EQ-0004,2025-04-01,TECH-016,78,Good,Electrical Wiring,Yes
+INSP-000041,EQ-0004,2025-07-01,TECH-018,80,Good,Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000042,EQ-0004,2025-10-01,TECH-040,86,Good,Tyres,Yes
+INSP-000043,EQ-0004,2026-01-01,TECH-037,73,Fair,Hydraulic System; Tyres; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000044,EQ-0004,2026-04-01,TECH-036,83,Good,Safety Harness Points,Yes
+INSP-000045,EQ-0005,2023-10-01,TECH-011,83,Good,Tyres,Yes
+INSP-000046,EQ-0005,2024-01-01,TECH-016,77,Fair,Brakes; Tyres,Yes
+INSP-000047,EQ-0005,2024-04-01,TECH-038,83,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000048,EQ-0005,2024-07-01,TECH-030,85,Good,Safety Harness Points,Yes
+INSP-000049,EQ-0005,2024-10-01,TECH-002,75,Fair,Tyres; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000050,EQ-0005,2025-04-01,TECH-027,84,Good,Safety Harness Points,Yes
+INSP-000051,EQ-0005,2025-07-01,TECH-040,84,Good,Brakes,Yes
+INSP-000052,EQ-0005,2025-10-01,TECH-027,82,Good,None,Yes
+INSP-000053,EQ-0005,2026-01-01,TECH-008,71,Fair,Hydraulic System; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000054,EQ-0005,2026-04-01,TECH-028,79,Good,Warning Lights/Alarms,Yes
+INSP-000055,EQ-0006,2023-07-01,TECH-028,79,Good,None,Yes
+INSP-000056,EQ-0006,2023-10-01,TECH-034,82,Good,Brakes; Fluid Levels,Yes
+INSP-000057,EQ-0006,2024-01-01,TECH-010,81,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000058,EQ-0006,2024-07-01,TECH-010,78,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000059,EQ-0006,2024-10-01,TECH-015,77,Fair,Tyres; Electrical Wiring,Yes
+INSP-000060,EQ-0006,2025-01-01,TECH-013,81,Good,Hydraulic System,Yes
+INSP-000061,EQ-0006,2025-04-01,TECH-040,78,Good,Electrical Wiring,Yes
+INSP-000062,EQ-0006,2025-07-01,TECH-040,88,Good,None,Yes
+INSP-000063,EQ-0006,2025-10-01,TECH-018,79,Good,Structural Frame,Yes
+INSP-000064,EQ-0006,2026-01-01,TECH-016,76,Fair,Hydraulic System; Brakes; Warning Lights/Alarms,Yes
+INSP-000065,EQ-0007,2023-07-01,TECH-027,84,Good,Brakes,Yes
+INSP-000066,EQ-0007,2023-10-01,TECH-019,80,Good,Hydraulic System; Structural Frame,Yes
+INSP-000067,EQ-0007,2024-04-01,TECH-015,76,Fair,Tyres; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000068,EQ-0007,2024-07-01,TECH-035,83,Good,Structural Frame,Yes
+INSP-000069,EQ-0007,2025-01-01,TECH-023,84,Good,Warning Lights/Alarms,Yes
+INSP-000070,EQ-0007,2025-04-01,TECH-033,82,Good,Electrical Wiring,Yes
+INSP-000071,EQ-0007,2025-07-01,TECH-021,80,Good,None,Yes
+INSP-000072,EQ-0007,2026-01-01,TECH-037,80,Good,Safety Harness Points,Yes
+INSP-000073,EQ-0007,2026-04-01,TECH-037,73,Fair,Tyres; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000074,EQ-0008,2023-07-01,TECH-024,82,Good,None,Yes
+INSP-000075,EQ-0008,2023-10-01,TECH-027,81,Good,Hydraulic System,Yes
+INSP-000076,EQ-0008,2024-01-01,TECH-001,79,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000077,EQ-0008,2024-04-01,TECH-005,83,Good,None,Yes
+INSP-000078,EQ-0008,2024-10-01,TECH-026,80,Good,Brakes; Tyres; Electrical Wiring,Yes
+INSP-000079,EQ-0008,2025-04-01,TECH-031,81,Good,Brakes,Yes
+INSP-000080,EQ-0008,2025-07-01,TECH-018,82,Good,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000081,EQ-0008,2025-10-01,TECH-019,78,Good,Brakes,Yes
+INSP-000082,EQ-0008,2026-01-01,TECH-011,80,Good,Hydraulic System; Tyres,Yes
+INSP-000083,EQ-0008,2026-04-01,TECH-015,78,Good,Structural Frame; Fluid Levels,Yes
+INSP-000084,EQ-0009,2023-10-01,TECH-022,77,Fair,Hydraulic System; Electrical Wiring,Yes
+INSP-000085,EQ-0009,2024-01-01,TECH-003,76,Fair,Electrical Wiring; Structural Frame,Yes
+INSP-000086,EQ-0009,2024-04-01,TECH-005,84,Good,None,Yes
+INSP-000087,EQ-0009,2024-07-01,TECH-040,74,Fair,Hydraulic System; Tyres; Safety Harness Points,Yes
+INSP-000088,EQ-0009,2024-10-01,TECH-040,80,Good,Hydraulic System,Yes
+INSP-000089,EQ-0009,2025-01-01,TECH-035,85,Good,Electrical Wiring,Yes
+INSP-000090,EQ-0009,2025-04-01,TECH-006,68,Fair,Brakes; Electrical Wiring; Safety Harness Points; Fluid Levels,Yes
+INSP-000091,EQ-0009,2025-07-01,TECH-003,85,Good,Electrical Wiring,Yes
+INSP-000092,EQ-0009,2026-01-01,TECH-001,86,Good,None,Yes
+INSP-000093,EQ-0009,2026-04-01,TECH-016,78,Good,Hydraulic System; Brakes; Electrical Wiring,Yes
+INSP-000094,EQ-0010,2023-07-01,TECH-011,77,Fair,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000095,EQ-0010,2023-10-01,TECH-013,78,Good,Brakes,Yes
+INSP-000096,EQ-0010,2024-01-01,TECH-005,75,Fair,Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000097,EQ-0010,2024-04-01,TECH-031,78,Good,Tyres,Yes
+INSP-000098,EQ-0010,2024-07-01,TECH-012,76,Fair,Brakes; Tyres; Structural Frame,Yes
+INSP-000099,EQ-0010,2024-10-01,TECH-017,76,Fair,Hydraulic System; Structural Frame; Fluid Levels,Yes
+INSP-000100,EQ-0010,2025-01-01,TECH-007,74,Fair,Brakes; Structural Frame; Fluid Levels,Yes
+INSP-000101,EQ-0010,2025-04-01,TECH-003,79,Good,Tyres; Structural Frame,Yes
+INSP-000102,EQ-0010,2025-07-01,TECH-013,79,Good,Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000103,EQ-0010,2025-10-01,TECH-014,84,Good,Structural Frame,Yes
+INSP-000104,EQ-0010,2026-01-01,TECH-015,72,Fair,Tyres; Safety Harness Points; Fluid Levels,Yes
+INSP-000105,EQ-0010,2026-04-01,TECH-003,86,Good,Fluid Levels,Yes
+INSP-000106,EQ-0011,2023-07-01,TECH-039,75,Fair,Tyres; Electrical Wiring; Structural Frame,Yes
+INSP-000107,EQ-0011,2023-10-01,TECH-037,82,Good,Fluid Levels,Yes
+INSP-000108,EQ-0011,2024-01-01,TECH-031,83,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000109,EQ-0011,2024-04-01,TECH-003,83,Good,None,Yes
+INSP-000110,EQ-0011,2024-07-01,TECH-014,86,Good,None,Yes
+INSP-000111,EQ-0011,2024-10-01,TECH-003,79,Good,Brakes; Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000112,EQ-0011,2025-04-01,TECH-017,73,Fair,Hydraulic System; Tyres; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000113,EQ-0011,2025-07-01,TECH-030,77,Fair,Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000114,EQ-0011,2025-10-01,TECH-020,79,Good,None,Yes
+INSP-000115,EQ-0011,2026-01-01,TECH-023,83,Good,Fluid Levels,Yes
+INSP-000116,EQ-0011,2026-04-01,TECH-014,82,Good,Brakes,Yes
+INSP-000117,EQ-0012,2023-07-01,TECH-025,81,Good,Fluid Levels,Yes
+INSP-000118,EQ-0012,2023-10-01,TECH-004,85,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000119,EQ-0012,2024-01-01,TECH-028,79,Good,Brakes; Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000120,EQ-0012,2024-07-01,TECH-001,79,Good,Tyres; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000121,EQ-0012,2024-10-01,TECH-036,80,Good,Hydraulic System; Electrical Wiring,Yes
+INSP-000122,EQ-0012,2025-01-01,TECH-001,70,Fair,Hydraulic System; Brakes; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000123,EQ-0012,2025-04-01,TECH-005,74,Fair,Tyres; Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000124,EQ-0012,2025-07-01,TECH-023,80,Good,Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000125,EQ-0012,2025-10-01,TECH-011,82,Good,Electrical Wiring,Yes
+INSP-000126,EQ-0012,2026-01-01,TECH-022,79,Good,Electrical Wiring; Structural Frame,Yes
+INSP-000127,EQ-0012,2026-04-01,TECH-005,75,Fair,Tyres; Electrical Wiring,Yes
+INSP-000128,EQ-0013,2023-07-01,TECH-015,74,Fair,Tyres; Electrical Wiring; Safety Harness Points,Yes
+INSP-000129,EQ-0013,2023-10-01,TECH-024,84,Good,Tyres,Yes
+INSP-000130,EQ-0013,2024-04-01,TECH-028,79,Good,Hydraulic System; Brakes; Electrical Wiring,Yes
+INSP-000131,EQ-0013,2025-01-01,TECH-029,80,Good,Hydraulic System,Yes
+INSP-000132,EQ-0013,2025-07-01,TECH-016,79,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000133,EQ-0013,2025-10-01,TECH-034,76,Fair,Tyres; Electrical Wiring,Yes
+INSP-000134,EQ-0013,2026-01-01,TECH-020,76,Fair,Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000135,EQ-0013,2026-04-01,TECH-021,81,Good,Tyres,Yes
+INSP-000136,EQ-0014,2023-07-01,TECH-026,79,Good,Warning Lights/Alarms,Yes
+INSP-000137,EQ-0014,2024-01-01,TECH-006,77,Fair,Hydraulic System; Structural Frame; Safety Harness Points,Yes
+INSP-000138,EQ-0014,2024-04-01,TECH-040,79,Good,Electrical Wiring; Safety Harness Points; Fluid Levels,Yes
+INSP-000139,EQ-0014,2024-07-01,TECH-017,74,Fair,Brakes; Tyres; Electrical Wiring; Fluid Levels,Yes
+INSP-000140,EQ-0014,2024-10-01,TECH-035,81,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000141,EQ-0014,2025-01-01,TECH-029,77,Fair,Brakes; Tyres; Electrical Wiring,Yes
+INSP-000142,EQ-0014,2025-04-01,TECH-009,82,Good,Tyres; Electrical Wiring,Yes
+INSP-000143,EQ-0014,2025-10-01,TECH-031,79,Good,None,Yes
+INSP-000144,EQ-0014,2026-01-01,TECH-006,79,Good,Tyres,Yes
+INSP-000145,EQ-0014,2026-04-01,TECH-036,78,Good,Structural Frame; Fluid Levels,Yes
+INSP-000146,EQ-0015,2023-07-01,TECH-010,80,Good,Tyres,Yes
+INSP-000147,EQ-0015,2023-10-01,TECH-028,84,Good,Safety Harness Points,Yes
+INSP-000148,EQ-0015,2024-01-01,TECH-032,71,Fair,Hydraulic System; Electrical Wiring; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000149,EQ-0015,2024-10-01,TECH-023,81,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000150,EQ-0015,2025-01-01,TECH-013,84,Good,Safety Harness Points,Yes
+INSP-000151,EQ-0015,2025-04-01,TECH-002,71,Fair,Hydraulic System; Tyres; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000152,EQ-0015,2025-07-01,TECH-010,74,Fair,Brakes; Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000153,EQ-0015,2026-01-01,TECH-028,84,Good,None,Yes
+INSP-000154,EQ-0015,2026-04-01,TECH-001,76,Fair,Brakes; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000155,EQ-0016,2023-07-01,TECH-026,74,Fair,Brakes; Electrical Wiring; Safety Harness Points,Yes
+INSP-000156,EQ-0016,2023-10-01,TECH-017,82,Good,Electrical Wiring,Yes
+INSP-000157,EQ-0016,2024-01-01,TECH-004,82,Good,Tyres; Structural Frame,Yes
+INSP-000158,EQ-0016,2024-04-01,TECH-005,82,Good,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000159,EQ-0016,2024-07-01,TECH-016,73,Fair,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000160,EQ-0016,2024-10-01,TECH-011,76,Fair,Tyres; Structural Frame; Fluid Levels,Yes
+INSP-000161,EQ-0016,2025-04-01,TECH-004,76,Fair,Fluid Levels,Yes
+INSP-000162,EQ-0016,2025-07-01,TECH-034,86,Good,None,Yes
+INSP-000163,EQ-0016,2025-10-01,TECH-026,74,Fair,Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000164,EQ-0016,2026-01-01,TECH-026,81,Good,Brakes; Structural Frame,Yes
+INSP-000165,EQ-0016,2026-04-01,TECH-028,72,Fair,Hydraulic System; Tyres; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000166,EQ-0017,2023-10-01,TECH-014,79,Good,Tyres,Yes
+INSP-000167,EQ-0017,2024-01-01,TECH-008,81,Good,None,Yes
+INSP-000168,EQ-0017,2024-04-01,TECH-030,77,Fair,Electrical Wiring; Fluid Levels,Yes
+INSP-000169,EQ-0017,2024-07-01,TECH-011,78,Good,Tyres; Structural Frame,Yes
+INSP-000170,EQ-0017,2024-10-01,TECH-035,82,Good,None,Yes
+INSP-000171,EQ-0017,2025-01-01,TECH-028,80,Good,Electrical Wiring; Safety Harness Points; Fluid Levels,Yes
+INSP-000172,EQ-0017,2025-04-01,TECH-011,73,Fair,Hydraulic System; Brakes; Tyres; Fluid Levels,Yes
+INSP-000173,EQ-0017,2025-10-01,TECH-035,79,Good,Brakes; Structural Frame,Yes
+INSP-000174,EQ-0017,2026-01-01,TECH-037,83,Good,Electrical Wiring; Structural Frame,Yes
+INSP-000175,EQ-0017,2026-04-01,TECH-025,79,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000176,EQ-0018,2023-07-01,TECH-010,79,Good,Brakes; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000177,EQ-0018,2023-10-01,TECH-011,79,Good,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000178,EQ-0018,2024-01-01,TECH-018,74,Fair,Hydraulic System; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000179,EQ-0018,2024-04-01,TECH-020,80,Good,Tyres,Yes
+INSP-000180,EQ-0018,2024-07-01,TECH-009,81,Good,Tyres,Yes
+INSP-000181,EQ-0018,2024-10-01,TECH-001,79,Good,Hydraulic System; Brakes,Yes
+INSP-000182,EQ-0018,2025-01-01,TECH-024,75,Fair,Hydraulic System; Tyres; Electrical Wiring,Yes
+INSP-000183,EQ-0018,2025-04-01,TECH-034,84,Good,Brakes,Yes
+INSP-000184,EQ-0018,2025-07-01,TECH-009,79,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000185,EQ-0018,2025-10-01,TECH-037,77,Fair,Hydraulic System; Brakes; Tyres,Yes
+INSP-000186,EQ-0018,2026-01-01,TECH-033,82,Good,None,Yes
+INSP-000187,EQ-0018,2026-04-01,TECH-010,80,Good,Tyres,Yes
+INSP-000188,EQ-0019,2023-07-01,TECH-038,74,Fair,Hydraulic System; Brakes; Electrical Wiring,Yes
+INSP-000189,EQ-0019,2023-10-01,TECH-034,74,Fair,Tyres; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000190,EQ-0019,2024-01-01,TECH-024,81,Good,Hydraulic System; Brakes,Yes
+INSP-000191,EQ-0019,2024-04-01,TECH-032,87,Good,None,Yes
+INSP-000192,EQ-0019,2024-07-01,TECH-014,72,Fair,Tyres; Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000193,EQ-0019,2024-10-01,TECH-012,76,Fair,Brakes; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000194,EQ-0019,2025-01-01,TECH-040,85,Good,None,Yes
+INSP-000195,EQ-0019,2025-04-01,TECH-027,77,Fair,Fluid Levels,Yes
+INSP-000196,EQ-0019,2025-10-01,TECH-023,85,Good,None,Yes
+INSP-000197,EQ-0019,2026-01-01,TECH-034,89,Good,None,Yes
+INSP-000198,EQ-0019,2026-04-01,TECH-014,81,Good,Hydraulic System,Yes
+INSP-000199,EQ-0020,2023-07-01,TECH-040,77,Fair,Fluid Levels,Yes
+INSP-000200,EQ-0020,2023-10-01,TECH-001,80,Good,Electrical Wiring; Safety Harness Points,Yes
+INSP-000201,EQ-0020,2024-01-01,TECH-015,85,Good,Safety Harness Points,Yes
+INSP-000202,EQ-0020,2024-04-01,TECH-027,77,Fair,Hydraulic System; Fluid Levels,Yes
+INSP-000203,EQ-0020,2024-07-01,TECH-001,79,Good,Brakes; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000204,EQ-0020,2024-10-01,TECH-036,77,Fair,Tyres; Electrical Wiring; Fluid Levels,Yes
+INSP-000205,EQ-0020,2025-01-01,TECH-022,83,Good,None,Yes
+INSP-000206,EQ-0020,2025-04-01,TECH-024,82,Good,Electrical Wiring,Yes
+INSP-000207,EQ-0020,2025-07-01,TECH-031,81,Good,Tyres,Yes
+INSP-000208,EQ-0020,2025-10-01,TECH-016,85,Good,Hydraulic System; Tyres,Yes
+INSP-000209,EQ-0020,2026-01-01,TECH-014,83,Good,Electrical Wiring,Yes
+INSP-000210,EQ-0020,2026-04-01,TECH-040,72,Fair,Hydraulic System; Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000211,EQ-0021,2023-07-01,TECH-026,76,Fair,Structural Frame,Yes
+INSP-000212,EQ-0021,2023-10-01,TECH-029,82,Good,Fluid Levels,Yes
+INSP-000213,EQ-0021,2024-01-01,TECH-028,76,Fair,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000214,EQ-0021,2024-04-01,TECH-031,78,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000215,EQ-0021,2024-07-01,TECH-037,84,Good,Safety Harness Points,Yes
+INSP-000216,EQ-0021,2024-10-01,TECH-021,81,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000217,EQ-0021,2025-01-01,TECH-024,87,Good,None,Yes
+INSP-000218,EQ-0021,2025-04-01,TECH-031,84,Good,Brakes; Safety Harness Points,Yes
+INSP-000219,EQ-0021,2025-07-01,TECH-002,80,Good,Tyres; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000220,EQ-0021,2026-01-01,TECH-020,82,Good,Hydraulic System; Electrical Wiring,Yes
+INSP-000221,EQ-0021,2026-04-01,TECH-030,84,Good,Structural Frame,Yes
+INSP-000222,EQ-0022,2023-10-01,TECH-033,80,Good,Hydraulic System,Yes
+INSP-000223,EQ-0022,2024-01-01,TECH-012,80,Good,Safety Harness Points,Yes
+INSP-000224,EQ-0022,2024-04-01,TECH-007,82,Good,Safety Harness Points,Yes
+INSP-000225,EQ-0022,2024-07-01,TECH-028,80,Good,None,Yes
+INSP-000226,EQ-0022,2024-10-01,TECH-006,82,Good,None,Yes
+INSP-000227,EQ-0022,2025-01-01,TECH-030,81,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000228,EQ-0022,2025-07-01,TECH-035,81,Good,Structural Frame,Yes
+INSP-000229,EQ-0022,2025-10-01,TECH-032,81,Good,Electrical Wiring,Yes
+INSP-000230,EQ-0022,2026-01-01,TECH-017,75,Fair,Hydraulic System; Brakes; Electrical Wiring; Structural Frame,Yes
+INSP-000231,EQ-0022,2026-04-01,TECH-003,78,Good,Tyres; Structural Frame; Safety Harness Points,Yes
+INSP-000232,EQ-0023,2023-07-01,TECH-013,77,Fair,Hydraulic System,Yes
+INSP-000233,EQ-0023,2023-10-01,TECH-037,84,Good,Tyres,Yes
+INSP-000234,EQ-0023,2024-04-01,TECH-013,74,Fair,Hydraulic System; Brakes,Yes
+INSP-000235,EQ-0023,2024-10-01,TECH-015,74,Fair,Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000236,EQ-0023,2025-01-01,TECH-015,82,Good,Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000237,EQ-0023,2025-04-01,TECH-013,81,Good,Hydraulic System,Yes
+INSP-000238,EQ-0023,2025-07-01,TECH-016,75,Fair,Hydraulic System; Tyres; Warning Lights/Alarms,Yes
+INSP-000239,EQ-0023,2025-10-01,TECH-021,79,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000240,EQ-0023,2026-01-01,TECH-037,82,Good,Tyres; Fluid Levels,Yes
+INSP-000241,EQ-0024,2023-07-01,TECH-030,74,Fair,Brakes; Tyres; Fluid Levels,Yes
+INSP-000242,EQ-0024,2023-10-01,TECH-029,81,Good,Tyres,Yes
+INSP-000243,EQ-0024,2024-01-01,TECH-021,76,Fair,Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000244,EQ-0024,2024-07-01,TECH-030,75,Fair,Tyres; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000245,EQ-0024,2024-10-01,TECH-023,89,Good,None,Yes
+INSP-000246,EQ-0024,2025-01-01,TECH-033,80,Good,None,Yes
+INSP-000247,EQ-0024,2025-04-01,TECH-004,73,Fair,Hydraulic System; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000248,EQ-0024,2025-07-01,TECH-029,77,Fair,Structural Frame,Yes
+INSP-000249,EQ-0024,2025-10-01,TECH-037,84,Good,None,Yes
+INSP-000250,EQ-0024,2026-01-01,TECH-016,73,Fair,Hydraulic System; Tyres; Structural Frame,Yes
+INSP-000251,EQ-0024,2026-04-01,TECH-015,76,Fair,Hydraulic System; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000252,EQ-0025,2023-10-01,TECH-015,75,Fair,Brakes; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000253,EQ-0025,2024-01-01,TECH-032,83,Good,Tyres; Fluid Levels,Yes
+INSP-000254,EQ-0025,2024-04-01,TECH-010,81,Good,Safety Harness Points,Yes
+INSP-000255,EQ-0025,2024-07-01,TECH-040,81,Good,Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000256,EQ-0025,2024-10-01,TECH-023,80,Good,Structural Frame; Fluid Levels,Yes
+INSP-000257,EQ-0025,2025-01-01,TECH-010,72,Fair,Hydraulic System; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000258,EQ-0025,2025-04-01,TECH-012,81,Good,Tyres,Yes
+INSP-000259,EQ-0025,2025-07-01,TECH-010,77,Fair,Brakes; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000260,EQ-0025,2025-10-01,TECH-004,77,Fair,Brakes; Fluid Levels,Yes
+INSP-000261,EQ-0025,2026-01-01,TECH-035,88,Good,Tyres,Yes
+INSP-000262,EQ-0025,2026-04-01,TECH-011,69,Fair,Brakes; Tyres; Electrical Wiring; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000263,EQ-0026,2023-07-01,TECH-002,79,Good,Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000264,EQ-0026,2023-10-01,TECH-036,84,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000265,EQ-0026,2024-01-01,TECH-004,84,Good,Structural Frame,Yes
+INSP-000266,EQ-0026,2024-04-01,TECH-028,77,Fair,Structural Frame; Fluid Levels,Yes
+INSP-000267,EQ-0026,2024-07-01,TECH-024,70,Fair,Tyres; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000268,EQ-0026,2024-10-01,TECH-029,83,Good,Tyres,Yes
+INSP-000269,EQ-0026,2025-01-01,TECH-004,80,Good,Safety Harness Points,Yes
+INSP-000270,EQ-0026,2025-04-01,TECH-012,79,Good,Brakes; Tyres,Yes
+INSP-000271,EQ-0026,2025-07-01,TECH-018,78,Good,Tyres,Yes
+INSP-000272,EQ-0026,2025-10-01,TECH-023,79,Good,Hydraulic System,Yes
+INSP-000273,EQ-0026,2026-01-01,TECH-009,75,Fair,Hydraulic System; Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000274,EQ-0026,2026-04-01,TECH-021,77,Fair,Brakes; Tyres; Electrical Wiring,Yes
+INSP-000275,EQ-0027,2023-10-01,TECH-024,78,Good,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000276,EQ-0027,2024-01-01,TECH-013,83,Good,Tyres; Fluid Levels,Yes
+INSP-000277,EQ-0027,2024-04-01,TECH-005,73,Fair,Hydraulic System; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000278,EQ-0027,2024-07-01,TECH-011,72,Fair,Brakes; Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000279,EQ-0027,2024-10-01,TECH-036,76,Fair,Fluid Levels,Yes
+INSP-000280,EQ-0027,2025-01-01,TECH-024,76,Fair,Electrical Wiring; Structural Frame,Yes
+INSP-000281,EQ-0027,2025-04-01,TECH-025,82,Good,None,Yes
+INSP-000282,EQ-0027,2025-07-01,TECH-016,77,Fair,Tyres; Structural Frame; Safety Harness Points,Yes
+INSP-000283,EQ-0027,2025-10-01,TECH-002,73,Fair,Brakes; Tyres; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000284,EQ-0027,2026-01-01,TECH-009,78,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000285,EQ-0027,2026-04-01,TECH-022,74,Fair,Hydraulic System; Tyres; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000286,EQ-0028,2023-10-01,TECH-001,77,Fair,Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000287,EQ-0028,2024-01-01,TECH-032,69,Fair,Hydraulic System; Tyres; Electrical Wiring; Safety Harness Points; Fluid Levels,Yes
+INSP-000288,EQ-0028,2024-04-01,TECH-010,75,Fair,Electrical Wiring; Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000289,EQ-0028,2024-07-01,TECH-007,87,Good,None,Yes
+INSP-000290,EQ-0028,2024-10-01,TECH-011,86,Good,Tyres,Yes
+INSP-000291,EQ-0028,2025-01-01,TECH-017,75,Fair,Brakes; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000292,EQ-0028,2025-04-01,TECH-016,72,Fair,Hydraulic System; Tyres; Electrical Wiring; Structural Frame; Fluid Levels,Yes
+INSP-000293,EQ-0028,2025-07-01,TECH-004,84,Good,None,Yes
+INSP-000294,EQ-0028,2025-10-01,TECH-036,80,Good,Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000295,EQ-0028,2026-01-01,TECH-030,80,Good,Hydraulic System; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000296,EQ-0028,2026-04-01,TECH-002,80,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000297,EQ-0029,2023-07-01,TECH-007,78,Good,Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000298,EQ-0029,2024-01-01,TECH-029,79,Good,Electrical Wiring,Yes
+INSP-000299,EQ-0029,2024-04-01,TECH-027,77,Fair,Brakes; Tyres; Electrical Wiring; Structural Frame,Yes
+INSP-000300,EQ-0029,2024-07-01,TECH-010,77,Fair,Hydraulic System; Brakes; Structural Frame,Yes
+INSP-000301,EQ-0029,2024-10-01,TECH-033,81,Good,Brakes,Yes
+INSP-000302,EQ-0029,2025-01-01,TECH-001,77,Fair,Hydraulic System; Structural Frame; Fluid Levels,Yes
+INSP-000303,EQ-0029,2025-04-01,TECH-017,73,Fair,Hydraulic System; Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000304,EQ-0029,2025-07-01,TECH-020,74,Fair,Hydraulic System; Brakes; Electrical Wiring,Yes
+INSP-000305,EQ-0029,2026-04-01,TECH-035,83,Good,None,Yes
+INSP-000306,EQ-0030,2023-07-01,TECH-009,82,Good,Structural Frame,Yes
+INSP-000307,EQ-0030,2024-01-01,TECH-015,81,Good,Warning Lights/Alarms,Yes
+INSP-000308,EQ-0030,2024-04-01,TECH-011,86,Good,None,Yes
+INSP-000309,EQ-0030,2024-07-01,TECH-010,74,Fair,Hydraulic System; Tyres; Structural Frame; Safety Harness Points,Yes
+INSP-000310,EQ-0030,2024-10-01,TECH-013,84,Good,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000311,EQ-0030,2025-01-01,TECH-022,77,Fair,Fluid Levels,Yes
+INSP-000312,EQ-0030,2025-04-01,TECH-025,76,Fair,Brakes; Tyres,Yes
+INSP-000313,EQ-0030,2025-07-01,TECH-024,78,Good,Brakes; Tyres,Yes
+INSP-000314,EQ-0030,2025-10-01,TECH-010,78,Good,Hydraulic System; Electrical Wiring,Yes
+INSP-000315,EQ-0030,2026-01-01,TECH-021,85,Good,None,Yes
+INSP-000316,EQ-0030,2026-04-01,TECH-016,74,Fair,Tyres; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000317,EQ-0031,2023-07-01,TECH-020,77,Fair,Hydraulic System; Brakes; Structural Frame,Yes
+INSP-000318,EQ-0031,2023-10-01,TECH-007,80,Good,Tyres; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000319,EQ-0031,2024-10-01,TECH-030,85,Good,Electrical Wiring; Fluid Levels,Yes
+INSP-000320,EQ-0031,2025-01-01,TECH-038,77,Fair,Brakes; Electrical Wiring; Structural Frame; Fluid Levels,Yes
+INSP-000321,EQ-0031,2025-07-01,TECH-004,74,Fair,Hydraulic System; Brakes; Tyres; Electrical Wiring,Yes
+INSP-000322,EQ-0031,2025-10-01,TECH-007,78,Good,Tyres; Structural Frame; Fluid Levels,Yes
+INSP-000323,EQ-0031,2026-01-01,TECH-017,81,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000324,EQ-0031,2026-04-01,TECH-029,74,Fair,Tyres; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000325,EQ-0032,2023-07-01,TECH-023,84,Good,Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000326,EQ-0032,2023-10-01,TECH-014,76,Fair,Hydraulic System; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000327,EQ-0032,2024-01-01,TECH-002,84,Good,None,Yes
+INSP-000328,EQ-0032,2024-04-01,TECH-036,81,Good,Safety Harness Points,Yes
+INSP-000329,EQ-0032,2024-07-01,TECH-021,80,Good,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000330,EQ-0032,2024-10-01,TECH-015,84,Good,Tyres,Yes
+INSP-000331,EQ-0032,2025-01-01,TECH-032,80,Good,Brakes; Electrical Wiring,Yes
+INSP-000332,EQ-0032,2025-04-01,TECH-018,83,Good,Electrical Wiring,Yes
+INSP-000333,EQ-0032,2025-07-01,TECH-002,73,Fair,Hydraulic System; Tyres; Safety Harness Points,Yes
+INSP-000334,EQ-0032,2025-10-01,TECH-007,83,Good,Brakes,Yes
+INSP-000335,EQ-0032,2026-04-01,TECH-020,76,Fair,Brakes; Structural Frame; Fluid Levels,Yes
+INSP-000336,EQ-0033,2023-07-01,TECH-015,79,Good,Structural Frame,Yes
+INSP-000337,EQ-0033,2024-01-01,TECH-034,72,Fair,Brakes; Electrical Wiring; Safety Harness Points,Yes
+INSP-000338,EQ-0033,2024-04-01,TECH-024,83,Good,Hydraulic System; Brakes; Warning Lights/Alarms,Yes
+INSP-000339,EQ-0033,2024-07-01,TECH-009,72,Fair,Hydraulic System; Tyres; Electrical Wiring; Fluid Levels,Yes
+INSP-000340,EQ-0033,2024-10-01,TECH-038,77,Fair,Hydraulic System; Tyres; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000341,EQ-0033,2025-04-01,TECH-004,83,Good,Electrical Wiring,Yes
+INSP-000342,EQ-0033,2025-07-01,TECH-023,75,Fair,Hydraulic System; Fluid Levels,Yes
+INSP-000343,EQ-0033,2025-10-01,TECH-006,80,Good,Warning Lights/Alarms,Yes
+INSP-000344,EQ-0033,2026-01-01,TECH-027,75,Fair,Hydraulic System; Electrical Wiring; Safety Harness Points; Fluid Levels,Yes
+INSP-000345,EQ-0033,2026-04-01,TECH-015,82,Good,Fluid Levels,Yes
+INSP-000346,EQ-0034,2023-07-01,TECH-013,80,Good,Safety Harness Points,Yes
+INSP-000347,EQ-0034,2023-10-01,TECH-002,84,Good,Structural Frame,Yes
+INSP-000348,EQ-0034,2024-04-01,TECH-015,77,Fair,Brakes; Tyres; Fluid Levels,Yes
+INSP-000349,EQ-0034,2024-07-01,TECH-035,83,Good,None,Yes
+INSP-000350,EQ-0034,2024-10-01,TECH-010,81,Good,Tyres,Yes
+INSP-000351,EQ-0034,2025-04-01,TECH-037,82,Good,None,Yes
+INSP-000352,EQ-0034,2025-07-01,TECH-004,79,Good,Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000353,EQ-0034,2025-10-01,TECH-030,82,Good,Brakes; Electrical Wiring,Yes
+INSP-000354,EQ-0034,2026-01-01,TECH-027,81,Good,None,Yes
+INSP-000355,EQ-0034,2026-04-01,TECH-013,80,Good,Brakes,Yes
+INSP-000356,EQ-0035,2023-07-01,TECH-033,80,Good,Warning Lights/Alarms,Yes
+INSP-000357,EQ-0035,2023-10-01,TECH-009,78,Good,Tyres; Safety Harness Points,Yes
+INSP-000358,EQ-0035,2024-01-01,TECH-018,82,Good,Electrical Wiring,Yes
+INSP-000359,EQ-0035,2024-04-01,TECH-033,71,Fair,Tyres; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000360,EQ-0035,2024-10-01,TECH-001,74,Fair,Brakes; Tyres; Fluid Levels,Yes
+INSP-000361,EQ-0035,2025-01-01,TECH-013,75,Fair,Electrical Wiring; Fluid Levels,Yes
+INSP-000362,EQ-0035,2025-04-01,TECH-016,80,Good,Hydraulic System,Yes
+INSP-000363,EQ-0035,2025-07-01,TECH-016,74,Fair,Hydraulic System; Structural Frame; Safety Harness Points,Yes
+INSP-000364,EQ-0035,2025-10-01,TECH-031,80,Good,None,Yes
+INSP-000365,EQ-0035,2026-04-01,TECH-012,86,Good,Tyres; Structural Frame,Yes
+INSP-000366,EQ-0036,2023-07-01,TECH-015,80,Good,Brakes,Yes
+INSP-000367,EQ-0036,2023-10-01,TECH-008,82,Good,Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000368,EQ-0036,2024-01-01,TECH-017,80,Good,Tyres; Fluid Levels,Yes
+INSP-000369,EQ-0036,2024-04-01,TECH-004,83,Good,Brakes,Yes
+INSP-000370,EQ-0036,2024-07-01,TECH-009,83,Good,Hydraulic System; Brakes,Yes
+INSP-000371,EQ-0036,2024-10-01,TECH-015,75,Fair,Hydraulic System; Electrical Wiring; Fluid Levels,Yes
+INSP-000372,EQ-0036,2025-07-01,TECH-032,77,Fair,Brakes; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000373,EQ-0036,2025-10-01,TECH-013,82,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000374,EQ-0037,2023-10-01,TECH-023,78,Good,Electrical Wiring; Fluid Levels,Yes
+INSP-000375,EQ-0037,2024-01-01,TECH-016,78,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000376,EQ-0037,2024-04-01,TECH-036,78,Good,Hydraulic System; Brakes; Safety Harness Points,Yes
+INSP-000377,EQ-0037,2024-10-01,TECH-015,79,Good,Brakes; Structural Frame; Fluid Levels,Yes
+INSP-000378,EQ-0037,2025-01-01,TECH-018,76,Fair,Brakes; Electrical Wiring; Fluid Levels,Yes
+INSP-000379,EQ-0037,2025-04-01,TECH-010,89,Good,None,Yes
+INSP-000380,EQ-0037,2025-07-01,TECH-006,68,Fair,Hydraulic System; Brakes; Tyres; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000381,EQ-0037,2026-01-01,TECH-020,80,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000382,EQ-0037,2026-04-01,TECH-027,78,Good,Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000383,EQ-0038,2023-07-01,TECH-009,75,Fair,Hydraulic System; Structural Frame; Safety Harness Points,Yes
+INSP-000384,EQ-0038,2023-10-01,TECH-021,86,Good,Hydraulic System,Yes
+INSP-000385,EQ-0038,2024-01-01,TECH-015,75,Fair,Brakes; Tyres; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000386,EQ-0038,2024-04-01,TECH-012,76,Fair,Hydraulic System; Brakes; Tyres,Yes
+INSP-000387,EQ-0038,2024-07-01,TECH-016,77,Fair,Hydraulic System; Tyres; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000388,EQ-0038,2024-10-01,TECH-027,81,Good,Brakes,Yes
+INSP-000389,EQ-0038,2025-01-01,TECH-004,83,Good,Fluid Levels,Yes
+INSP-000390,EQ-0038,2025-04-01,TECH-004,78,Good,Tyres; Safety Harness Points,Yes
+INSP-000391,EQ-0038,2025-07-01,TECH-002,81,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000392,EQ-0038,2025-10-01,TECH-035,87,Good,None,Yes
+INSP-000393,EQ-0038,2026-01-01,TECH-001,79,Good,Brakes,Yes
+INSP-000394,EQ-0038,2026-04-01,TECH-023,80,Good,Hydraulic System; Tyres; Electrical Wiring,Yes
+INSP-000395,EQ-0039,2023-07-01,TECH-019,89,Good,None,Yes
+INSP-000396,EQ-0039,2023-10-01,TECH-040,79,Good,Electrical Wiring; Safety Harness Points; Fluid Levels,Yes
+INSP-000397,EQ-0039,2024-01-01,TECH-006,79,Good,Hydraulic System; Structural Frame,Yes
+INSP-000398,EQ-0039,2024-07-01,TECH-021,88,Good,None,Yes
+INSP-000399,EQ-0039,2024-10-01,TECH-019,75,Fair,Hydraulic System; Brakes; Tyres,Yes
+INSP-000400,EQ-0039,2025-01-01,TECH-004,78,Good,Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000401,EQ-0039,2025-04-01,TECH-024,78,Good,Hydraulic System; Tyres; Structural Frame,Yes
+INSP-000402,EQ-0039,2025-07-01,TECH-015,81,Good,Hydraulic System; Structural Frame,Yes
+INSP-000403,EQ-0039,2025-10-01,TECH-040,89,Good,None,Yes
+INSP-000404,EQ-0039,2026-01-01,TECH-031,74,Fair,Structural Frame; Fluid Levels,Yes
+INSP-000405,EQ-0039,2026-04-01,TECH-040,81,Good,Tyres,Yes
+INSP-000406,EQ-0040,2023-07-01,TECH-034,77,Fair,Tyres; Structural Frame,Yes
+INSP-000407,EQ-0040,2023-10-01,TECH-032,83,Good,None,Yes
+INSP-000408,EQ-0040,2024-01-01,TECH-020,79,Good,Hydraulic System; Brakes,Yes
+INSP-000409,EQ-0040,2024-04-01,TECH-010,79,Good,Structural Frame; Fluid Levels,Yes
+INSP-000410,EQ-0040,2024-07-01,TECH-033,82,Good,Warning Lights/Alarms,Yes
+INSP-000411,EQ-0040,2024-10-01,TECH-024,78,Good,Hydraulic System; Tyres,Yes
+INSP-000412,EQ-0040,2025-01-01,TECH-014,81,Good,Tyres; Fluid Levels,Yes
+INSP-000413,EQ-0040,2025-07-01,TECH-022,77,Fair,Tyres; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000414,EQ-0040,2025-10-01,TECH-003,84,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000415,EQ-0040,2026-04-01,TECH-026,84,Good,None,Yes
+INSP-000416,EQ-0041,2023-07-01,TECH-025,82,Good,Electrical Wiring; Fluid Levels,Yes
+INSP-000417,EQ-0041,2023-10-01,TECH-010,77,Fair,Structural Frame; Fluid Levels,Yes
+INSP-000418,EQ-0041,2024-01-01,TECH-019,77,Fair,Electrical Wiring; Safety Harness Points,Yes
+INSP-000419,EQ-0041,2024-04-01,TECH-008,85,Good,None,Yes
+INSP-000420,EQ-0041,2024-07-01,TECH-021,80,Good,Brakes; Electrical Wiring,Yes
+INSP-000421,EQ-0041,2025-01-01,TECH-008,73,Fair,Tyres; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000422,EQ-0041,2025-04-01,TECH-028,76,Fair,Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000423,EQ-0041,2025-07-01,TECH-034,73,Fair,Hydraulic System; Brakes,Yes
+INSP-000424,EQ-0041,2026-01-01,TECH-018,87,Good,None,Yes
+INSP-000425,EQ-0042,2024-01-01,TECH-037,81,Good,Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000426,EQ-0042,2024-04-01,TECH-020,81,Good,Structural Frame; Fluid Levels,Yes
+INSP-000427,EQ-0042,2024-07-01,TECH-022,79,Good,Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000428,EQ-0042,2024-10-01,TECH-011,79,Good,Brakes; Electrical Wiring; Safety Harness Points,Yes
+INSP-000429,EQ-0042,2025-04-01,TECH-035,76,Fair,Hydraulic System; Brakes; Electrical Wiring,Yes
+INSP-000430,EQ-0042,2025-07-01,TECH-021,81,Good,Structural Frame,Yes
+INSP-000431,EQ-0042,2026-01-01,TECH-029,78,Good,Brakes; Safety Harness Points,Yes
+INSP-000432,EQ-0042,2026-04-01,TECH-031,80,Good,Warning Lights/Alarms,Yes
+INSP-000433,EQ-0043,2023-07-01,TECH-014,82,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000434,EQ-0043,2023-10-01,TECH-032,78,Good,Tyres; Electrical Wiring; Safety Harness Points,Yes
+INSP-000435,EQ-0043,2024-01-01,TECH-005,74,Fair,Hydraulic System; Brakes; Electrical Wiring; Structural Frame; Fluid Levels,Yes
+INSP-000436,EQ-0043,2024-04-01,TECH-019,79,Good,Electrical Wiring; Fluid Levels,Yes
+INSP-000437,EQ-0043,2024-07-01,TECH-009,79,Good,Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000438,EQ-0043,2025-01-01,TECH-031,85,Good,None,Yes
+INSP-000439,EQ-0043,2025-04-01,TECH-002,79,Good,Safety Harness Points,Yes
+INSP-000440,EQ-0043,2025-10-01,TECH-034,73,Fair,Hydraulic System; Tyres; Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000441,EQ-0043,2026-01-01,TECH-010,83,Good,Hydraulic System,Yes
+INSP-000442,EQ-0043,2026-04-01,TECH-017,84,Good,Electrical Wiring,Yes
+INSP-000443,EQ-0044,2023-07-01,TECH-001,79,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000444,EQ-0044,2024-01-01,TECH-029,78,Good,Tyres; Structural Frame,Yes
+INSP-000445,EQ-0044,2024-07-01,TECH-030,78,Good,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000446,EQ-0044,2025-01-01,TECH-029,77,Fair,Structural Frame; Fluid Levels,Yes
+INSP-000447,EQ-0044,2025-07-01,TECH-021,82,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000448,EQ-0044,2025-10-01,TECH-009,80,Good,Tyres,Yes
+INSP-000449,EQ-0044,2026-01-01,TECH-031,74,Fair,Brakes; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000450,EQ-0044,2026-04-01,TECH-019,78,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000451,EQ-0045,2023-07-01,TECH-007,89,Good,None,Yes
+INSP-000452,EQ-0045,2024-04-01,TECH-003,72,Fair,Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000453,EQ-0045,2024-07-01,TECH-008,77,Fair,Hydraulic System; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000454,EQ-0045,2024-10-01,TECH-022,82,Good,Fluid Levels,Yes
+INSP-000455,EQ-0045,2025-01-01,TECH-020,83,Good,Structural Frame; Fluid Levels,Yes
+INSP-000456,EQ-0045,2025-04-01,TECH-025,84,Good,Warning Lights/Alarms,Yes
+INSP-000457,EQ-0045,2025-07-01,TECH-028,82,Good,None,Yes
+INSP-000458,EQ-0045,2025-10-01,TECH-019,77,Fair,Hydraulic System; Tyres; Structural Frame; Fluid Levels,Yes
+INSP-000459,EQ-0045,2026-01-01,TECH-031,86,Good,None,Yes
+INSP-000460,EQ-0045,2026-04-01,TECH-006,68,Fair,Brakes; Tyres; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000461,EQ-0046,2023-10-01,TECH-010,78,Good,Hydraulic System; Brakes; Electrical Wiring,Yes
+INSP-000462,EQ-0046,2024-01-01,TECH-017,77,Fair,Structural Frame,Yes
+INSP-000463,EQ-0046,2024-04-01,TECH-006,78,Good,Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000464,EQ-0046,2024-07-01,TECH-013,82,Good,Fluid Levels,Yes
+INSP-000465,EQ-0046,2024-10-01,TECH-035,72,Fair,Brakes; Electrical Wiring; Safety Harness Points; Fluid Levels,Yes
+INSP-000466,EQ-0046,2025-01-01,TECH-035,78,Good,Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000467,EQ-0046,2025-04-01,TECH-036,79,Good,Tyres; Electrical Wiring,Yes
+INSP-000468,EQ-0046,2025-10-01,TECH-022,81,Good,Safety Harness Points,Yes
+INSP-000469,EQ-0046,2026-01-01,TECH-030,78,Good,Tyres; Electrical Wiring; Safety Harness Points,Yes
+INSP-000470,EQ-0046,2026-04-01,TECH-011,84,Good,Tyres,Yes
+INSP-000471,EQ-0047,2023-07-01,TECH-017,84,Good,None,Yes
+INSP-000472,EQ-0047,2023-10-01,TECH-021,80,Good,Brakes,Yes
+INSP-000473,EQ-0047,2024-04-01,TECH-012,74,Fair,Safety Harness Points; Fluid Levels,Yes
+INSP-000474,EQ-0047,2024-07-01,TECH-006,77,Fair,Tyres; Electrical Wiring,Yes
+INSP-000475,EQ-0047,2024-10-01,TECH-040,76,Fair,Fluid Levels,Yes
+INSP-000476,EQ-0047,2025-01-01,TECH-029,77,Fair,Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000477,EQ-0047,2025-04-01,TECH-035,76,Fair,Hydraulic System; Tyres; Fluid Levels,Yes
+INSP-000478,EQ-0047,2025-07-01,TECH-034,84,Good,Structural Frame,Yes
+INSP-000479,EQ-0047,2026-01-01,TECH-010,75,Fair,Hydraulic System; Electrical Wiring; Structural Frame,Yes
+INSP-000480,EQ-0047,2026-04-01,TECH-017,80,Good,Electrical Wiring; Fluid Levels,Yes
+INSP-000481,EQ-0048,2023-07-01,TECH-009,74,Fair,Electrical Wiring; Structural Frame; Safety Harness Points,Yes
+INSP-000482,EQ-0048,2023-10-01,TECH-019,83,Good,None,Yes
+INSP-000483,EQ-0048,2024-01-01,TECH-020,83,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000484,EQ-0048,2024-07-01,TECH-023,70,Fair,Brakes; Electrical Wiring; Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000485,EQ-0048,2025-01-01,TECH-015,83,Good,Structural Frame,Yes
+INSP-000486,EQ-0048,2025-10-01,TECH-031,77,Fair,Tyres; Structural Frame,Yes
+INSP-000487,EQ-0048,2026-01-01,TECH-026,77,Fair,Tyres; Electrical Wiring,Yes
+INSP-000488,EQ-0048,2026-04-01,TECH-040,80,Good,Electrical Wiring; Safety Harness Points,Yes
+INSP-000489,EQ-0049,2023-07-01,TECH-032,83,Good,None,Yes
+INSP-000490,EQ-0049,2023-10-01,TECH-019,78,Good,Fluid Levels,Yes
+INSP-000491,EQ-0049,2024-01-01,TECH-019,78,Good,Electrical Wiring; Safety Harness Points,Yes
+INSP-000492,EQ-0049,2024-04-01,TECH-034,76,Fair,Tyres; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000493,EQ-0049,2024-07-01,TECH-016,81,Good,Brakes,Yes
+INSP-000494,EQ-0049,2024-10-01,TECH-021,75,Fair,Tyres; Safety Harness Points; Fluid Levels,Yes
+INSP-000495,EQ-0049,2025-01-01,TECH-015,86,Good,Hydraulic System,Yes
+INSP-000496,EQ-0049,2025-04-01,TECH-004,78,Good,Hydraulic System; Tyres; Fluid Levels,Yes
+INSP-000497,EQ-0049,2025-07-01,TECH-012,81,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000498,EQ-0049,2025-10-01,TECH-001,80,Good,Electrical Wiring,Yes
+INSP-000499,EQ-0049,2026-04-01,TECH-011,79,Good,Hydraulic System; Tyres,Yes
+INSP-000500,EQ-0050,2023-07-01,TECH-023,83,Good,None,Yes
+INSP-000501,EQ-0050,2023-10-01,TECH-008,80,Good,Tyres; Electrical Wiring; Fluid Levels,Yes
+INSP-000502,EQ-0050,2024-04-01,TECH-031,86,Good,Electrical Wiring,Yes
+INSP-000503,EQ-0050,2024-07-01,TECH-009,82,Good,Hydraulic System,Yes
+INSP-000504,EQ-0050,2024-10-01,TECH-012,79,Good,Brakes,Yes
+INSP-000505,EQ-0050,2025-01-01,TECH-018,82,Good,Hydraulic System; Tyres,Yes
+INSP-000506,EQ-0050,2025-04-01,TECH-004,76,Fair,Tyres; Structural Frame,Yes
+INSP-000507,EQ-0050,2025-07-01,TECH-022,81,Good,Safety Harness Points,Yes
+INSP-000508,EQ-0050,2025-10-01,TECH-019,83,Good,None,Yes
+INSP-000509,EQ-0050,2026-01-01,TECH-029,76,Fair,Brakes; Tyres; Fluid Levels,Yes
+INSP-000510,EQ-0050,2026-04-01,TECH-038,75,Fair,Brakes; Tyres; Structural Frame; Fluid Levels,Yes
+INSP-000511,EQ-0051,2023-07-01,TECH-028,75,Fair,Hydraulic System; Brakes; Tyres,Yes
+INSP-000512,EQ-0051,2024-01-01,TECH-010,81,Good,Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000513,EQ-0051,2024-04-01,TECH-016,82,Good,Tyres; Electrical Wiring,Yes
+INSP-000514,EQ-0051,2024-07-01,TECH-025,77,Fair,Tyres; Electrical Wiring; Safety Harness Points,Yes
+INSP-000515,EQ-0051,2025-01-01,TECH-034,78,Good,Electrical Wiring,Yes
+INSP-000516,EQ-0051,2025-04-01,TECH-034,74,Fair,Brakes; Tyres,Yes
+INSP-000517,EQ-0051,2025-07-01,TECH-020,84,Good,Fluid Levels,Yes
+INSP-000518,EQ-0051,2025-10-01,TECH-039,83,Good,Warning Lights/Alarms,Yes
+INSP-000519,EQ-0051,2026-01-01,TECH-026,79,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000520,EQ-0052,2023-07-01,TECH-020,74,Fair,Hydraulic System; Structural Frame; Safety Harness Points,Yes
+INSP-000521,EQ-0052,2023-10-01,TECH-032,74,Fair,Electrical Wiring; Structural Frame; Safety Harness Points,Yes
+INSP-000522,EQ-0052,2024-01-01,TECH-017,87,Good,Brakes; Fluid Levels,Yes
+INSP-000523,EQ-0052,2024-04-01,TECH-023,75,Fair,Brakes; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000524,EQ-0052,2024-07-01,TECH-024,77,Fair,Hydraulic System; Fluid Levels,Yes
+INSP-000525,EQ-0052,2025-01-01,TECH-030,79,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000526,EQ-0052,2025-04-01,TECH-035,80,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000527,EQ-0052,2025-10-01,TECH-006,78,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000528,EQ-0052,2026-04-01,TECH-007,84,Good,Hydraulic System; Structural Frame,Yes
+INSP-000529,EQ-0053,2023-10-01,TECH-012,77,Fair,Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000530,EQ-0053,2024-01-01,TECH-009,76,Fair,Hydraulic System; Safety Harness Points,Yes
+INSP-000531,EQ-0053,2024-07-01,TECH-009,76,Fair,Brakes; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000532,EQ-0053,2024-10-01,TECH-028,71,Fair,Hydraulic System; Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000533,EQ-0053,2025-01-01,TECH-024,80,Good,Tyres,Yes
+INSP-000534,EQ-0053,2025-07-01,TECH-011,85,Good,None,Yes
+INSP-000535,EQ-0053,2025-10-01,TECH-022,78,Good,Tyres; Fluid Levels,Yes
+INSP-000536,EQ-0053,2026-01-01,TECH-037,77,Fair,Safety Harness Points,Yes
+INSP-000537,EQ-0053,2026-04-01,TECH-007,79,Good,Tyres; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000538,EQ-0054,2023-07-01,TECH-040,74,Fair,Hydraulic System; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000539,EQ-0054,2023-10-01,TECH-005,73,Fair,Hydraulic System; Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000540,EQ-0054,2024-01-01,TECH-020,81,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000541,EQ-0054,2024-04-01,TECH-026,81,Good,Tyres; Electrical Wiring,Yes
+INSP-000542,EQ-0054,2024-07-01,TECH-031,78,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000543,EQ-0054,2024-10-01,TECH-038,78,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000544,EQ-0054,2025-01-01,TECH-033,79,Good,Brakes; Electrical Wiring,Yes
+INSP-000545,EQ-0054,2025-04-01,TECH-028,72,Fair,Brakes; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000546,EQ-0054,2025-07-01,TECH-012,78,Good,Brakes; Safety Harness Points,Yes
+INSP-000547,EQ-0054,2025-10-01,TECH-029,75,Fair,Tyres; Electrical Wiring; Safety Harness Points,Yes
+INSP-000548,EQ-0054,2026-01-01,TECH-014,84,Good,None,Yes
+INSP-000549,EQ-0054,2026-04-01,TECH-004,78,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000550,EQ-0055,2023-07-01,TECH-032,78,Good,Structural Frame; Fluid Levels,Yes
+INSP-000551,EQ-0055,2023-10-01,TECH-014,75,Fair,Hydraulic System; Brakes; Structural Frame; Fluid Levels,Yes
+INSP-000552,EQ-0055,2024-01-01,TECH-015,75,Fair,Hydraulic System; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000553,EQ-0055,2024-04-01,TECH-039,84,Good,None,Yes
+INSP-000554,EQ-0055,2024-07-01,TECH-037,72,Fair,Hydraulic System; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000555,EQ-0055,2025-01-01,TECH-037,78,Good,Tyres; Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000556,EQ-0055,2025-04-01,TECH-022,76,Fair,Hydraulic System; Brakes; Tyres; Electrical Wiring,Yes
+INSP-000557,EQ-0055,2025-07-01,TECH-031,75,Fair,Brakes; Safety Harness Points,Yes
+INSP-000558,EQ-0055,2025-10-01,TECH-033,84,Good,Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000559,EQ-0055,2026-01-01,TECH-014,83,Good,Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000560,EQ-0055,2026-04-01,TECH-033,73,Fair,Hydraulic System; Tyres; Electrical Wiring; Structural Frame; Safety Harness Points,Yes
+INSP-000561,EQ-0056,2023-07-01,TECH-026,77,Fair,Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000562,EQ-0056,2023-10-01,TECH-020,79,Good,Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000563,EQ-0056,2024-01-01,TECH-014,78,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000564,EQ-0056,2024-04-01,TECH-017,77,Fair,Hydraulic System; Structural Frame,Yes
+INSP-000565,EQ-0056,2024-10-01,TECH-037,77,Fair,Brakes; Warning Lights/Alarms,Yes
+INSP-000566,EQ-0056,2025-01-01,TECH-005,72,Fair,Structural Frame; Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000567,EQ-0056,2025-04-01,TECH-028,72,Fair,Hydraulic System; Safety Harness Points; Fluid Levels,Yes
+INSP-000568,EQ-0056,2025-07-01,TECH-018,77,Fair,Hydraulic System; Tyres; Safety Harness Points,Yes
+INSP-000569,EQ-0056,2025-10-01,TECH-009,73,Fair,Hydraulic System; Brakes; Structural Frame; Fluid Levels,Yes
+INSP-000570,EQ-0056,2026-01-01,TECH-033,78,Good,Structural Frame,Yes
+INSP-000571,EQ-0056,2026-04-01,TECH-011,76,Fair,Hydraulic System; Fluid Levels,Yes
+INSP-000572,EQ-0057,2023-07-01,TECH-026,82,Good,None,Yes
+INSP-000573,EQ-0057,2023-10-01,TECH-011,79,Good,Brakes; Tyres,Yes
+INSP-000574,EQ-0057,2024-01-01,TECH-031,77,Fair,Brakes; Electrical Wiring,Yes
+INSP-000575,EQ-0057,2024-04-01,TECH-014,74,Fair,Electrical Wiring; Fluid Levels,Yes
+INSP-000576,EQ-0057,2024-07-01,TECH-032,80,Good,Structural Frame,Yes
+INSP-000577,EQ-0057,2024-10-01,TECH-030,84,Good,None,Yes
+INSP-000578,EQ-0057,2025-01-01,TECH-008,83,Good,Tyres,Yes
+INSP-000579,EQ-0057,2025-07-01,TECH-037,76,Fair,Hydraulic System; Brakes,Yes
+INSP-000580,EQ-0057,2026-01-01,TECH-016,82,Good,Hydraulic System,Yes
+INSP-000581,EQ-0057,2026-04-01,TECH-025,80,Good,Tyres; Electrical Wiring; Safety Harness Points,Yes
+INSP-000582,EQ-0058,2023-07-01,TECH-002,78,Good,Hydraulic System,Yes
+INSP-000583,EQ-0058,2023-10-01,TECH-014,83,Good,Tyres; Warning Lights/Alarms,Yes
+INSP-000584,EQ-0058,2024-01-01,TECH-028,77,Fair,Electrical Wiring; Fluid Levels,Yes
+INSP-000585,EQ-0058,2024-07-01,TECH-024,78,Good,Structural Frame,Yes
+INSP-000586,EQ-0058,2024-10-01,TECH-028,74,Fair,Hydraulic System; Tyres; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000587,EQ-0058,2025-04-01,TECH-037,66,Fair,Brakes; Tyres; Electrical Wiring; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000588,EQ-0058,2025-07-01,TECH-017,74,Fair,Tyres; Fluid Levels,Yes
+INSP-000589,EQ-0058,2025-10-01,TECH-039,77,Fair,Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000590,EQ-0058,2026-01-01,TECH-002,80,Good,Tyres; Structural Frame,Yes
+INSP-000591,EQ-0059,2023-10-01,TECH-025,80,Good,Electrical Wiring; Safety Harness Points,Yes
+INSP-000592,EQ-0059,2024-01-01,TECH-040,86,Good,Tyres,Yes
+INSP-000593,EQ-0059,2024-04-01,TECH-025,81,Good,Hydraulic System,Yes
+INSP-000594,EQ-0059,2024-10-01,TECH-005,77,Fair,Hydraulic System; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000595,EQ-0059,2025-01-01,TECH-031,83,Good,Tyres; Electrical Wiring,Yes
+INSP-000596,EQ-0059,2025-04-01,TECH-003,81,Good,Brakes; Structural Frame,Yes
+INSP-000597,EQ-0059,2026-01-01,TECH-030,76,Fair,Brakes; Electrical Wiring; Fluid Levels,Yes
+INSP-000598,EQ-0059,2026-04-01,TECH-009,76,Fair,Hydraulic System; Tyres; Electrical Wiring,Yes
+INSP-000599,EQ-0060,2023-07-01,TECH-036,81,Good,Electrical Wiring,Yes
+INSP-000600,EQ-0060,2023-10-01,TECH-040,82,Good,None,Yes
+INSP-000601,EQ-0060,2024-01-01,TECH-031,84,Good,Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000602,EQ-0060,2024-04-01,TECH-014,78,Good,Tyres,Yes
+INSP-000603,EQ-0060,2024-07-01,TECH-023,81,Good,Tyres; Structural Frame,Yes
+INSP-000604,EQ-0060,2024-10-01,TECH-016,74,Fair,Hydraulic System; Tyres; Electrical Wiring,Yes
+INSP-000605,EQ-0060,2025-01-01,TECH-022,78,Good,Tyres; Structural Frame,Yes
+INSP-000606,EQ-0060,2025-04-01,TECH-001,76,Fair,Brakes; Structural Frame,Yes
+INSP-000607,EQ-0060,2025-10-01,TECH-028,72,Fair,Brakes; Structural Frame; Fluid Levels,Yes
+INSP-000608,EQ-0060,2026-01-01,TECH-006,80,Good,Brakes; Electrical Wiring,Yes
+INSP-000609,EQ-0061,2023-07-01,TECH-014,77,Fair,Tyres,Yes
+INSP-000610,EQ-0061,2023-10-01,TECH-009,83,Good,Electrical Wiring; Fluid Levels,Yes
+INSP-000611,EQ-0061,2024-01-01,TECH-034,80,Good,Hydraulic System; Tyres; Warning Lights/Alarms,Yes
+INSP-000612,EQ-0061,2024-04-01,TECH-005,74,Fair,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000613,EQ-0061,2024-10-01,TECH-029,80,Good,Electrical Wiring,Yes
+INSP-000614,EQ-0061,2025-01-01,TECH-036,78,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000615,EQ-0061,2025-04-01,TECH-035,78,Good,Hydraulic System; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000616,EQ-0061,2025-07-01,TECH-035,83,Good,None,Yes
+INSP-000617,EQ-0061,2025-10-01,TECH-015,76,Fair,Hydraulic System; Tyres; Structural Frame,Yes
+INSP-000618,EQ-0061,2026-01-01,TECH-036,79,Good,Brakes; Safety Harness Points,Yes
+INSP-000619,EQ-0061,2026-04-01,TECH-029,75,Fair,Hydraulic System; Brakes; Tyres,Yes
+INSP-000620,EQ-0062,2023-07-01,TECH-035,79,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000621,EQ-0062,2024-04-01,TECH-006,78,Good,Hydraulic System; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000622,EQ-0062,2024-07-01,TECH-016,74,Fair,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000623,EQ-0062,2024-10-01,TECH-017,85,Good,Structural Frame; Fluid Levels,Yes
+INSP-000624,EQ-0062,2025-01-01,TECH-001,82,Good,None,Yes
+INSP-000625,EQ-0062,2025-04-01,TECH-012,79,Good,Brakes; Tyres; Safety Harness Points,Yes
+INSP-000626,EQ-0062,2025-07-01,TECH-005,80,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000627,EQ-0062,2025-10-01,TECH-006,79,Good,Tyres,Yes
+INSP-000628,EQ-0062,2026-01-01,TECH-029,89,Good,Hydraulic System,Yes
+INSP-000629,EQ-0062,2026-04-01,TECH-018,82,Good,Warning Lights/Alarms,Yes
+INSP-000630,EQ-0063,2023-07-01,TECH-031,83,Good,Brakes,Yes
+INSP-000631,EQ-0063,2023-10-01,TECH-005,87,Good,Safety Harness Points,Yes
+INSP-000632,EQ-0063,2024-01-01,TECH-036,80,Good,Structural Frame,Yes
+INSP-000633,EQ-0063,2024-04-01,TECH-010,81,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000634,EQ-0063,2024-07-01,TECH-023,84,Good,None,Yes
+INSP-000635,EQ-0063,2024-10-01,TECH-013,77,Fair,Tyres; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000636,EQ-0063,2025-01-01,TECH-035,82,Good,Tyres; Warning Lights/Alarms,Yes
+INSP-000637,EQ-0063,2025-04-01,TECH-017,87,Good,Brakes; Fluid Levels,Yes
+INSP-000638,EQ-0063,2025-07-01,TECH-003,78,Good,Electrical Wiring; Fluid Levels,Yes
+INSP-000639,EQ-0063,2025-10-01,TECH-022,81,Good,None,Yes
+INSP-000640,EQ-0063,2026-01-01,TECH-023,81,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000641,EQ-0063,2026-04-01,TECH-006,72,Fair,Hydraulic System; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000642,EQ-0064,2023-07-01,TECH-027,86,Good,Brakes,Yes
+INSP-000643,EQ-0064,2023-10-01,TECH-014,79,Good,Brakes; Structural Frame; Fluid Levels,Yes
+INSP-000644,EQ-0064,2024-01-01,TECH-003,79,Good,Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000645,EQ-0064,2024-04-01,TECH-039,78,Good,Tyres; Structural Frame,Yes
+INSP-000646,EQ-0064,2024-07-01,TECH-020,79,Good,Electrical Wiring,Yes
+INSP-000647,EQ-0064,2024-10-01,TECH-003,79,Good,Safety Harness Points,Yes
+INSP-000648,EQ-0064,2025-01-01,TECH-025,85,Good,None,Yes
+INSP-000649,EQ-0064,2025-07-01,TECH-036,81,Good,Hydraulic System; Electrical Wiring,Yes
+INSP-000650,EQ-0064,2025-10-01,TECH-008,82,Good,Safety Harness Points,Yes
+INSP-000651,EQ-0064,2026-01-01,TECH-035,74,Fair,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000652,EQ-0065,2023-07-01,TECH-001,77,Fair,Hydraulic System; Tyres; Safety Harness Points,Yes
+INSP-000653,EQ-0065,2024-01-01,TECH-010,76,Fair,Hydraulic System; Safety Harness Points,Yes
+INSP-000654,EQ-0065,2024-04-01,TECH-006,72,Fair,Electrical Wiring; Structural Frame; Fluid Levels,Yes
+INSP-000655,EQ-0065,2024-07-01,TECH-038,78,Good,Brakes; Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000656,EQ-0065,2024-10-01,TECH-026,83,Good,Tyres,Yes
+INSP-000657,EQ-0065,2025-01-01,TECH-037,72,Fair,Hydraulic System; Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000658,EQ-0065,2025-04-01,TECH-009,83,Good,Warning Lights/Alarms,Yes
+INSP-000659,EQ-0065,2025-10-01,TECH-010,79,Good,Hydraulic System; Tyres; Electrical Wiring,Yes
+INSP-000660,EQ-0065,2026-01-01,TECH-012,80,Good,Electrical Wiring; Safety Harness Points,Yes
+INSP-000661,EQ-0066,2023-07-01,TECH-003,71,Fair,Hydraulic System; Brakes; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000662,EQ-0066,2023-10-01,TECH-011,81,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000663,EQ-0066,2024-04-01,TECH-031,78,Good,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000664,EQ-0066,2024-07-01,TECH-018,80,Good,Structural Frame; Fluid Levels,Yes
+INSP-000665,EQ-0066,2024-10-01,TECH-014,87,Good,Hydraulic System,Yes
+INSP-000666,EQ-0066,2025-01-01,TECH-025,83,Good,None,Yes
+INSP-000667,EQ-0066,2025-04-01,TECH-025,79,Good,Hydraulic System; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000668,EQ-0066,2025-07-01,TECH-039,82,Good,Electrical Wiring,Yes
+INSP-000669,EQ-0066,2026-01-01,TECH-010,76,Fair,Tyres; Warning Lights/Alarms,Yes
+INSP-000670,EQ-0066,2026-04-01,TECH-012,86,Good,None,Yes
+INSP-000671,EQ-0067,2023-07-01,TECH-040,76,Fair,Electrical Wiring; Structural Frame,Yes
+INSP-000672,EQ-0067,2023-10-01,TECH-007,76,Fair,Brakes; Tyres,Yes
+INSP-000673,EQ-0067,2024-01-01,TECH-023,73,Fair,Brakes; Tyres; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000674,EQ-0067,2024-04-01,TECH-020,76,Fair,Tyres; Safety Harness Points; Fluid Levels,Yes
+INSP-000675,EQ-0067,2024-07-01,TECH-013,74,Fair,Hydraulic System; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000676,EQ-0067,2024-10-01,TECH-019,83,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000677,EQ-0067,2025-04-01,TECH-017,78,Good,Hydraulic System; Tyres; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000678,EQ-0067,2025-07-01,TECH-013,77,Fair,Tyres; Warning Lights/Alarms,Yes
+INSP-000679,EQ-0067,2026-01-01,TECH-008,82,Good,Structural Frame,Yes
+INSP-000680,EQ-0067,2026-04-01,TECH-009,88,Good,None,Yes
+INSP-000681,EQ-0068,2023-07-01,TECH-028,80,Good,Brakes,Yes
+INSP-000682,EQ-0068,2023-10-01,TECH-034,83,Good,Tyres; Warning Lights/Alarms,Yes
+INSP-000683,EQ-0068,2024-01-01,TECH-016,71,Fair,Hydraulic System; Brakes; Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000684,EQ-0068,2024-04-01,TECH-027,75,Fair,Hydraulic System; Tyres,Yes
+INSP-000685,EQ-0068,2024-07-01,TECH-028,77,Fair,Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000686,EQ-0068,2024-10-01,TECH-011,74,Fair,Brakes; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000687,EQ-0068,2025-01-01,TECH-021,76,Fair,Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000688,EQ-0068,2025-04-01,TECH-006,82,Good,None,Yes
+INSP-000689,EQ-0068,2025-07-01,TECH-008,82,Good,Structural Frame,Yes
+INSP-000690,EQ-0068,2025-10-01,TECH-003,81,Good,Hydraulic System,Yes
+INSP-000691,EQ-0068,2026-01-01,TECH-036,75,Fair,Electrical Wiring; Structural Frame; Safety Harness Points,Yes
+INSP-000692,EQ-0068,2026-04-01,TECH-006,85,Good,Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000693,EQ-0069,2023-10-01,TECH-020,78,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000694,EQ-0069,2024-01-01,TECH-023,75,Fair,Tyres; Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000695,EQ-0069,2024-04-01,TECH-028,83,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000696,EQ-0069,2024-07-01,TECH-009,82,Good,None,Yes
+INSP-000697,EQ-0069,2025-01-01,TECH-009,75,Fair,Hydraulic System; Brakes; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000698,EQ-0069,2025-07-01,TECH-017,79,Good,Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000699,EQ-0069,2025-10-01,TECH-019,76,Fair,Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000700,EQ-0070,2023-07-01,TECH-015,78,Good,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000701,EQ-0070,2023-10-01,TECH-011,81,Good,Electrical Wiring; Safety Harness Points,Yes
+INSP-000702,EQ-0070,2024-04-01,TECH-001,74,Fair,Hydraulic System; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000703,EQ-0070,2024-07-01,TECH-032,76,Fair,Electrical Wiring; Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000704,EQ-0070,2024-10-01,TECH-012,80,Good,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000705,EQ-0070,2025-01-01,TECH-029,84,Good,Hydraulic System; Structural Frame,Yes
+INSP-000706,EQ-0070,2025-04-01,TECH-004,85,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000707,EQ-0070,2025-07-01,TECH-028,80,Good,Electrical Wiring; Structural Frame; Safety Harness Points,Yes
+INSP-000708,EQ-0070,2025-10-01,TECH-036,85,Good,None,Yes
+INSP-000709,EQ-0070,2026-01-01,TECH-037,78,Good,Hydraulic System; Tyres; Warning Lights/Alarms,Yes
+INSP-000710,EQ-0070,2026-04-01,TECH-006,75,Fair,Brakes; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000711,EQ-0071,2023-07-01,TECH-003,79,Good,Electrical Wiring; Structural Frame; Fluid Levels,Yes
+INSP-000712,EQ-0071,2023-10-01,TECH-019,74,Fair,Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000713,EQ-0071,2024-01-01,TECH-032,78,Good,Hydraulic System; Brakes; Electrical Wiring,Yes
+INSP-000714,EQ-0071,2024-04-01,TECH-040,82,Good,Electrical Wiring; Safety Harness Points,Yes
+INSP-000715,EQ-0071,2024-07-01,TECH-039,83,Good,Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000716,EQ-0071,2025-01-01,TECH-008,79,Good,Fluid Levels,Yes
+INSP-000717,EQ-0071,2025-04-01,TECH-033,78,Good,Warning Lights/Alarms,Yes
+INSP-000718,EQ-0071,2025-07-01,TECH-030,84,Good,Safety Harness Points,Yes
+INSP-000719,EQ-0071,2025-10-01,TECH-017,79,Good,Brakes,Yes
+INSP-000720,EQ-0071,2026-01-01,TECH-034,80,Good,Electrical Wiring; Safety Harness Points,Yes
+INSP-000721,EQ-0071,2026-04-01,TECH-030,86,Good,Electrical Wiring,Yes
+INSP-000722,EQ-0072,2023-07-01,TECH-024,79,Good,Hydraulic System; Tyres,Yes
+INSP-000723,EQ-0072,2023-10-01,TECH-021,76,Fair,Hydraulic System; Electrical Wiring,Yes
+INSP-000724,EQ-0072,2024-01-01,TECH-038,72,Fair,Tyres; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000725,EQ-0072,2024-04-01,TECH-011,85,Good,Electrical Wiring,Yes
+INSP-000726,EQ-0072,2024-10-01,TECH-002,82,Good,None,Yes
+INSP-000727,EQ-0072,2025-01-01,TECH-015,69,Fair,Tyres; Electrical Wiring; Safety Harness Points,Yes
+INSP-000728,EQ-0072,2025-04-01,TECH-001,73,Fair,Brakes; Structural Frame; Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000729,EQ-0072,2025-07-01,TECH-005,79,Good,Brakes; Tyres; Electrical Wiring,Yes
+INSP-000730,EQ-0072,2025-10-01,TECH-026,81,Good,Hydraulic System; Electrical Wiring,Yes
+INSP-000731,EQ-0072,2026-01-01,TECH-036,81,Good,Electrical Wiring,Yes
+INSP-000732,EQ-0072,2026-04-01,TECH-025,85,Good,None,Yes
+INSP-000733,EQ-0073,2023-07-01,TECH-017,77,Fair,Structural Frame; Safety Harness Points,Yes
+INSP-000734,EQ-0073,2023-10-01,TECH-039,78,Good,Brakes; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000735,EQ-0073,2024-01-01,TECH-006,78,Good,Electrical Wiring; Structural Frame; Safety Harness Points,Yes
+INSP-000736,EQ-0073,2024-04-01,TECH-038,81,Good,Warning Lights/Alarms,Yes
+INSP-000737,EQ-0073,2024-07-01,TECH-006,80,Good,Brakes,Yes
+INSP-000738,EQ-0073,2024-10-01,TECH-011,78,Good,Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000739,EQ-0073,2025-01-01,TECH-021,68,Fair,Hydraulic System; Brakes; Tyres; Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000740,EQ-0073,2025-07-01,TECH-023,84,Good,None,Yes
+INSP-000741,EQ-0073,2025-10-01,TECH-032,81,Good,Warning Lights/Alarms,Yes
+INSP-000742,EQ-0073,2026-01-01,TECH-002,72,Fair,Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000743,EQ-0073,2026-04-01,TECH-037,82,Good,Hydraulic System,Yes
+INSP-000744,EQ-0074,2023-07-01,TECH-013,76,Fair,Hydraulic System,Yes
+INSP-000745,EQ-0074,2023-10-01,TECH-031,79,Good,Hydraulic System; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000746,EQ-0074,2024-01-01,TECH-024,91,Excellent,None,Yes
+INSP-000747,EQ-0074,2024-07-01,TECH-039,83,Good,Brakes,Yes
+INSP-000748,EQ-0074,2025-01-01,TECH-030,75,Fair,Electrical Wiring; Safety Harness Points; Fluid Levels,Yes
+INSP-000749,EQ-0074,2025-04-01,TECH-028,75,Fair,Electrical Wiring,Yes
+INSP-000750,EQ-0074,2025-07-01,TECH-017,78,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000751,EQ-0074,2025-10-01,TECH-034,80,Good,Tyres,Yes
+INSP-000752,EQ-0074,2026-04-01,TECH-039,81,Good,Structural Frame,Yes
+INSP-000753,EQ-0075,2023-07-01,TECH-008,75,Fair,Electrical Wiring; Structural Frame,Yes
+INSP-000754,EQ-0075,2023-10-01,TECH-004,79,Good,Hydraulic System; Electrical Wiring; Structural Frame,Yes
+INSP-000755,EQ-0075,2024-01-01,TECH-016,77,Fair,Brakes,Yes
+INSP-000756,EQ-0075,2024-07-01,TECH-028,80,Good,None,Yes
+INSP-000757,EQ-0075,2024-10-01,TECH-014,80,Good,Brakes; Safety Harness Points; Fluid Levels,Yes
+INSP-000758,EQ-0075,2025-01-01,TECH-007,81,Good,Tyres; Fluid Levels,Yes
+INSP-000759,EQ-0075,2025-04-01,TECH-031,82,Good,Tyres; Warning Lights/Alarms,Yes
+INSP-000760,EQ-0075,2025-07-01,TECH-019,81,Good,Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000761,EQ-0075,2025-10-01,TECH-022,76,Fair,Tyres,Yes
+INSP-000762,EQ-0075,2026-01-01,TECH-023,76,Fair,Brakes; Safety Harness Points,Yes
+INSP-000763,EQ-0075,2026-04-01,TECH-023,76,Fair,Electrical Wiring; Structural Frame; Fluid Levels,Yes
+INSP-000764,EQ-0076,2023-07-01,TECH-004,76,Fair,Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000765,EQ-0076,2023-10-01,TECH-013,83,Good,None,Yes
+INSP-000766,EQ-0076,2024-01-01,TECH-010,79,Good,Hydraulic System; Structural Frame,Yes
+INSP-000767,EQ-0076,2024-04-01,TECH-037,83,Good,Safety Harness Points,Yes
+INSP-000768,EQ-0076,2024-07-01,TECH-005,80,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000769,EQ-0076,2024-10-01,TECH-019,79,Good,Tyres; Structural Frame,Yes
+INSP-000770,EQ-0076,2025-01-01,TECH-037,81,Good,Warning Lights/Alarms,Yes
+INSP-000771,EQ-0076,2025-04-01,TECH-008,80,Good,Electrical Wiring,Yes
+INSP-000772,EQ-0076,2025-07-01,TECH-038,82,Good,Brakes,Yes
+INSP-000773,EQ-0076,2025-10-01,TECH-018,78,Good,None,Yes
+INSP-000774,EQ-0076,2026-01-01,TECH-014,82,Good,Hydraulic System; Tyres; Fluid Levels,Yes
+INSP-000775,EQ-0076,2026-04-01,TECH-013,76,Fair,Hydraulic System; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000776,EQ-0077,2024-01-01,TECH-019,79,Good,Tyres,Yes
+INSP-000777,EQ-0077,2024-04-01,TECH-005,74,Fair,Hydraulic System; Brakes; Safety Harness Points,Yes
+INSP-000778,EQ-0077,2024-07-01,TECH-021,85,Good,Fluid Levels,Yes
+INSP-000779,EQ-0077,2025-01-01,TECH-029,81,Good,Fluid Levels,Yes
+INSP-000780,EQ-0077,2025-04-01,TECH-002,80,Good,Warning Lights/Alarms,Yes
+INSP-000781,EQ-0077,2025-10-01,TECH-007,77,Fair,Hydraulic System; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000782,EQ-0077,2026-04-01,TECH-002,77,Fair,Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000783,EQ-0078,2024-01-01,TECH-002,82,Good,Structural Frame; Fluid Levels,Yes
+INSP-000784,EQ-0078,2024-04-01,TECH-005,73,Fair,Hydraulic System; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000785,EQ-0078,2024-07-01,TECH-026,84,Good,Electrical Wiring,Yes
+INSP-000786,EQ-0078,2024-10-01,TECH-015,75,Fair,Hydraulic System; Tyres; Safety Harness Points,Yes
+INSP-000787,EQ-0078,2025-04-01,TECH-010,84,Good,Structural Frame,Yes
+INSP-000788,EQ-0078,2025-10-01,TECH-028,85,Good,Warning Lights/Alarms,Yes
+INSP-000789,EQ-0078,2026-01-01,TECH-040,82,Good,Electrical Wiring,Yes
+INSP-000790,EQ-0078,2026-04-01,TECH-020,80,Good,Hydraulic System; Brakes,Yes
+INSP-000791,EQ-0079,2023-07-01,TECH-001,80,Good,Safety Harness Points; Fluid Levels,Yes
+INSP-000792,EQ-0079,2023-10-01,TECH-039,84,Good,None,Yes
+INSP-000793,EQ-0079,2024-01-01,TECH-025,76,Fair,Hydraulic System; Tyres; Electrical Wiring,Yes
+INSP-000794,EQ-0079,2024-04-01,TECH-015,73,Fair,Hydraulic System; Electrical Wiring; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000795,EQ-0079,2024-07-01,TECH-009,84,Good,Hydraulic System,Yes
+INSP-000796,EQ-0079,2024-10-01,TECH-035,87,Good,Hydraulic System,Yes
+INSP-000797,EQ-0079,2025-01-01,TECH-022,75,Fair,Tyres; Structural Frame; Safety Harness Points,Yes
+INSP-000798,EQ-0079,2025-04-01,TECH-026,75,Fair,Hydraulic System; Structural Frame; Fluid Levels,Yes
+INSP-000799,EQ-0079,2025-07-01,TECH-008,85,Good,None,Yes
+INSP-000800,EQ-0079,2025-10-01,TECH-040,80,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000801,EQ-0079,2026-01-01,TECH-026,84,Good,Structural Frame,Yes
+INSP-000802,EQ-0079,2026-04-01,TECH-029,80,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000803,EQ-0080,2023-07-01,TECH-011,83,Good,Hydraulic System,Yes
+INSP-000804,EQ-0080,2023-10-01,TECH-015,72,Fair,Hydraulic System; Brakes; Electrical Wiring; Structural Frame,Yes
+INSP-000805,EQ-0080,2024-01-01,TECH-035,76,Fair,Hydraulic System; Electrical Wiring,Yes
+INSP-000806,EQ-0080,2024-04-01,TECH-020,78,Good,Hydraulic System; Electrical Wiring,Yes
+INSP-000807,EQ-0080,2024-07-01,TECH-029,88,Good,None,Yes
+INSP-000808,EQ-0080,2025-01-01,TECH-008,79,Good,Structural Frame; Fluid Levels,Yes
+INSP-000809,EQ-0080,2025-07-01,TECH-036,75,Fair,Hydraulic System; Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000810,EQ-0080,2025-10-01,TECH-012,83,Good,Hydraulic System; Tyres,Yes
+INSP-000811,EQ-0080,2026-01-01,TECH-030,76,Fair,Brakes; Fluid Levels,Yes
+INSP-000812,EQ-0080,2026-04-01,TECH-031,76,Fair,Electrical Wiring; Fluid Levels,Yes
+INSP-000813,EQ-0081,2023-07-01,TECH-022,79,Good,Electrical Wiring; Safety Harness Points,Yes
+INSP-000814,EQ-0081,2023-10-01,TECH-030,81,Good,Tyres,Yes
+INSP-000815,EQ-0081,2024-01-01,TECH-023,79,Good,Brakes; Electrical Wiring,Yes
+INSP-000816,EQ-0081,2024-04-01,TECH-031,73,Fair,Hydraulic System; Brakes; Electrical Wiring,Yes
+INSP-000817,EQ-0081,2024-07-01,TECH-038,74,Fair,Brakes; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000818,EQ-0081,2024-10-01,TECH-036,75,Fair,Tyres; Structural Frame; Safety Harness Points,Yes
+INSP-000819,EQ-0081,2025-01-01,TECH-027,76,Fair,Brakes; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000820,EQ-0081,2025-04-01,TECH-025,81,Good,Structural Frame,Yes
+INSP-000821,EQ-0081,2025-07-01,TECH-018,77,Fair,Tyres; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000822,EQ-0081,2025-10-01,TECH-020,84,Good,Warning Lights/Alarms,Yes
+INSP-000823,EQ-0081,2026-01-01,TECH-036,79,Good,Tyres; Structural Frame,Yes
+INSP-000824,EQ-0081,2026-04-01,TECH-016,79,Good,Brakes; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000825,EQ-0082,2023-07-01,TECH-033,77,Fair,Tyres; Electrical Wiring; Structural Frame; Fluid Levels,Yes
+INSP-000826,EQ-0082,2023-10-01,TECH-029,83,Good,Fluid Levels,Yes
+INSP-000827,EQ-0082,2024-01-01,TECH-020,79,Good,Brakes,Yes
+INSP-000828,EQ-0082,2024-04-01,TECH-039,76,Fair,Hydraulic System; Safety Harness Points,Yes
+INSP-000829,EQ-0082,2024-07-01,TECH-012,87,Good,None,Yes
+INSP-000830,EQ-0082,2025-01-01,TECH-003,80,Good,Fluid Levels,Yes
+INSP-000831,EQ-0082,2025-04-01,TECH-023,87,Good,Electrical Wiring,Yes
+INSP-000832,EQ-0082,2025-07-01,TECH-033,83,Good,None,Yes
+INSP-000833,EQ-0082,2025-10-01,TECH-028,79,Good,Safety Harness Points,Yes
+INSP-000834,EQ-0082,2026-01-01,TECH-026,85,Good,None,Yes
+INSP-000835,EQ-0082,2026-04-01,TECH-005,77,Fair,Tyres; Electrical Wiring; Structural Frame; Safety Harness Points,Yes
+INSP-000836,EQ-0083,2023-07-01,TECH-014,78,Good,Hydraulic System; Electrical Wiring,Yes
+INSP-000837,EQ-0083,2023-10-01,TECH-039,80,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000838,EQ-0083,2024-01-01,TECH-021,79,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000839,EQ-0083,2024-04-01,TECH-026,81,Good,Structural Frame,Yes
+INSP-000840,EQ-0083,2024-07-01,TECH-006,74,Fair,Brakes; Tyres; Safety Harness Points,Yes
+INSP-000841,EQ-0083,2024-10-01,TECH-017,78,Good,Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000842,EQ-0083,2025-01-01,TECH-003,73,Fair,Tyres; Electrical Wiring; Safety Harness Points; Fluid Levels,Yes
+INSP-000843,EQ-0083,2025-07-01,TECH-009,80,Good,Fluid Levels,Yes
+INSP-000844,EQ-0083,2025-10-01,TECH-001,70,Fair,Brakes; Tyres; Electrical Wiring; Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000845,EQ-0083,2026-01-01,TECH-009,81,Good,Brakes; Safety Harness Points,Yes
+INSP-000846,EQ-0083,2026-04-01,TECH-021,77,Fair,Hydraulic System; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-000847,EQ-0084,2023-07-01,TECH-008,81,Good,Tyres; Structural Frame,Yes
+INSP-000848,EQ-0084,2023-10-01,TECH-001,75,Fair,Structural Frame; Fluid Levels,Yes
+INSP-000849,EQ-0084,2024-01-01,TECH-024,78,Good,Fluid Levels,Yes
+INSP-000850,EQ-0084,2024-04-01,TECH-024,80,Good,Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000851,EQ-0084,2024-07-01,TECH-038,81,Good,Hydraulic System; Tyres,Yes
+INSP-000852,EQ-0084,2024-10-01,TECH-022,80,Good,Safety Harness Points; Fluid Levels,Yes
+INSP-000853,EQ-0084,2025-01-01,TECH-037,78,Good,Tyres; Structural Frame,Yes
+INSP-000854,EQ-0084,2025-04-01,TECH-025,84,Good,Electrical Wiring,Yes
+INSP-000855,EQ-0084,2025-07-01,TECH-027,81,Good,None,Yes
+INSP-000856,EQ-0084,2025-10-01,TECH-036,79,Good,Hydraulic System,Yes
+INSP-000857,EQ-0084,2026-01-01,TECH-003,72,Fair,Tyres; Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000858,EQ-0084,2026-04-01,TECH-025,81,Good,Electrical Wiring,Yes
+INSP-000859,EQ-0085,2023-07-01,TECH-029,82,Good,Tyres,Yes
+INSP-000860,EQ-0085,2024-01-01,TECH-027,77,Fair,Hydraulic System; Safety Harness Points,Yes
+INSP-000861,EQ-0085,2024-04-01,TECH-020,79,Good,Tyres; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000862,EQ-0085,2024-10-01,TECH-033,77,Fair,Brakes; Tyres; Electrical Wiring,Yes
+INSP-000863,EQ-0085,2025-01-01,TECH-035,83,Good,Brakes,Yes
+INSP-000864,EQ-0085,2025-04-01,TECH-036,81,Good,Brakes,Yes
+INSP-000865,EQ-0085,2025-07-01,TECH-002,82,Good,Hydraulic System; Structural Frame; Safety Harness Points,Yes
+INSP-000866,EQ-0085,2025-10-01,TECH-030,80,Good,Electrical Wiring,Yes
+INSP-000867,EQ-0086,2023-07-01,TECH-035,79,Good,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000868,EQ-0086,2023-10-01,TECH-003,81,Good,Tyres,Yes
+INSP-000869,EQ-0086,2024-01-01,TECH-007,80,Good,Electrical Wiring; Safety Harness Points,Yes
+INSP-000870,EQ-0086,2024-04-01,TECH-025,79,Good,Tyres; Warning Lights/Alarms,Yes
+INSP-000871,EQ-0086,2024-07-01,TECH-021,73,Fair,Hydraulic System; Electrical Wiring; Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000872,EQ-0086,2024-10-01,TECH-021,75,Fair,Hydraulic System,Yes
+INSP-000873,EQ-0086,2025-01-01,TECH-010,82,Good,Structural Frame,Yes
+INSP-000874,EQ-0086,2025-04-01,TECH-029,85,Good,None,Yes
+INSP-000875,EQ-0086,2025-07-01,TECH-017,80,Good,Brakes; Fluid Levels,Yes
+INSP-000876,EQ-0086,2025-10-01,TECH-035,80,Good,Tyres; Structural Frame,Yes
+INSP-000877,EQ-0086,2026-01-01,TECH-011,72,Fair,Brakes; Electrical Wiring; Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000878,EQ-0086,2026-04-01,TECH-037,82,Good,Tyres; Fluid Levels,Yes
+INSP-000879,EQ-0087,2023-07-01,TECH-029,80,Good,Tyres; Electrical Wiring,Yes
+INSP-000880,EQ-0087,2023-10-01,TECH-040,82,Good,Electrical Wiring,Yes
+INSP-000881,EQ-0087,2024-04-01,TECH-014,77,Fair,Safety Harness Points; Fluid Levels,Yes
+INSP-000882,EQ-0087,2024-07-01,TECH-021,79,Good,Hydraulic System; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000883,EQ-0087,2024-10-01,TECH-016,81,Good,Brakes; Safety Harness Points,Yes
+INSP-000884,EQ-0087,2025-01-01,TECH-030,81,Good,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000885,EQ-0087,2025-04-01,TECH-010,81,Good,Brakes,Yes
+INSP-000886,EQ-0087,2025-07-01,TECH-028,79,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000887,EQ-0087,2026-01-01,TECH-038,75,Fair,Hydraulic System; Tyres; Warning Lights/Alarms,Yes
+INSP-000888,EQ-0087,2026-04-01,TECH-005,74,Fair,Brakes; Electrical Wiring; Structural Frame; Safety Harness Points,Yes
+INSP-000889,EQ-0088,2023-07-01,TECH-026,73,Fair,Hydraulic System; Brakes; Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000890,EQ-0088,2023-10-01,TECH-006,77,Fair,Brakes; Structural Frame; Fluid Levels,Yes
+INSP-000891,EQ-0088,2024-04-01,TECH-007,75,Fair,Electrical Wiring; Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000892,EQ-0088,2024-07-01,TECH-009,74,Fair,Hydraulic System; Brakes; Structural Frame,Yes
+INSP-000893,EQ-0088,2024-10-01,TECH-004,74,Fair,Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000894,EQ-0088,2025-01-01,TECH-006,75,Fair,Hydraulic System; Brakes; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000895,EQ-0088,2025-07-01,TECH-015,73,Fair,Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000896,EQ-0088,2026-01-01,TECH-006,80,Good,Fluid Levels,Yes
+INSP-000897,EQ-0088,2026-04-01,TECH-010,77,Fair,Tyres; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000898,EQ-0089,2023-07-01,TECH-015,79,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000899,EQ-0089,2023-10-01,TECH-036,87,Good,None,Yes
+INSP-000900,EQ-0089,2024-01-01,TECH-006,76,Fair,Structural Frame; Warning Lights/Alarms,Yes
+INSP-000901,EQ-0089,2024-04-01,TECH-027,82,Good,Electrical Wiring,Yes
+INSP-000902,EQ-0089,2024-07-01,TECH-028,75,Fair,Hydraulic System,Yes
+INSP-000903,EQ-0089,2024-10-01,TECH-014,87,Good,None,Yes
+INSP-000904,EQ-0089,2025-01-01,TECH-036,79,Good,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000905,EQ-0089,2025-04-01,TECH-026,83,Good,Fluid Levels,Yes
+INSP-000906,EQ-0089,2025-07-01,TECH-039,81,Good,Tyres; Fluid Levels,Yes
+INSP-000907,EQ-0089,2025-10-01,TECH-040,79,Good,Hydraulic System; Structural Frame,Yes
+INSP-000908,EQ-0089,2026-01-01,TECH-010,76,Fair,Tyres; Structural Frame; Safety Harness Points,Yes
+INSP-000909,EQ-0089,2026-04-01,TECH-006,76,Fair,Fluid Levels,Yes
+INSP-000910,EQ-0090,2023-07-01,TECH-009,78,Good,Hydraulic System; Brakes; Electrical Wiring,Yes
+INSP-000911,EQ-0090,2023-10-01,TECH-038,79,Good,Tyres; Safety Harness Points,Yes
+INSP-000912,EQ-0090,2024-01-01,TECH-020,81,Good,Safety Harness Points,Yes
+INSP-000913,EQ-0090,2024-04-01,TECH-022,74,Fair,Hydraulic System; Tyres; Structural Frame; Safety Harness Points,Yes
+INSP-000914,EQ-0090,2024-07-01,TECH-027,86,Good,None,Yes
+INSP-000915,EQ-0090,2024-10-01,TECH-030,82,Good,None,Yes
+INSP-000916,EQ-0090,2025-01-01,TECH-007,77,Fair,Electrical Wiring; Safety Harness Points,Yes
+INSP-000917,EQ-0090,2025-10-01,TECH-011,79,Good,Hydraulic System; Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000918,EQ-0090,2026-01-01,TECH-010,75,Fair,Hydraulic System; Structural Frame; Safety Harness Points,Yes
+INSP-000919,EQ-0090,2026-04-01,TECH-037,82,Good,None,Yes
+INSP-000920,EQ-0091,2023-07-01,TECH-016,83,Good,Hydraulic System,Yes
+INSP-000921,EQ-0091,2023-10-01,TECH-029,83,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000922,EQ-0091,2024-01-01,TECH-036,81,Good,Electrical Wiring,Yes
+INSP-000923,EQ-0091,2024-04-01,TECH-028,85,Good,None,Yes
+INSP-000924,EQ-0091,2024-07-01,TECH-038,72,Fair,Electrical Wiring; Structural Frame; Fluid Levels,Yes
+INSP-000925,EQ-0091,2024-10-01,TECH-015,77,Fair,Brakes; Tyres,Yes
+INSP-000926,EQ-0091,2025-04-01,TECH-023,79,Good,Warning Lights/Alarms,Yes
+INSP-000927,EQ-0091,2025-07-01,TECH-015,77,Fair,Electrical Wiring; Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000928,EQ-0091,2026-01-01,TECH-034,83,Good,None,Yes
+INSP-000929,EQ-0091,2026-04-01,TECH-023,76,Fair,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000930,EQ-0092,2023-07-01,TECH-032,80,Good,Tyres; Fluid Levels,Yes
+INSP-000931,EQ-0092,2024-01-01,TECH-014,82,Good,Safety Harness Points,Yes
+INSP-000932,EQ-0092,2024-04-01,TECH-025,75,Fair,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000933,EQ-0092,2024-10-01,TECH-030,83,Good,Electrical Wiring,Yes
+INSP-000934,EQ-0092,2025-01-01,TECH-009,81,Good,Brakes,Yes
+INSP-000935,EQ-0092,2025-04-01,TECH-021,87,Good,None,Yes
+INSP-000936,EQ-0092,2025-07-01,TECH-038,88,Good,None,Yes
+INSP-000937,EQ-0092,2025-10-01,TECH-022,86,Good,None,Yes
+INSP-000938,EQ-0092,2026-01-01,TECH-039,80,Good,Brakes; Electrical Wiring,Yes
+INSP-000939,EQ-0092,2026-04-01,TECH-003,84,Good,Hydraulic System; Tyres; Structural Frame,Yes
+INSP-000940,EQ-0093,2023-07-01,TECH-008,78,Good,Hydraulic System; Warning Lights/Alarms,Yes
+INSP-000941,EQ-0093,2023-10-01,TECH-036,69,Fair,Hydraulic System; Brakes; Electrical Wiring; Fluid Levels,Yes
+INSP-000942,EQ-0093,2024-01-01,TECH-019,79,Good,Tyres; Safety Harness Points,Yes
+INSP-000943,EQ-0093,2024-04-01,TECH-034,87,Good,None,Yes
+INSP-000944,EQ-0093,2024-07-01,TECH-028,74,Fair,Hydraulic System; Safety Harness Points,Yes
+INSP-000945,EQ-0093,2024-10-01,TECH-033,82,Good,None,Yes
+INSP-000946,EQ-0093,2025-01-01,TECH-020,79,Good,Hydraulic System; Fluid Levels,Yes
+INSP-000947,EQ-0093,2025-04-01,TECH-015,75,Fair,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-000948,EQ-0093,2025-10-01,TECH-016,79,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000949,EQ-0093,2026-01-01,TECH-037,76,Fair,Electrical Wiring; Structural Frame,Yes
+INSP-000950,EQ-0093,2026-04-01,TECH-012,69,Fair,Hydraulic System; Brakes; Tyres; Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000951,EQ-0094,2023-07-01,TECH-034,81,Good,Brakes; Warning Lights/Alarms,Yes
+INSP-000952,EQ-0094,2024-01-01,TECH-015,80,Good,Fluid Levels,Yes
+INSP-000953,EQ-0094,2024-04-01,TECH-007,84,Good,Hydraulic System,Yes
+INSP-000954,EQ-0094,2024-07-01,TECH-005,82,Good,Safety Harness Points; Fluid Levels,Yes
+INSP-000955,EQ-0094,2024-10-01,TECH-011,76,Fair,Brakes; Warning Lights/Alarms,Yes
+INSP-000956,EQ-0094,2025-01-01,TECH-031,81,Good,Structural Frame; Safety Harness Points,Yes
+INSP-000957,EQ-0094,2025-04-01,TECH-033,80,Good,Tyres; Electrical Wiring; Fluid Levels,Yes
+INSP-000958,EQ-0094,2025-07-01,TECH-035,78,Good,Safety Harness Points,Yes
+INSP-000959,EQ-0094,2025-10-01,TECH-036,83,Good,Tyres,Yes
+INSP-000960,EQ-0094,2026-01-01,TECH-031,72,Fair,Hydraulic System; Brakes; Tyres; Safety Harness Points; Fluid Levels,Yes
+INSP-000961,EQ-0094,2026-04-01,TECH-004,79,Good,Hydraulic System,Yes
+INSP-000962,EQ-0095,2023-07-01,TECH-012,75,Fair,Hydraulic System; Electrical Wiring; Safety Harness Points,Yes
+INSP-000963,EQ-0095,2023-10-01,TECH-025,73,Fair,Brakes; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-000964,EQ-0095,2024-01-01,TECH-006,77,Fair,Hydraulic System; Brakes; Structural Frame,Yes
+INSP-000965,EQ-0095,2024-04-01,TECH-028,79,Good,Brakes; Tyres; Fluid Levels,Yes
+INSP-000966,EQ-0095,2024-07-01,TECH-009,78,Good,Hydraulic System; Structural Frame,Yes
+INSP-000967,EQ-0095,2024-10-01,TECH-034,76,Fair,Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-000968,EQ-0095,2025-01-01,TECH-025,79,Good,Tyres; Fluid Levels,Yes
+INSP-000969,EQ-0095,2025-04-01,TECH-024,78,Good,Hydraulic System; Safety Harness Points,Yes
+INSP-000970,EQ-0095,2025-07-01,TECH-023,79,Good,Tyres,Yes
+INSP-000971,EQ-0095,2025-10-01,TECH-005,80,Good,Warning Lights/Alarms,Yes
+INSP-000972,EQ-0095,2026-04-01,TECH-021,79,Good,Hydraulic System; Brakes; Fluid Levels,Yes
+INSP-000973,EQ-0096,2023-07-01,TECH-006,77,Fair,Hydraulic System; Safety Harness Points; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000974,EQ-0096,2023-10-01,TECH-024,85,Good,None,Yes
+INSP-000975,EQ-0096,2024-01-01,TECH-039,84,Good,Warning Lights/Alarms,Yes
+INSP-000976,EQ-0096,2024-04-01,TECH-023,77,Fair,Hydraulic System; Electrical Wiring,Yes
+INSP-000977,EQ-0096,2024-10-01,TECH-029,86,Good,Hydraulic System,Yes
+INSP-000978,EQ-0096,2025-01-01,TECH-007,71,Fair,Hydraulic System; Tyres; Structural Frame; Fluid Levels,Yes
+INSP-000979,EQ-0096,2025-07-01,TECH-037,72,Fair,Tyres; Electrical Wiring; Structural Frame; Fluid Levels,Yes
+INSP-000980,EQ-0096,2026-01-01,TECH-040,72,Fair,Tyres; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000981,EQ-0096,2026-04-01,TECH-022,73,Fair,Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000982,EQ-0097,2023-07-01,TECH-020,79,Good,Hydraulic System,Yes
+INSP-000983,EQ-0097,2023-10-01,TECH-008,81,Good,Brakes,Yes
+INSP-000984,EQ-0097,2024-01-01,TECH-015,81,Good,Structural Frame,Yes
+INSP-000985,EQ-0097,2024-04-01,TECH-036,80,Good,None,Yes
+INSP-000986,EQ-0097,2024-07-01,TECH-033,79,Good,Electrical Wiring,Yes
+INSP-000987,EQ-0097,2024-10-01,TECH-014,78,Good,Brakes; Structural Frame,Yes
+INSP-000988,EQ-0097,2025-01-01,TECH-025,79,Good,Hydraulic System,Yes
+INSP-000989,EQ-0097,2025-04-01,TECH-008,81,Good,Safety Harness Points,Yes
+INSP-000990,EQ-0097,2025-07-01,TECH-025,81,Good,Hydraulic System; Electrical Wiring,Yes
+INSP-000991,EQ-0097,2025-10-01,TECH-027,80,Good,Brakes; Structural Frame,Yes
+INSP-000992,EQ-0097,2026-01-01,TECH-011,71,Fair,Brakes; Structural Frame; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000993,EQ-0097,2026-04-01,TECH-009,79,Good,Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-000994,EQ-0098,2023-10-01,TECH-033,77,Fair,Brakes; Warning Lights/Alarms; Fluid Levels,Yes
+INSP-000995,EQ-0098,2024-01-01,TECH-027,86,Good,None,Yes
+INSP-000996,EQ-0098,2024-04-01,TECH-022,83,Good,Brakes; Fluid Levels,Yes
+INSP-000997,EQ-0098,2024-07-01,TECH-031,80,Good,Hydraulic System; Electrical Wiring; Structural Frame,Yes
+INSP-000998,EQ-0098,2024-10-01,TECH-030,75,Fair,Brakes; Safety Harness Points,Yes
+INSP-000999,EQ-0098,2025-01-01,TECH-024,81,Good,Electrical Wiring; Structural Frame,Yes
+INSP-001000,EQ-0098,2025-07-01,TECH-001,76,Fair,Brakes; Structural Frame; Safety Harness Points,Yes
+INSP-001001,EQ-0098,2026-01-01,TECH-005,71,Fair,Hydraulic System; Brakes; Electrical Wiring; Warning Lights/Alarms,Yes
+INSP-001002,EQ-0098,2026-04-01,TECH-025,78,Good,Tyres; Structural Frame,Yes
+INSP-001003,EQ-0099,2023-07-01,TECH-039,76,Fair,Tyres; Fluid Levels,Yes
+INSP-001004,EQ-0099,2023-10-01,TECH-002,80,Good,Tyres; Structural Frame; Warning Lights/Alarms,Yes
+INSP-001005,EQ-0099,2024-01-01,TECH-030,86,Good,Brakes; Safety Harness Points,Yes
+INSP-001006,EQ-0099,2024-04-01,TECH-015,71,Fair,Hydraulic System; Brakes; Electrical Wiring; Structural Frame; Warning Lights/Alarms,Yes
+INSP-001007,EQ-0099,2025-01-01,TECH-013,75,Fair,Tyres; Structural Frame; Fluid Levels,Yes
+INSP-001008,EQ-0099,2025-04-01,TECH-026,73,Fair,Hydraulic System; Tyres; Electrical Wiring,Yes
+INSP-001009,EQ-0099,2025-07-01,TECH-019,68,Fair,Hydraulic System; Tyres; Electrical Wiring; Structural Frame; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-001010,EQ-0099,2025-10-01,TECH-035,79,Good,Brakes; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-001011,EQ-0099,2026-01-01,TECH-039,84,Good,Fluid Levels,Yes
+INSP-001012,EQ-0100,2023-10-01,TECH-013,71,Fair,Hydraulic System; Brakes; Tyres; Warning Lights/Alarms,Yes
+INSP-001013,EQ-0100,2024-01-01,TECH-038,71,Fair,Brakes; Structural Frame; Safety Harness Points; Fluid Levels,Yes
+INSP-001014,EQ-0100,2024-04-01,TECH-038,74,Fair,Hydraulic System; Tyres; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-001015,EQ-0100,2024-10-01,TECH-014,83,Good,Fluid Levels,Yes
+INSP-001016,EQ-0100,2025-01-01,TECH-023,78,Good,Hydraulic System; Brakes; Fluid Levels,Yes
+INSP-001017,EQ-0100,2025-04-01,TECH-029,76,Fair,Electrical Wiring; Safety Harness Points,Yes
+INSP-001018,EQ-0100,2025-07-01,TECH-012,81,Good,Structural Frame; Safety Harness Points,Yes
+INSP-001019,EQ-0100,2025-10-01,TECH-021,78,Good,Electrical Wiring; Safety Harness Points; Warning Lights/Alarms,Yes
+INSP-001020,EQ-0100,2026-04-01,TECH-017,76,Fair,Brakes; Tyres,Yes

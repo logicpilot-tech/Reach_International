@@ -1,0 +1,11 @@
+DepotID,DepotName,City,Region,IsHeadquarters
+DEP-001,Reach International — Delhi NCR Depot,Delhi NCR,North,Yes
+DEP-002,Reach International — Mumbai Depot,Mumbai,West,No
+DEP-003,Reach International — Pune Depot,Pune,West,No
+DEP-004,Reach International — Ahmedabad Depot,Ahmedabad,West,No
+DEP-005,Reach International — Surat Depot,Surat,West,No
+DEP-006,Reach International — Vadodara Depot,Vadodara,West,No
+DEP-007,Reach International — Nashik Depot,Nashik,West,No
+DEP-008,Reach International — Bengaluru Depot,Bengaluru,South,No
+DEP-009,Reach International — Chennai Depot,Chennai,South,No
+DEP-010,Reach International — Hyderabad Depot,Hyderabad,South,No

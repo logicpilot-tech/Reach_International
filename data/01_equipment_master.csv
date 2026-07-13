@@ -1,0 +1,101 @@
+MachineID,MachineType,Brand,Model,Capacity,CapacityUnit,FuelType,PurchaseCost_INR,PurchaseDate,AgeYears,CurrentStatus,TotalWorkingHours,HomeLocation,Availability
+EQ-0001,Reach Truck,Godrej,GOD-RE16,1.6,ton,Electric,2563161,2022-02-07,4.4,Out of Service,4398,Chennai,No
+EQ-0002,Reach Truck,Crown,CRO-RE20,2.0,ton,Electric,2356993,2022-09-05,3.8,In Yard (Idle),4891,Pune,Yes
+EQ-0003,Forklift,Godrej,GOD-FO80,8.0,ton,LPG,1964589,2022-03-06,4.4,On Rent,6328,Chennai,No
+EQ-0004,Forklift,Hyster,HYS-FO20,2.0,ton,Electric,2318058,2024-01-08,2.5,Under Maintenance,4495,Ahmedabad,No
+EQ-0005,Boom Lift,Genie,GEN-BO220,22.0,m (working height),Diesel,3676038,2019-04-25,7.2,Available,11423,Ahmedabad,Yes
+EQ-0006,Scissor Lift,Skyjack,SKY-SC160,16.0,m (platform height),Electric,1917895,2021-08-27,4.9,On Rent,5310,Delhi NCR,No
+EQ-0007,Scissor Lift,Genie,GEN-SC120,12.0,m (platform height),Electric,1779158,2023-10-19,2.7,Available,4728,Mumbai,Yes
+EQ-0008,Stacker,Godrej,GOD-ST15,1.5,ton,Manual,696003,2025-01-11,1.5,On Rent,2367,Ahmedabad,No
+EQ-0009,Boom Lift,Haulotte,HAU-BO150,15.0,m (working height),Electric,4062022,2024-08-21,1.9,Under Maintenance,3030,Vadodara,No
+EQ-0010,Forklift,Godrej,GOD-FO20,2.0,ton,Diesel,2091700,2020-10-04,5.8,On Rent,7911,Pune,No
+EQ-0011,Reach Truck,Godrej,GOD-RE16,1.6,ton,Electric,2437689,2023-01-19,3.5,On Rent,4185,Vadodara,No
+EQ-0012,Forklift,Hyster,HYS-FO20,2.0,ton,Diesel,2230228,2021-12-05,4.6,On Rent,5216,Chennai,No
+EQ-0013,Scissor Lift,JLG,JLG-SC120,12.0,m (platform height),Electric,1862403,2023-09-29,2.8,Available,4687,Surat,Yes
+EQ-0014,Reach Truck,Godrej,GOD-RE14,1.4,ton,Electric,1942906,2020-03-12,6.3,Available,6271,Delhi NCR,Yes
+EQ-0015,Boom Lift,Genie,GEN-BO320,32.0,m (working height),Electric,5182201,2025-09-20,0.8,On Rent,1084,Pune,No
+EQ-0016,Scissor Lift,Skyjack,SKY-SC140,14.0,m (platform height),Electric,1586027,2023-05-09,3.2,In Yard (Idle),3232,Ahmedabad,Yes
+EQ-0017,Stacker,Voltas,VOL-ST20,2.0,ton,Electric,901024,2020-11-26,5.6,Available,9442,Bengaluru,Yes
+EQ-0018,Scissor Lift,Genie,GEN-SC80,8.0,m (platform height),Electric,1966730,2019-09-10,6.8,On Rent,9271,Bengaluru,No
+EQ-0019,Forklift,Godrej,GOD-FO50,5.0,ton,Diesel,2283747,2022-04-27,4.2,On Rent,6815,Chennai,No
+EQ-0020,Forklift,Toyota,TOY-FO50,5.0,ton,Diesel,1749879,2023-08-28,2.9,On Rent,3777,Pune,No
+EQ-0021,Scissor Lift,Genie,GEN-SC140,14.0,m (platform height),Electric,1597319,2020-01-14,6.5,On Rent,9659,Nashik,No
+EQ-0022,Forklift,Hyster,HYS-FO30,3.0,ton,LPG,1639203,2023-05-22,3.1,On Rent,5835,Vadodara,No
+EQ-0023,Reach Truck,Toyota,TOY-RE14,1.4,ton,Electric,2366273,2020-12-22,5.6,On Rent,10206,Surat,No
+EQ-0024,Forklift,Hyster,HYS-FO30,3.0,ton,Electric,2019177,2021-05-17,5.2,On Rent,6899,Ahmedabad,No
+EQ-0025,Stacker,TVS,TVS-ST15,1.5,ton,Electric,644163,2021-03-01,5.4,On Rent,8434,Vadodara,No
+EQ-0026,Forklift,Komatsu,KOM-FO50,5.0,ton,Electric,1768330,2024-07-04,2.0,On Rent,3666,Nashik,No
+EQ-0027,Forklift,Toyota,TOY-FO50,5.0,ton,LPG,2323135,2021-03-22,5.3,In Yard (Idle),6459,Chennai,Yes
+EQ-0028,Scissor Lift,Genie,GEN-SC120,12.0,m (platform height),Electric,2125588,2025-06-27,1.0,On Rent,1105,Nashik,No
+EQ-0029,Forklift,Hyster,HYS-FO80,8.0,ton,Diesel,2400037,2025-05-22,1.1,Under Maintenance,2036,Pune,No
+EQ-0030,Scissor Lift,Genie,GEN-SC80,8.0,m (platform height),Electric,1810215,2024-07-13,2.0,On Rent,2540,Bengaluru,No
+EQ-0031,Scissor Lift,Skyjack,SKY-SC80,8.0,m (platform height),Electric,1536934,2025-09-17,0.8,Under Maintenance,832,Chennai,No
+EQ-0032,Boom Lift,JLG,JLG-BO180,18.0,m (working height),Electric,3536009,2024-02-28,2.4,Under Maintenance,2864,Chennai,No
+EQ-0033,Material Handler,Manitou,MAN-MA35,3.5,ton,Diesel,2929487,2022-02-08,4.4,On Rent,4995,Pune,No
+EQ-0034,Forklift,Hyster,HYS-FO20,2.0,ton,Diesel,2111063,2022-08-18,3.9,On Rent,5774,Chennai,No
+EQ-0035,Reach Truck,Crown,CRO-RE14,1.4,ton,Electric,2040920,2024-04-17,2.2,In Yard (Idle),2285,Mumbai,Yes
+EQ-0036,Scissor Lift,Genie,GEN-SC80,8.0,m (platform height),Electric,1810996,2022-07-02,4.0,On Rent,7473,Hyderabad,No
+EQ-0037,Boom Lift,Haulotte,HAU-BO220,22.0,m (working height),Electric,3597991,2020-01-23,6.5,On Rent,6729,Delhi NCR,No
+EQ-0038,Material Handler,JCB,JCB-MA35,3.5,ton,Diesel,4012052,2020-04-19,6.2,Under Maintenance,8518,Hyderabad,No
+EQ-0039,Boom Lift,Genie,GEN-BO150,15.0,m (working height),Diesel,4254165,2024-12-10,1.6,On Rent,1793,Bengaluru,No
+EQ-0040,Stacker,Voltas,VOL-ST20,2.0,ton,Manual,727762,2021-01-28,5.5,Available,7228,Surat,Yes
+EQ-0041,Stacker,Godrej,GOD-ST15,1.5,ton,Manual,681103,2020-10-10,5.8,Under Maintenance,9470,Hyderabad,No
+EQ-0042,Boom Lift,JLG,JLG-BO220,22.0,m (working height),Electric,4757218,2021-07-25,5.0,On Rent,6008,Pune,No
+EQ-0043,Material Handler,Manitou,MAN-MA25,2.5,ton,Diesel,3062456,2020-02-12,6.4,On Rent,6513,Nashik,No
+EQ-0044,Boom Lift,JLG,JLG-BO150,15.0,m (working height),Electric,3954705,2019-05-20,7.1,On Rent,11298,Chennai,No
+EQ-0045,Forklift,Godrej,GOD-FO50,5.0,ton,Electric,1717432,2024-09-05,1.8,On Rent,1997,Chennai,No
+EQ-0046,Scissor Lift,Genie,GEN-SC120,12.0,m (platform height),Electric,1509802,2025-10-19,0.7,On Rent,924,Surat,No
+EQ-0047,Boom Lift,JLG,JLG-BO320,32.0,m (working height),Diesel,5601949,2019-05-16,7.2,Under Maintenance,7152,Chennai,No
+EQ-0048,Material Handler,Case,CAS-MA25,2.5,ton,Diesel,3903617,2024-09-29,1.8,Under Maintenance,2746,Bengaluru,No
+EQ-0049,Forklift,Toyota,TOY-FO30,3.0,ton,LPG,1975008,2025-12-05,0.6,Available,767,Chennai,Yes
+EQ-0050,Scissor Lift,JLG,JLG-SC80,8.0,m (platform height),Electric,1651211,2022-02-08,4.4,On Rent,5008,Surat,No
+EQ-0051,Scissor Lift,Skyjack,SKY-SC100,10.0,m (platform height),Electric,1888819,2022-02-09,4.4,In Yard (Idle),5289,Ahmedabad,Yes
+EQ-0052,Stacker,TVS,TVS-ST15,1.5,ton,Manual,767269,2021-05-09,5.2,Available,9049,Nashik,Yes
+EQ-0053,Forklift,Hyster,HYS-FO80,8.0,ton,LPG,2388582,2019-07-09,7.0,Available,7728,Nashik,Yes
+EQ-0054,Stacker,TVS,TVS-ST10,1.0,ton,Manual,634059,2023-05-27,3.1,On Rent,5082,Vadodara,No
+EQ-0055,Boom Lift,Haulotte,HAU-BO320,32.0,m (working height),Electric,4993675,2020-03-19,6.3,Under Maintenance,10625,Chennai,No
+EQ-0056,Material Handler,JCB,JCB-MA25,2.5,ton,Diesel,2983746,2024-03-04,2.4,On Rent,3568,Vadodara,No
+EQ-0057,Forklift,Toyota,TOY-FO50,5.0,ton,LPG,2096924,2022-05-04,4.2,Under Maintenance,6970,Vadodara,No
+EQ-0058,Forklift,Godrej,GOD-FO20,2.0,ton,Electric,1678887,2025-01-20,1.5,Available,1453,Pune,Yes
+EQ-0059,Scissor Lift,Skyjack,SKY-SC140,14.0,m (platform height),Electric,1762351,2020-06-29,6.0,Under Maintenance,10854,Delhi NCR,No
+EQ-0060,Scissor Lift,Skyjack,SKY-SC100,10.0,m (platform height),Electric,1533915,2022-10-24,3.7,In Yard (Idle),3892,Ahmedabad,Yes
+EQ-0061,Forklift,Komatsu,KOM-FO30,3.0,ton,Diesel,2043844,2024-03-24,2.3,Under Maintenance,4220,Delhi NCR,No
+EQ-0062,Scissor Lift,Genie,GEN-SC140,14.0,m (platform height),Electric,2037690,2026-01-26,0.5,On Rent,841,Nashik,No
+EQ-0063,Forklift,Hyster,HYS-FO20,2.0,ton,Diesel,2104948,2022-06-05,4.1,On Rent,3741,Vadodara,No
+EQ-0064,Stacker,Voltas,VOL-ST10,1.0,ton,Manual,733224,2022-04-15,4.2,In Yard (Idle),5097,Bengaluru,Yes
+EQ-0065,Boom Lift,Haulotte,HAU-BO180,18.0,m (working height),Electric,3669249,2019-04-26,7.2,On Rent,12529,Chennai,No
+EQ-0066,Material Handler,JCB,JCB-MA35,3.5,ton,Diesel,3034267,2019-12-24,6.6,On Rent,11771,Delhi NCR,No
+EQ-0067,Scissor Lift,Genie,GEN-SC80,8.0,m (platform height),Electric,1509153,2025-02-13,1.4,Available,2544,Bengaluru,Yes
+EQ-0068,Boom Lift,JLG,JLG-BO150,15.0,m (working height),Diesel,3976227,2019-05-16,7.2,On Rent,12180,Nashik,No
+EQ-0069,Boom Lift,Haulotte,HAU-BO280,28.0,m (working height),Electric,5061827,2025-12-08,0.6,Under Maintenance,941,Hyderabad,No
+EQ-0070,Boom Lift,Genie,GEN-BO180,18.0,m (working height),Diesel,4005301,2019-11-23,6.6,Available,10916,Mumbai,Yes
+EQ-0071,Boom Lift,Haulotte,HAU-BO320,32.0,m (working height),Electric,4400529,2019-05-19,7.2,Out of Service,11511,Pune,No
+EQ-0072,Forklift,Komatsu,KOM-FO20,2.0,ton,Diesel,1622912,2023-06-01,3.1,Available,5552,Surat,Yes
+EQ-0073,Boom Lift,JLG,JLG-BO280,28.0,m (working height),Diesel,4513997,2021-09-11,4.8,Available,8138,Hyderabad,Yes
+EQ-0074,Forklift,Godrej,GOD-FO20,2.0,ton,Diesel,1816845,2025-10-11,0.7,Available,1105,Nashik,Yes
+EQ-0075,Material Handler,Manitou,MAN-MA25,2.5,ton,Diesel,3539226,2020-01-24,6.5,On Rent,8431,Pune,No
+EQ-0076,Boom Lift,JLG,JLG-BO320,32.0,m (working height),Diesel,4689172,2019-09-02,6.9,Available,10365,Ahmedabad,Yes
+EQ-0077,Scissor Lift,JLG,JLG-SC120,12.0,m (platform height),Electric,1884119,2025-01-07,1.5,On Rent,1833,Nashik,No
+EQ-0078,Scissor Lift,Genie,GEN-SC120,12.0,m (platform height),Electric,1873114,2020-01-23,6.5,Available,9481,Nashik,Yes
+EQ-0079,Forklift,Komatsu,KOM-FO50,5.0,ton,LPG,2306646,2021-04-07,5.3,On Rent,7626,Vadodara,No
+EQ-0080,Scissor Lift,Genie,GEN-SC160,16.0,m (platform height),Electric,2115372,2022-09-03,3.9,In Yard (Idle),6886,Chennai,Yes
+EQ-0081,Forklift,Komatsu,KOM-FO30,3.0,ton,Electric,2260890,2020-10-05,5.8,On Rent,8040,Ahmedabad,No
+EQ-0082,Boom Lift,Haulotte,HAU-BO320,32.0,m (working height),Electric,4418627,2019-05-26,7.1,On Rent,8801,Bengaluru,No
+EQ-0083,Reach Truck,Toyota,TOY-RE20,2.0,ton,Electric,2701829,2019-02-08,7.4,On Rent,13041,Bengaluru,No
+EQ-0084,Forklift,Toyota,TOY-FO50,5.0,ton,Diesel,2442075,2022-08-23,3.9,Under Maintenance,7363,Ahmedabad,No
+EQ-0085,Scissor Lift,Skyjack,SKY-SC140,14.0,m (platform height),Electric,1801204,2020-01-12,6.5,On Rent,10013,Bengaluru,No
+EQ-0086,Boom Lift,Haulotte,HAU-BO220,22.0,m (working height),Diesel,3694774,2020-03-04,6.4,Out of Service,11036,Hyderabad,No
+EQ-0087,Stacker,Voltas,VOL-ST20,2.0,ton,Manual,749329,2023-08-31,2.9,On Rent,3700,Pune,No
+EQ-0088,Reach Truck,Toyota,TOY-RE16,1.6,ton,Electric,2066675,2022-06-09,4.1,Under Maintenance,4421,Surat,No
+EQ-0089,Boom Lift,Genie,GEN-BO180,18.0,m (working height),Diesel,3983468,2021-02-03,5.4,On Rent,8079,Mumbai,No
+EQ-0090,Scissor Lift,JLG,JLG-SC160,16.0,m (platform height),Electric,2042105,2025-01-16,1.5,Available,2296,Bengaluru,Yes
+EQ-0091,Boom Lift,Haulotte,HAU-BO280,28.0,m (working height),Diesel,4304151,2024-04-30,2.2,On Rent,3833,Vadodara,No
+EQ-0092,Reach Truck,Crown,CRO-RE20,2.0,ton,Electric,2777222,2021-08-25,4.9,Under Maintenance,7256,Vadodara,No
+EQ-0093,Scissor Lift,Genie,GEN-SC120,12.0,m (platform height),Electric,1548497,2025-01-28,1.4,In Yard (Idle),1882,Vadodara,Yes
+EQ-0094,Forklift,Godrej,GOD-FO20,2.0,ton,Diesel,1734672,2021-06-05,5.1,In Yard (Idle),4717,Delhi NCR,Yes
+EQ-0095,Scissor Lift,Genie,GEN-SC80,8.0,m (platform height),Electric,1385151,2023-04-16,3.2,Available,3814,Vadodara,Yes
+EQ-0096,Material Handler,Manitou,MAN-MA50,5.0,ton,Diesel,3664328,2023-06-12,3.1,Under Maintenance,5120,Vadodara,No
+EQ-0097,Material Handler,Case,CAS-MA35,3.5,ton,Diesel,4097571,2024-08-08,1.9,Available,1950,Chennai,Yes
+EQ-0098,Forklift,Godrej,GOD-FO80,8.0,ton,LPG,2597119,2021-12-26,4.5,Available,5397,Hyderabad,Yes
+EQ-0099,Reach Truck,Godrej,GOD-RE16,1.6,ton,Electric,1967026,2019-01-13,7.5,On Rent,12573,Pune,No
+EQ-0100,Material Handler,Case,CAS-MA35,3.5,ton,Diesel,3474094,2021-05-01,5.2,On Rent,8802,Hyderabad,No

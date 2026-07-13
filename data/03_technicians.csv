@@ -1,0 +1,41 @@
+TechnicianID,TechnicianName,PrimarySkill,ExperienceYears,BaseLocation,JoiningDate,SkillLevel,Status
+TECH-001,Anand Mehta,Hydraulics,8.6,Pune,2020-02-03,Senior,Active
+TECH-002,Ganesh Patel,Electrical,2.7,Delhi NCR,2024-01-15,Junior,Active
+TECH-003,Rahul Pillai,General Mechanical,5.6,Chennai,2023-04-19,Lead,On Leave
+TECH-004,Anand Nair,Hydraulics,3.6,Chennai,2024-03-22,Lead,Inactive
+TECH-005,Gopal Kadam,General Mechanical,4.7,Delhi NCR,2022-06-22,Senior,Active
+TECH-006,Rohit Pawar,Electrical,3.2,Mumbai,2025-01-09,Lead,Active
+TECH-007,Vikas Mehta,Engine/Diesel,8.0,Pune,2018-11-20,Lead,Active
+TECH-008,Priya Joshi,Engine/Diesel,9.5,Mumbai,2019-09-22,Senior,Active
+TECH-009,Ramesh Iyer,General Mechanical,7.9,Pune,2021-01-20,Lead,Active
+TECH-010,Sanjay Nair,Electrical,6.2,Mumbai,2022-05-12,Junior,Active
+TECH-011,Dinesh Gupta,Electronics/PCB,8.2,Delhi NCR,2019-04-28,Junior,On Leave
+TECH-012,Kiran Joshi,Electronics/PCB,8.3,Surat,2019-06-14,Senior,Active
+TECH-013,Priya Sharma,Engine/Diesel,7.8,Delhi NCR,2020-06-21,Senior,Active
+TECH-014,Dinesh More,Electronics/PCB,5.8,Surat,2020-09-15,Senior,Active
+TECH-015,Sachin Sharma,Engine/Diesel,7.5,Vadodara,2019-08-03,Senior,On Leave
+TECH-016,Anand Pillai,Electrical,2.9,Hyderabad,2024-03-26,Senior,Active
+TECH-017,Ganesh Pawar,General Mechanical,4.1,Bengaluru,2024-09-08,Lead,Active
+TECH-018,Ganesh Kulkarni,General Mechanical,5.0,Bengaluru,2023-03-20,Lead,Active
+TECH-019,Prakash Verma,Electronics/PCB,9.0,Surat,2019-02-28,Junior,Active
+TECH-020,Vikram Singh,Electrical,2.8,Hyderabad,2024-12-19,Senior,Active
+TECH-021,Prakash Bhatt,General Mechanical,2.7,Mumbai,2025-03-22,Junior,Active
+TECH-022,Sameer Salunkhe,Electronics/PCB,7.8,Nashik,2021-08-16,Senior,Active
+TECH-023,Nitin Shah,General Mechanical,4.1,Chennai,2022-10-22,Junior,Active
+TECH-024,Ravi Reddy,Electronics/PCB,1.9,Mumbai,2024-12-20,Junior,Inactive
+TECH-025,Amit Chauhan,Hydraulics,7.8,Chennai,2021-04-07,Senior,On Leave
+TECH-026,Harish Yadav,Engine/Diesel,5.2,Bengaluru,2021-12-04,Senior,Active
+TECH-027,Amit Pawar,General Mechanical,5.6,Pune,2021-09-14,Senior,Active
+TECH-028,Sneha Pawar,Hydraulics,4.9,Bengaluru,2022-06-16,Junior,On Leave
+TECH-029,Nitin Deshmukh,Electrical,7.9,Ahmedabad,2019-09-02,Senior,Active
+TECH-030,Pooja Yadav,General Mechanical,5.3,Hyderabad,2023-05-20,Senior,Active
+TECH-031,Anand Salunkhe,Engine/Diesel,4.6,Hyderabad,2023-10-10,Lead,Active
+TECH-032,Rohit Joshi,Hydraulics,6.2,Surat,2022-10-27,Senior,Active
+TECH-033,Gopal Yadav,Electrical,6.3,Nashik,2021-03-30,Junior,Active
+TECH-034,Sameer Gupta,General Mechanical,8.4,Nashik,2019-12-04,Junior,Active
+TECH-035,Vijay Deshmukh,Engine/Diesel,3.4,Delhi NCR,2024-08-24,Lead,Active
+TECH-036,Anil More,Electronics/PCB,7.2,Nashik,2022-04-05,Junior,Active
+TECH-037,Ganesh Yadav,Electrical,5.1,Ahmedabad,2023-01-21,Senior,Active
+TECH-038,Yogesh Salunkhe,General Mechanical,8.9,Nashik,2019-08-26,Senior,On Leave
+TECH-039,Anand Yadav,Engine/Diesel,5.1,Pune,2023-03-19,Lead,Active
+TECH-040,Harish Shah,Electrical,9.7,Ahmedabad,2018-07-24,Junior,Active

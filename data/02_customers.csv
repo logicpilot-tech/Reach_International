@@ -1,0 +1,501 @@
+CustomerID,CustomerName,Industry,City,State,Latitude,Longitude,ContactPerson,OnboardedDate,CustomerTier,GSTIN,CustomerSegmentType
+CUST-00001,United Enterprises,Manufacturing,Vadodara,Gujarat,22.4346,73.278,Amit Patel,2025-03-27,Platinum,27AAAA4353A1Z3,Project-Based
+CUST-00002,Bharat Realty Ltd,E-commerce Fulfilment,Delhi NCR,Delhi,28.7681,77.1846,Harish Naidu,2020-01-20,Bronze,27AAAA4435A1Z1,Project-Based
+CUST-00003,Titan Industries Ltd,Renewable Energy (Solar),Pune,Maharashtra,18.6278,73.7081,Pankaj Joshi,2024-01-22,Platinum,27AAAA7094A1Z7,Project-Based
+CUST-00004,Pinnacle Cold Chain Pvt Ltd,E-commerce Fulfilment,Chennai,Tamil Nadu,13.1342,80.192,Pankaj Reddy,2022-09-16,Bronze,27AAAA9121A1Z3,Standing-Rental
+CUST-00005,Dynamic Enterprises,E-commerce Fulfilment,Surat,Gujarat,21.1026,72.9471,Manoj Rao,2022-08-04,Silver,27AAAA1763A1Z4,Project-Based
+CUST-00006,Dynamic Builders & Developers,FMCG Distribution,Chennai,Tamil Nadu,13.2323,80.2096,Ramesh Singh,2025-01-22,Silver,27AAAA2680A1Z8,Standing-Rental
+CUST-00007,Trident Cold Chain Pvt Ltd,Manufacturing,Bengaluru,Karnataka,12.9393,77.7192,Sandeep Reddy,2023-11-19,Silver,27AAAA2209A1Z1,Project-Based
+CUST-00008,Sai Warehousing Solutions,Real Estate,Nashik,Maharashtra,19.8612,73.777,Pooja Reddy,2026-04-15,Silver,27AAAA8985A1Z8,Standing-Rental
+CUST-00009,Orion Freight Carriers,FMCG Distribution,Vadodara,Gujarat,22.2426,73.3003,Prakash Gupta,2023-07-13,Bronze,27AAAA3927A1Z3,Project-Based
+CUST-00010,Skyline Energy Pvt Ltd,Automotive,Bengaluru,Karnataka,12.9988,77.6406,Vikram Joshi,2020-02-29,Silver,27AAAA2596A1Z2,Project-Based
+CUST-00011,Prime Realty Ltd,Real Estate,Mumbai,Maharashtra,19.0944,72.9653,Ajay Verma,2021-11-06,Silver,27AAAA4945A1Z8,One-Time
+CUST-00012,Zenith Enterprises,Pharma & Cold Chain,Delhi NCR,Delhi,28.7985,77.2233,Arjun Yadav,2021-09-28,Silver,27AAAA3874A1Z1,Project-Based
+CUST-00013,Pinnacle Projects Ltd,Warehousing & Logistics,Ahmedabad,Gujarat,23.0263,72.5513,Amit Pawar,2026-03-27,Gold,27AAAA9637A1Z3,One-Time
+CUST-00014,Om Constructions Pvt Ltd,Infrastructure/EPC,Nashik,Maharashtra,19.8756,73.7775,Ajay Kulkarni,2021-09-21,Platinum,27AAAA8667A1Z1,Standing-Rental
+CUST-00015,Sagar Warehousing Solutions,Renewable Energy (Solar),Bengaluru,Karnataka,13.0311,77.5067,Sunil Mehta,2020-05-24,Silver,27AAAA4546A1Z2,One-Time
+CUST-00016,Shree Engineering Works,Infrastructure/EPC,Pune,Maharashtra,18.6292,73.7071,Anil Mehta,2020-09-21,Silver,27AAAA4690A1Z4,Project-Based
+CUST-00017,Horizon Freight Carriers,Real Estate,Surat,Gujarat,21.0983,72.7778,Prakash Jadhav,2025-06-28,Bronze,27AAAA5318A1Z3,Standing-Rental
+CUST-00018,United Freight Carriers,Ports & Shipping,Ahmedabad,Gujarat,23.1516,72.436,Vikram Pillai,2023-03-25,Gold,27AAAA6431A1Z1,Standing-Rental
+CUST-00019,Apex Logistics Pvt Ltd,Pharma & Cold Chain,Mumbai,Maharashtra,18.9288,72.7842,Amit Singh,2025-12-30,Bronze,27AAAA1995A1Z4,Project-Based
+CUST-00020,Metro Infrastructure Ltd,Construction,Vadodara,Gujarat,22.3343,73.286,Rajesh More,2023-03-23,Bronze,27AAAA5119A1Z2,Project-Based
+CUST-00021,Falcon Freight Carriers,Infrastructure/EPC,Hyderabad,Telangana,17.3113,78.6123,Arjun Salunkhe,2025-08-01,Bronze,27AAAA6430A1Z1,Standing-Rental
+CUST-00022,Prime Freight Carriers,Real Estate,Chennai,Tamil Nadu,13.0282,80.3605,Rajesh Deshmukh,2020-09-26,Silver,27AAAA6720A1Z3,Project-Based
+CUST-00023,Global Infrastructure Ltd,Steel & Metals,Chennai,Tamil Nadu,13.0366,80.1264,Deepak Rao,2020-03-12,Bronze,27AAAA7525A1Z3,Standing-Rental
+CUST-00024,Precision Steel Pvt Ltd,Warehousing & Logistics,Ahmedabad,Gujarat,23.1395,72.5995,Ajay Singh,2021-07-17,Bronze,27AAAA1541A1Z2,Project-Based
+CUST-00025,Reliable Manufacturing Co,Infrastructure/EPC,Pune,Maharashtra,18.3716,73.7117,Neha Gupta,2026-06-22,Gold,27AAAA6261A1Z5,Project-Based
+CUST-00026,Falcon Infrastructure Ltd,Automotive,Chennai,Tamil Nadu,13.0936,80.3072,Dinesh Patel,2021-03-10,Silver,27AAAA2188A1Z3,One-Time
+CUST-00027,Prime Projects Ltd,Warehousing & Logistics,Hyderabad,Telangana,17.2404,78.5154,Prakash More,2025-06-16,Silver,27AAAA8864A1Z5,Project-Based
+CUST-00028,Kohinoor Logistics Pvt Ltd,Steel & Metals,Vadodara,Gujarat,22.276,73.2345,Gopal Gupta,2023-06-23,Bronze,27AAAA7457A1Z8,Project-Based
+CUST-00029,Vishwa Builders & Developers,FMCG Distribution,Hyderabad,Telangana,17.2387,78.5755,Pankaj Iyer,2023-05-11,Gold,27AAAA4671A1Z7,Project-Based
+CUST-00030,Falcon Projects Ltd,Renewable Energy (Solar),Ahmedabad,Gujarat,23.0773,72.4662,Anil Yadav,2022-05-07,Gold,27AAAA9278A1Z7,Project-Based
+CUST-00031,Zenith Realty Ltd,Real Estate,Nashik,Maharashtra,19.9968,73.861,Pooja Rao,2021-05-20,Silver,27AAAA4411A1Z1,One-Time
+CUST-00032,Precision Projects Ltd,Warehousing & Logistics,Bengaluru,Karnataka,13.0565,77.6156,Ajay Jadhav,2022-11-25,Bronze,27AAAA8749A1Z7,Standing-Rental
+CUST-00033,Skyline Infrastructure Ltd,Manufacturing,Mumbai,Maharashtra,19.1491,72.7346,Neha Salunkhe,2021-05-02,Bronze,27AAAA4393A1Z8,Standing-Rental
+CUST-00034,Vertex Projects Ltd,FMCG Distribution,Ahmedabad,Gujarat,23.0551,72.5957,Rahul Verma,2022-07-06,Bronze,27AAAA5538A1Z4,Project-Based
+CUST-00035,Sai Logistics Pvt Ltd,Automotive,Ahmedabad,Gujarat,22.9907,72.4607,Deepak Kulkarni,2022-06-18,Silver,27AAAA7160A1Z1,Project-Based
+CUST-00036,Orion Cold Chain Pvt Ltd,E-commerce Fulfilment,Nashik,Maharashtra,19.8856,73.8671,Vikas Joshi,2023-10-24,Gold,27AAAA9779A1Z2,Project-Based
+CUST-00037,Continental Manufacturing Co,Construction,Mumbai,Maharashtra,19.0038,72.7413,Sandeep Kumar,2023-01-21,Bronze,27AAAA9633A1Z6,Standing-Rental
+CUST-00038,Continental Realty Ltd,Pharma & Cold Chain,Pune,Maharashtra,18.4461,73.7951,Sunil More,2022-01-15,Bronze,27AAAA1946A1Z8,One-Time
+CUST-00039,Kohinoor Energy Pvt Ltd,Renewable Energy (Solar),Ahmedabad,Gujarat,22.894,72.4627,Sunil Deshmukh,2026-03-21,Gold,27AAAA5975A1Z7,Project-Based
+CUST-00040,Trident Freight Carriers,Automotive,Delhi NCR,Delhi,28.7168,77.0021,Arjun Yadav,2020-07-14,Bronze,27AAAA4374A1Z5,Project-Based
+CUST-00041,Skyline Freight Carriers,Warehousing & Logistics,Bengaluru,Karnataka,12.933,77.5661,Gopal Sharma,2021-12-06,Gold,27AAAA7950A1Z5,Project-Based
+CUST-00042,Orion Builders & Developers,Automotive,Pune,Maharashtra,18.6392,73.7368,Manoj More,2022-07-06,Gold,27AAAA6855A1Z4,Project-Based
+CUST-00043,Om Builders & Developers,Infrastructure/EPC,Pune,Maharashtra,18.5835,73.9621,Vikram Naidu,2021-08-07,Silver,27AAAA4053A1Z6,One-Time
+CUST-00044,Metro Engineering Works,E-commerce Fulfilment,Nashik,Maharashtra,19.9043,73.923,Rahul Bhatt,2020-06-26,Silver,27AAAA3539A1Z4,Project-Based
+CUST-00045,Crown Manufacturing Co,FMCG Distribution,Ahmedabad,Gujarat,23.0029,72.4609,Ravi Yadav,2023-07-03,Silver,27AAAA9569A1Z7,Project-Based
+CUST-00046,Orion Logistics Pvt Ltd,Automotive,Pune,Maharashtra,18.5367,73.769,Vikram Sharma,2021-01-26,Gold,27AAAA2413A1Z8,Project-Based
+CUST-00047,Titan Projects Ltd,Real Estate,Mumbai,Maharashtra,19.0461,72.8873,Manoj Kadam,2023-01-13,Bronze,27AAAA9896A1Z7,Project-Based
+CUST-00048,Precision Warehousing Solutions,FMCG Distribution,Surat,Gujarat,21.0661,72.9573,Yogesh Patel,2024-06-13,Silver,27AAAA1513A1Z7,Project-Based
+CUST-00049,Sagar Projects Ltd,Manufacturing,Mumbai,Maharashtra,19.1641,72.7913,Sneha Shah,2024-11-24,Bronze,27AAAA4941A1Z7,Project-Based
+CUST-00050,Shree Enterprises,Ports & Shipping,Hyderabad,Telangana,17.3193,78.3553,Ajay Singh,2022-08-05,Gold,27AAAA8087A1Z6,Project-Based
+CUST-00051,Continental Warehousing Solutions,Steel & Metals,Pune,Maharashtra,18.4661,73.9246,Arjun Kulkarni,2026-01-06,Silver,27AAAA6938A1Z1,One-Time
+CUST-00052,Continental Projects Ltd,Steel & Metals,Hyderabad,Telangana,17.3378,78.3899,Neha More,2020-08-04,Platinum,27AAAA9890A1Z4,Project-Based
+CUST-00053,Sunrise Realty Ltd,Pharma & Cold Chain,Bengaluru,Karnataka,13.1191,77.604,Rakesh Yadav,2024-11-22,Bronze,27AAAA3722A1Z6,Project-Based
+CUST-00054,Pinnacle Realty Ltd,E-commerce Fulfilment,Vadodara,Gujarat,22.3731,73.1839,Vikas Iyer,2024-09-24,Bronze,27AAAA4624A1Z3,Project-Based
+CUST-00055,Everest Builders & Developers,Automotive,Surat,Gujarat,21.0579,72.7086,Rakesh Singh,2022-11-15,Bronze,27AAAA6899A1Z3,One-Time
+CUST-00056,Shree Realty Ltd,E-commerce Fulfilment,Ahmedabad,Gujarat,22.9318,72.6548,Gopal Joshi,2026-02-18,Bronze,27AAAA2549A1Z2,Project-Based
+CUST-00057,Falcon Engineering Works,E-commerce Fulfilment,Bengaluru,Karnataka,12.9067,77.647,Sneha Naidu,2020-11-26,Silver,27AAAA2822A1Z5,Project-Based
+CUST-00058,Dynamic Freight Carriers,Real Estate,Hyderabad,Telangana,17.418,78.4132,Suresh Reddy,2022-01-03,Bronze,27AAAA5674A1Z4,Project-Based
+CUST-00059,Crown Cold Chain Pvt Ltd,Renewable Energy (Solar),Vadodara,Gujarat,22.2772,73.2937,Vinod Nair,2020-02-25,Bronze,27AAAA4995A1Z7,Project-Based
+CUST-00060,Trident Engineering Works,Real Estate,Ahmedabad,Gujarat,23.0359,72.5683,Rohit Reddy,2022-11-21,Silver,27AAAA4625A1Z8,Project-Based
+CUST-00061,Orion Realty Ltd,Renewable Energy (Solar),Ahmedabad,Gujarat,23.166,72.6449,Gopal Deshmukh,2025-07-03,Silver,27AAAA7862A1Z6,Project-Based
+CUST-00062,Metro Projects Ltd,Real Estate,Delhi NCR,Delhi,28.6409,77.0298,Naveen Iyer,2023-01-05,Gold,27AAAA6916A1Z7,One-Time
+CUST-00063,Sunrise Steel Pvt Ltd,Ports & Shipping,Vadodara,Gujarat,22.1595,73.132,Ajay Singh,2021-02-03,Gold,27AAAA8551A1Z6,Standing-Rental
+CUST-00064,Reliable Projects Ltd,Manufacturing,Pune,Maharashtra,18.4874,74.0063,Kavita Singh,2021-11-13,Silver,27AAAA4609A1Z5,Project-Based
+CUST-00065,Falcon Realty Ltd,Real Estate,Nashik,Maharashtra,19.8768,73.6824,Ajay Joshi,2026-05-27,Bronze,27AAAA3435A1Z2,Project-Based
+CUST-00066,Sagar Builders & Developers,Ports & Shipping,Pune,Maharashtra,18.6202,73.7596,Pankaj Shah,2021-01-06,Silver,27AAAA3655A1Z6,Standing-Rental
+CUST-00067,Shree Energy Pvt Ltd,Steel & Metals,Mumbai,Maharashtra,19.0809,72.7563,Harish Kumar,2026-07-10,Silver,27AAAA9789A1Z3,Project-Based
+CUST-00068,Crown Logistics Pvt Ltd,FMCG Distribution,Surat,Gujarat,21.0356,72.8828,Sunil Bhatt,2024-12-24,Bronze,27AAAA9154A1Z7,Standing-Rental
+CUST-00069,Vertex Engineering Works,Manufacturing,Nashik,Maharashtra,20.0963,73.7884,Pooja Joshi,2024-11-20,Bronze,27AAAA2295A1Z8,Project-Based
+CUST-00070,Sai Engineering Works,Construction,Pune,Maharashtra,18.5306,73.727,Prakash Sharma,2023-04-30,Silver,27AAAA8655A1Z7,Project-Based
+CUST-00071,Sai Constructions Pvt Ltd,Construction,Ahmedabad,Gujarat,23.1194,72.4718,Ravi Patel,2024-04-03,Bronze,27AAAA8746A1Z5,Project-Based
+CUST-00072,Horizon Builders & Developers,Steel & Metals,Chennai,Tamil Nadu,12.9605,80.239,Nitin Joshi,2023-07-24,Bronze,27AAAA2813A1Z5,Standing-Rental
+CUST-00073,Apex Warehousing Solutions,Renewable Energy (Solar),Surat,Gujarat,21.0827,72.9065,Sanjay Naidu,2021-06-06,Gold,27AAAA1773A1Z2,Project-Based
+CUST-00074,National Constructions Pvt Ltd,Warehousing & Logistics,Chennai,Tamil Nadu,13.0523,80.4178,Neha Rao,2025-07-28,Silver,27AAAA9260A1Z4,Standing-Rental
+CUST-00075,National Realty Ltd,Real Estate,Hyderabad,Telangana,17.4969,78.3944,Ashok Chauhan,2026-05-14,Silver,27AAAA6904A1Z3,One-Time
+CUST-00076,Precision Constructions Pvt Ltd,Steel & Metals,Vadodara,Gujarat,22.3225,73.2798,Arjun Sharma,2022-06-03,Platinum,27AAAA9377A1Z5,Project-Based
+CUST-00077,Vertex Manufacturing Co,Warehousing & Logistics,Delhi NCR,Delhi,28.6797,77.1799,Sachin Reddy,2021-09-12,Silver,27AAAA6050A1Z7,Standing-Rental
+CUST-00078,Sunrise Infrastructure Ltd,Steel & Metals,Vadodara,Gujarat,22.2516,73.2004,Sachin Patel,2024-03-04,Platinum,27AAAA1084A1Z2,Standing-Rental
+CUST-00079,Anand Realty Ltd,Warehousing & Logistics,Bengaluru,Karnataka,12.8732,77.7117,Arjun Kadam,2024-03-20,Bronze,27AAAA5284A1Z4,Project-Based
+CUST-00080,Om Warehousing Solutions,Steel & Metals,Nashik,Maharashtra,20.0316,73.6996,Amit Deshmukh,2021-12-18,Gold,27AAAA4732A1Z2,Standing-Rental
+CUST-00081,Bharat Builders & Developers,Manufacturing,Vadodara,Gujarat,22.1976,73.2893,Sunil Reddy,2021-02-23,Platinum,27AAAA4246A1Z5,Standing-Rental
+CUST-00082,Prime Warehousing Solutions,E-commerce Fulfilment,Nashik,Maharashtra,20.039,73.7026,Amit Pawar,2025-03-24,Gold,27AAAA7777A1Z1,Project-Based
+CUST-00083,Om Infrastructure Ltd,Renewable Energy (Solar),Surat,Gujarat,21.0568,72.9368,Gopal Kumar,2024-01-17,Silver,27AAAA8377A1Z2,Project-Based
+CUST-00084,Zenith Builders & Developers,Renewable Energy (Solar),Mumbai,Maharashtra,19.0464,72.8249,Vijay Gupta,2023-01-21,Bronze,27AAAA9323A1Z2,Standing-Rental
+CUST-00085,Global Energy Pvt Ltd,Renewable Energy (Solar),Ahmedabad,Gujarat,23.0206,72.7127,Ganesh Kadam,2023-04-03,Silver,27AAAA4577A1Z4,Standing-Rental
+CUST-00086,Bharat Projects Ltd,E-commerce Fulfilment,Ahmedabad,Gujarat,22.9305,72.4524,Amit Gupta,2025-03-18,Silver,27AAAA6999A1Z4,Project-Based
+CUST-00087,Crown Builders & Developers,Steel & Metals,Chennai,Tamil Nadu,13.2107,80.4005,Ganesh Bhatt,2024-02-18,Silver,27AAAA3963A1Z8,Project-Based
+CUST-00088,Anand Warehousing Solutions,Automotive,Surat,Gujarat,21.2178,72.8474,Priya Reddy,2022-05-31,Silver,27AAAA5788A1Z1,Project-Based
+CUST-00089,Skyline Cold Chain Pvt Ltd,Pharma & Cold Chain,Hyderabad,Telangana,17.2994,78.5055,Gopal Shah,2022-07-16,Bronze,27AAAA3316A1Z8,Project-Based
+CUST-00090,Titan Logistics Pvt Ltd,Renewable Energy (Solar),Vadodara,Gujarat,22.3579,73.047,Sachin Nair,2024-04-14,Bronze,27AAAA9290A1Z5,Standing-Rental
+CUST-00091,Zenith Constructions Pvt Ltd,Construction,Delhi NCR,Delhi,28.7582,77.1213,Amit Reddy,2020-04-01,Bronze,27AAAA7690A1Z2,Project-Based
+CUST-00092,Continental Industries Ltd,Automotive,Surat,Gujarat,21.0218,72.9171,Pooja More,2026-02-10,Silver,27AAAA8657A1Z5,Project-Based
+CUST-00093,Om Engineering Works,Manufacturing,Delhi NCR,Delhi,28.7866,77.1015,Ramesh Joshi,2021-01-17,Bronze,27AAAA9687A1Z7,Project-Based
+CUST-00094,Trident Steel Pvt Ltd,FMCG Distribution,Pune,Maharashtra,18.5487,73.9701,Sanjay Kumar,2023-10-13,Bronze,27AAAA5547A1Z4,Project-Based
+CUST-00095,Metro Enterprises,Renewable Energy (Solar),Delhi NCR,Delhi,28.7363,77.08,Naveen Singh,2026-05-30,Gold,27AAAA4758A1Z8,Project-Based
+CUST-00096,Reliable Industries Ltd,E-commerce Fulfilment,Chennai,Tamil Nadu,13.018,80.2118,Suresh Sharma,2024-10-07,Silver,27AAAA5557A1Z4,Project-Based
+CUST-00097,Anand Logistics Pvt Ltd,Warehousing & Logistics,Delhi NCR,Delhi,28.6671,77.1381,Amit Gupta,2024-05-12,Silver,27AAAA5155A1Z8,Project-Based
+CUST-00098,United Builders & Developers,Warehousing & Logistics,Pune,Maharashtra,18.4269,73.8099,Pankaj Pawar,2021-03-18,Silver,27AAAA3021A1Z7,Standing-Rental
+CUST-00099,Pinnacle Energy Pvt Ltd,E-commerce Fulfilment,Nashik,Maharashtra,20.0514,73.9024,Sameer Reddy,2020-07-11,Silver,27AAAA4860A1Z3,Project-Based
+CUST-00100,Om Industries Ltd,Construction,Vadodara,Gujarat,22.4553,73.3188,Ashok Pillai,2024-04-24,Silver,27AAAA5698A1Z8,Standing-Rental
+CUST-00101,Vertex Constructions Pvt Ltd,Automotive,Ahmedabad,Gujarat,23.1237,72.4567,Suresh Sharma,2026-02-09,Gold,27AAAA8511A1Z6,Standing-Rental
+CUST-00102,Horizon Infrastructure Ltd,Ports & Shipping,Hyderabad,Telangana,17.4052,78.4559,Neha Patel,2025-03-05,Bronze,27AAAA3598A1Z3,Project-Based
+CUST-00103,Reliable Logistics Pvt Ltd,Steel & Metals,Vadodara,Gujarat,22.4465,73.0595,Vikram Singh,2021-11-12,Bronze,27AAAA7369A1Z2,Project-Based
+CUST-00104,Zenith Projects Ltd,Pharma & Cold Chain,Chennai,Tamil Nadu,13.2157,80.1588,Sunil Shah,2026-01-09,Silver,27AAAA9687A1Z8,Project-Based
+CUST-00105,United Energy Pvt Ltd,E-commerce Fulfilment,Surat,Gujarat,21.1651,72.818,Ganesh Joshi,2024-08-07,Silver,27AAAA4254A1Z1,Project-Based
+CUST-00106,Sai Cold Chain Pvt Ltd,Renewable Energy (Solar),Mumbai,Maharashtra,19.16,72.8615,Sachin Verma,2021-04-06,Platinum,27AAAA3836A1Z2,Standing-Rental
+CUST-00107,Trident Industries Ltd,Real Estate,Nashik,Maharashtra,19.9215,73.7957,Kavita More,2026-05-15,Gold,27AAAA9793A1Z5,Project-Based
+CUST-00108,Vishwa Realty Ltd,E-commerce Fulfilment,Mumbai,Maharashtra,18.9845,72.8983,Anil Shah,2022-05-18,Bronze,27AAAA8166A1Z2,Project-Based
+CUST-00109,Skyline Steel Pvt Ltd,Warehousing & Logistics,Chennai,Tamil Nadu,13.1919,80.4054,Vikas Kumar,2024-01-12,Gold,27AAAA1815A1Z4,Project-Based
+CUST-00110,Crown Projects Ltd,Infrastructure/EPC,Hyderabad,Telangana,17.3485,78.5679,Mahesh Yadav,2020-10-21,Silver,27AAAA2670A1Z6,Project-Based
+CUST-00111,National Cold Chain Pvt Ltd,E-commerce Fulfilment,Pune,Maharashtra,18.439,73.9233,Deepak Pillai,2022-11-02,Gold,27AAAA9429A1Z7,Standing-Rental
+CUST-00112,Bharat Enterprises,Ports & Shipping,Surat,Gujarat,21.1761,72.8336,Rajesh Salunkhe,2026-02-11,Silver,27AAAA5612A1Z4,Standing-Rental
+CUST-00113,Titan Builders & Developers,Steel & Metals,Hyderabad,Telangana,17.4129,78.4051,Sameer Verma,2020-06-08,Bronze,27AAAA1457A1Z1,Project-Based
+CUST-00114,Continental Cold Chain Pvt Ltd,Pharma & Cold Chain,Mumbai,Maharashtra,19.1727,72.9222,Sneha Iyer,2024-11-17,Bronze,27AAAA2737A1Z7,Project-Based
+CUST-00115,Reliable Cold Chain Pvt Ltd,Real Estate,Hyderabad,Telangana,17.3463,78.4642,Rohit Nair,2026-04-09,Bronze,27AAAA5551A1Z4,Project-Based
+CUST-00116,Bharat Warehousing Solutions,E-commerce Fulfilment,Pune,Maharashtra,18.5584,73.9309,Harish Joshi,2021-06-19,Gold,27AAAA1897A1Z8,Standing-Rental
+CUST-00117,Global Logistics Pvt Ltd,Manufacturing,Nashik,Maharashtra,19.9433,73.7998,Pooja Naidu,2021-04-16,Bronze,27AAAA7844A1Z7,Project-Based
+CUST-00118,National Freight Carriers,Automotive,Ahmedabad,Gujarat,23.016,72.4656,Prakash Kulkarni,2022-07-16,Gold,27AAAA7363A1Z5,Project-Based
+CUST-00119,Global Cold Chain Pvt Ltd,Infrastructure/EPC,Pune,Maharashtra,18.5147,73.9414,Harish Kumar,2020-06-15,Silver,27AAAA8334A1Z4,Standing-Rental
+CUST-00120,Global Engineering Works,Ports & Shipping,Nashik,Maharashtra,19.9641,73.6939,Vikas Nair,2021-07-05,Silver,27AAAA9188A1Z7,One-Time
+CUST-00121,National Engineering Works,Steel & Metals,Pune,Maharashtra,18.4097,73.8383,Sunil More,2021-10-12,Gold,27AAAA4323A1Z5,Standing-Rental
+CUST-00122,Titan Warehousing Solutions,Renewable Energy (Solar),Surat,Gujarat,21.2131,72.9413,Arjun Verma,2024-01-26,Bronze,27AAAA8490A1Z8,Project-Based
+CUST-00123,Prime Builders & Developers,Ports & Shipping,Bengaluru,Karnataka,12.8263,77.5878,Sandeep Mehta,2020-07-12,Silver,27AAAA4665A1Z7,Project-Based
+CUST-00124,Horizon Projects Ltd,Pharma & Cold Chain,Chennai,Tamil Nadu,12.9653,80.1883,Suresh More,2021-04-14,Bronze,27AAAA7010A1Z7,Project-Based
+CUST-00125,Vishwa Engineering Works,Real Estate,Pune,Maharashtra,18.4508,73.8886,Kavita Iyer,2022-08-15,Silver,27AAAA4101A1Z5,One-Time
+CUST-00126,Sunrise Industries Ltd,Renewable Energy (Solar),Pune,Maharashtra,18.429,73.7241,Gopal Iyer,2024-02-09,Bronze,27AAAA1028A1Z6,Project-Based
+CUST-00127,Everest Logistics Pvt Ltd,Renewable Energy (Solar),Bengaluru,Karnataka,13.0652,77.524,Sneha Bhatt,2021-02-22,Bronze,27AAAA2260A1Z8,One-Time
+CUST-00128,Global Builders & Developers,Automotive,Nashik,Maharashtra,19.9388,73.9304,Rahul Iyer,2023-09-01,Silver,27AAAA7295A1Z3,Standing-Rental
+CUST-00129,Reliable Freight Carriers,E-commerce Fulfilment,Delhi NCR,Delhi,28.6676,77.203,Ashok Rao,2025-01-14,Silver,27AAAA1038A1Z3,Standing-Rental
+CUST-00130,United Realty Ltd,FMCG Distribution,Vadodara,Gujarat,22.4002,73.0579,Vikas Naidu,2020-11-30,Silver,27AAAA3128A1Z2,Project-Based
+CUST-00131,National Logistics Pvt Ltd,Infrastructure/EPC,Vadodara,Gujarat,22.301,73.2897,Sameer Naidu,2022-09-04,Bronze,27AAAA7212A1Z2,Project-Based
+CUST-00132,Pinnacle Industries Ltd,Pharma & Cold Chain,Hyderabad,Telangana,17.3088,78.5556,Priya Kumar,2020-07-26,Silver,27AAAA2178A1Z2,Standing-Rental
+CUST-00133,Pinnacle Builders & Developers,Infrastructure/EPC,Nashik,Maharashtra,20.0947,73.9133,Rohit Verma,2021-11-21,Silver,27AAAA3394A1Z1,Project-Based
+CUST-00134,Vishwa Constructions Pvt Ltd,E-commerce Fulfilment,Hyderabad,Telangana,17.3556,78.4041,Sameer Nair,2022-08-18,Platinum,27AAAA1765A1Z2,Project-Based
+CUST-00135,Crown Freight Carriers,Manufacturing,Pune,Maharashtra,18.6456,73.962,Sachin Patel,2021-05-17,Platinum,27AAAA3048A1Z7,Standing-Rental
+CUST-00136,Falcon Enterprises,Warehousing & Logistics,Ahmedabad,Gujarat,23.0582,72.6494,Sanjay Bhatt,2023-12-07,Bronze,27AAAA1953A1Z6,Standing-Rental
+CUST-00137,Om Realty Ltd,Warehousing & Logistics,Pune,Maharashtra,18.5938,73.9529,Harish Verma,2023-06-11,Gold,27AAAA3590A1Z8,Project-Based
+CUST-00138,Skyline Manufacturing Co,E-commerce Fulfilment,Vadodara,Gujarat,22.2757,73.2673,Ajay Joshi,2026-04-10,Bronze,27AAAA3605A1Z6,Project-Based
+CUST-00139,Metro Manufacturing Co,Construction,Bengaluru,Karnataka,13.0602,77.7328,Dinesh Kadam,2021-03-25,Bronze,27AAAA9259A1Z4,Project-Based
+CUST-00140,Continental Infrastructure Ltd,E-commerce Fulfilment,Hyderabad,Telangana,17.2631,78.4604,Vijay Kulkarni,2024-01-07,Bronze,27AAAA6405A1Z4,Project-Based
+CUST-00141,Reliable Engineering Works,Automotive,Nashik,Maharashtra,19.957,73.8229,Rakesh Pawar,2025-01-10,Platinum,27AAAA8465A1Z4,Standing-Rental
+CUST-00142,Dynamic Engineering Works,FMCG Distribution,Vadodara,Gujarat,22.3059,73.0478,Rohit More,2022-12-14,Platinum,27AAAA8570A1Z4,Project-Based
+CUST-00143,Falcon Constructions Pvt Ltd,Manufacturing,Ahmedabad,Gujarat,22.9498,72.6814,Harish Naidu,2024-11-22,Gold,27AAAA8970A1Z5,One-Time
+CUST-00144,Skyline Builders & Developers,Construction,Bengaluru,Karnataka,12.8953,77.5138,Vikas Pawar,2022-08-29,Bronze,27AAAA1971A1Z6,Project-Based
+CUST-00145,Vertex Freight Carriers,Construction,Hyderabad,Telangana,17.3778,78.4716,Sameer Kulkarni,2023-06-21,Bronze,27AAAA2813A1Z7,Project-Based
+CUST-00146,Global Constructions Pvt Ltd,Renewable Energy (Solar),Ahmedabad,Gujarat,23.0461,72.4637,Deepak Jadhav,2021-09-19,Bronze,27AAAA8433A1Z3,Project-Based
+CUST-00147,Bharat Infrastructure Ltd,Warehousing & Logistics,Pune,Maharashtra,18.3918,74.0036,Suresh Sharma,2020-10-13,Bronze,27AAAA2192A1Z6,Project-Based
+CUST-00148,Anand Infrastructure Ltd,Real Estate,Bengaluru,Karnataka,13.0109,77.7093,Kiran Shah,2022-01-03,Bronze,27AAAA4730A1Z4,Project-Based
+CUST-00149,Dynamic Warehousing Solutions,Pharma & Cold Chain,Pune,Maharashtra,18.4213,73.9457,Anil Iyer,2023-01-19,Silver,27AAAA2381A1Z7,Project-Based
+CUST-00150,Apex Energy Pvt Ltd,Pharma & Cold Chain,Delhi NCR,Delhi,28.811,76.9758,Ashok Kulkarni,2025-10-02,Gold,27AAAA5071A1Z6,Project-Based
+CUST-00151,Sagar Realty Ltd,FMCG Distribution,Pune,Maharashtra,18.5411,73.7937,Yogesh Kulkarni,2021-12-04,Bronze,27AAAA6596A1Z2,Standing-Rental
+CUST-00152,Kohinoor Realty Ltd,Steel & Metals,Pune,Maharashtra,18.5785,73.9091,Vinod Patel,2023-08-27,Silver,27AAAA1463A1Z4,Standing-Rental
+CUST-00153,Crown Infrastructure Ltd,Pharma & Cold Chain,Hyderabad,Telangana,17.3673,78.5596,Prakash More,2021-06-14,Silver,27AAAA8466A1Z1,Standing-Rental
+CUST-00154,Precision Energy Pvt Ltd,Renewable Energy (Solar),Surat,Gujarat,21.17,72.867,Kavita Mehta,2024-09-15,Silver,27AAAA6777A1Z5,Project-Based
+CUST-00155,Zenith Freight Carriers,Infrastructure/EPC,Pune,Maharashtra,18.5251,73.8512,Sneha Reddy,2020-06-20,Silver,27AAAA5441A1Z8,Project-Based
+CUST-00156,Orion Manufacturing Co,Warehousing & Logistics,Surat,Gujarat,21.0745,72.7462,Nitin Sharma,2020-12-09,Silver,27AAAA4297A1Z7,Standing-Rental
+CUST-00157,Dynamic Constructions Pvt Ltd,Renewable Energy (Solar),Nashik,Maharashtra,19.9022,73.9233,Deepak Iyer,2023-09-20,Silver,27AAAA6639A1Z4,Project-Based
+CUST-00158,Sagar Engineering Works,E-commerce Fulfilment,Surat,Gujarat,21.2481,72.7503,Kavita Mehta,2021-08-18,Bronze,27AAAA5428A1Z7,Standing-Rental
+CUST-00159,Prime Energy Pvt Ltd,Steel & Metals,Chennai,Tamil Nadu,13.0188,80.1958,Anil Verma,2021-06-17,Bronze,27AAAA6241A1Z1,Project-Based
+CUST-00160,Zenith Infrastructure Ltd,Renewable Energy (Solar),Vadodara,Gujarat,22.3489,73.2892,Sunil Deshmukh,2022-08-16,Silver,27AAAA7012A1Z7,One-Time
+CUST-00161,United Engineering Works,Renewable Energy (Solar),Hyderabad,Telangana,17.5307,78.6322,Sneha Gupta,2022-11-14,Silver,27AAAA8185A1Z1,Project-Based
+CUST-00162,Apex Projects Ltd,Real Estate,Vadodara,Gujarat,22.3254,73.1829,Mahesh Iyer,2023-10-04,Bronze,27AAAA8268A1Z3,Project-Based
+CUST-00163,Pinnacle Engineering Works,Renewable Energy (Solar),Vadodara,Gujarat,22.2138,73.2864,Kiran Patel,2020-10-30,Bronze,27AAAA3050A1Z8,Standing-Rental
+CUST-00164,Horizon Logistics Pvt Ltd,Real Estate,Mumbai,Maharashtra,19.0209,72.7808,Pooja Joshi,2021-08-31,Gold,27AAAA1090A1Z1,Project-Based
+CUST-00165,Titan Enterprises,Infrastructure/EPC,Chennai,Tamil Nadu,13.1873,80.1673,Vinod Deshmukh,2020-02-21,Silver,27AAAA5001A1Z4,Project-Based
+CUST-00166,Sai Builders & Developers,Manufacturing,Chennai,Tamil Nadu,13.2006,80.124,Nitin Jadhav,2023-07-30,Silver,27AAAA7134A1Z2,Project-Based
+CUST-00167,Falcon Industries Ltd,Renewable Energy (Solar),Chennai,Tamil Nadu,13.1501,80.3005,Priya More,2024-04-22,Silver,27AAAA5446A1Z8,Project-Based
+CUST-00168,Continental Freight Carriers,FMCG Distribution,Ahmedabad,Gujarat,22.9398,72.4352,Sandeep Pillai,2020-09-06,Platinum,27AAAA3928A1Z4,Project-Based
+CUST-00169,Kohinoor Freight Carriers,E-commerce Fulfilment,Vadodara,Gujarat,22.3707,73.062,Sandeep Verma,2025-04-16,Silver,27AAAA6430A1Z2,Standing-Rental
+CUST-00170,Om Steel Pvt Ltd,Manufacturing,Nashik,Maharashtra,19.9924,73.7652,Ravi Kadam,2020-07-17,Bronze,27AAAA4923A1Z2,One-Time
+CUST-00171,Skyline Constructions Pvt Ltd,E-commerce Fulfilment,Ahmedabad,Gujarat,23.1581,72.425,Gopal Pillai,2026-01-14,Bronze,27AAAA9730A1Z2,Project-Based
+CUST-00172,Zenith Logistics Pvt Ltd,Real Estate,Vadodara,Gujarat,22.1806,73.2861,Kavita Verma,2020-05-24,Silver,27AAAA6742A1Z5,One-Time
+CUST-00173,Skyline Logistics Pvt Ltd,Manufacturing,Delhi NCR,Delhi,28.5766,77.1714,Sachin Shah,2024-10-29,Silver,27AAAA5251A1Z5,Project-Based
+CUST-00174,Apex Realty Ltd,Manufacturing,Hyderabad,Telangana,17.4549,78.4474,Ganesh Deshmukh,2026-05-01,Silver,27AAAA6337A1Z8,Project-Based
+CUST-00175,Sai Industries Ltd,Pharma & Cold Chain,Hyderabad,Telangana,17.3485,78.5922,Prakash Gupta,2025-08-11,Bronze,27AAAA6567A1Z1,Project-Based
+CUST-00176,Everest Projects Ltd,Steel & Metals,Hyderabad,Telangana,17.2802,78.3632,Vikram Reddy,2024-05-18,Gold,27AAAA4735A1Z4,Project-Based
+CUST-00177,Precision Freight Carriers,Steel & Metals,Pune,Maharashtra,18.4709,73.9604,Pankaj Kulkarni,2021-11-10,Silver,27AAAA8583A1Z7,Project-Based
+CUST-00178,Orion Industries Ltd,Ports & Shipping,Delhi NCR,Delhi,28.5889,77.218,Rajesh Singh,2024-07-01,Gold,27AAAA2683A1Z6,Standing-Rental
+CUST-00179,Bharat Constructions Pvt Ltd,Steel & Metals,Vadodara,Gujarat,22.1991,73.1635,Mahesh Shah,2021-11-14,Silver,27AAAA5696A1Z4,Standing-Rental
+CUST-00180,Shree Cold Chain Pvt Ltd,Warehousing & Logistics,Delhi NCR,Delhi,28.6662,77.1479,Mahesh Sharma,2024-12-16,Silver,27AAAA4021A1Z4,Project-Based
+CUST-00181,Shree Warehousing Solutions,Real Estate,Chennai,Tamil Nadu,13.1108,80.1272,Pankaj Naidu,2023-06-18,Silver,27AAAA4103A1Z6,Standing-Rental
+CUST-00182,Reliable Steel Pvt Ltd,Pharma & Cold Chain,Hyderabad,Telangana,17.2417,78.5171,Sneha Kulkarni,2021-08-12,Bronze,27AAAA5514A1Z6,One-Time
+CUST-00183,Zenith Energy Pvt Ltd,Infrastructure/EPC,Bengaluru,Karnataka,12.9551,77.6087,Ravi Bhatt,2020-04-10,Bronze,27AAAA4026A1Z2,Standing-Rental
+CUST-00184,Shree Infrastructure Ltd,Ports & Shipping,Surat,Gujarat,21.273,72.7783,Deepak Salunkhe,2020-01-08,Silver,27AAAA1167A1Z2,Project-Based
+CUST-00185,United Constructions Pvt Ltd,Construction,Bengaluru,Karnataka,12.9013,77.5958,Vijay Shah,2026-03-03,Bronze,27AAAA4812A1Z6,Project-Based
+CUST-00186,Metro Realty Ltd,Automotive,Vadodara,Gujarat,22.4151,73.1657,Mahesh More,2020-11-03,Silver,27AAAA3962A1Z5,Project-Based
+CUST-00187,Titan Energy Pvt Ltd,FMCG Distribution,Nashik,Maharashtra,19.9463,73.6503,Ganesh Gupta,2021-03-20,Bronze,27AAAA2801A1Z4,Project-Based
+CUST-00188,National Manufacturing Co,FMCG Distribution,Delhi NCR,Delhi,28.6331,77.0591,Sunil Pillai,2022-08-12,Silver,27AAAA6877A1Z3,One-Time
+CUST-00189,Bharat Steel Pvt Ltd,Ports & Shipping,Mumbai,Maharashtra,18.9901,72.9977,Vikas Naidu,2023-09-25,Silver,27AAAA1350A1Z5,Project-Based
+CUST-00190,Bharat Energy Pvt Ltd,Pharma & Cold Chain,Nashik,Maharashtra,20.08,73.6802,Sneha Pawar,2021-12-08,Bronze,27AAAA2359A1Z6,One-Time
+CUST-00191,Everest Energy Pvt Ltd,Pharma & Cold Chain,Surat,Gujarat,21.0691,72.8369,Ramesh Bhatt,2022-03-25,Bronze,27AAAA2601A1Z3,Project-Based
+CUST-00192,Metro Industries Ltd,Automotive,Mumbai,Maharashtra,18.9585,72.7998,Rohit Sharma,2022-03-11,Silver,27AAAA3456A1Z2,Project-Based
+CUST-00193,Pinnacle Warehousing Solutions,Real Estate,Hyderabad,Telangana,17.3334,78.3636,Amit Deshmukh,2022-03-19,Bronze,27AAAA2818A1Z5,Standing-Rental
+CUST-00194,Zenith Warehousing Solutions,Automotive,Hyderabad,Telangana,17.3863,78.4962,Amit Bhatt,2026-02-03,Bronze,27AAAA7600A1Z7,One-Time
+CUST-00195,National Builders & Developers,Construction,Pune,Maharashtra,18.6123,73.7992,Kavita Mehta,2025-01-02,Bronze,27AAAA1848A1Z4,Project-Based
+CUST-00196,Reliable Constructions Pvt Ltd,Pharma & Cold Chain,Mumbai,Maharashtra,19.1229,72.738,Harish Bhatt,2024-05-13,Bronze,27AAAA5674A1Z7,Standing-Rental
+CUST-00197,Prime Infrastructure Ltd,Real Estate,Bengaluru,Karnataka,12.9459,77.4573,Kiran Chauhan,2021-10-19,Silver,27AAAA3386A1Z7,Project-Based
+CUST-00198,Pinnacle Constructions Pvt Ltd,Ports & Shipping,Chennai,Tamil Nadu,13.0138,80.3888,Gopal Reddy,2025-12-25,Silver,27AAAA1467A1Z4,Project-Based
+CUST-00199,Om Logistics Pvt Ltd,Ports & Shipping,Bengaluru,Karnataka,12.9913,77.5686,Rohit Salunkhe,2022-04-19,Bronze,27AAAA3310A1Z1,Project-Based
+CUST-00200,Trident Logistics Pvt Ltd,Pharma & Cold Chain,Pune,Maharashtra,18.5283,73.7577,Sunil Gupta,2021-06-24,Silver,27AAAA2494A1Z8,One-Time
+CUST-00201,Orion Infrastructure Ltd,FMCG Distribution,Ahmedabad,Gujarat,23.0888,72.4391,Nitin Yadav,2023-09-06,Gold,27AAAA8342A1Z5,Project-Based
+CUST-00202,Skyline Engineering Works,Renewable Energy (Solar),Nashik,Maharashtra,20.0548,73.6766,Anil Jadhav,2022-08-11,Gold,27AAAA3345A1Z3,Standing-Rental
+CUST-00203,Prime Cold Chain Pvt Ltd,Steel & Metals,Surat,Gujarat,21.0671,72.7123,Neha Bhatt,2022-11-21,Bronze,27AAAA5097A1Z3,Standing-Rental
+CUST-00204,Titan Realty Ltd,Renewable Energy (Solar),Mumbai,Maharashtra,18.9602,73.0066,Vikas Kulkarni,2024-04-10,Silver,27AAAA7144A1Z4,Project-Based
+CUST-00205,Precision Builders & Developers,Ports & Shipping,Ahmedabad,Gujarat,23.142,72.4974,Dinesh Verma,2021-03-29,Platinum,27AAAA1604A1Z1,Project-Based
+CUST-00206,Sagar Infrastructure Ltd,Renewable Energy (Solar),Ahmedabad,Gujarat,23.0691,72.4496,Pooja Naidu,2025-03-20,Bronze,27AAAA5393A1Z2,Project-Based
+CUST-00207,Orion Warehousing Solutions,Ports & Shipping,Chennai,Tamil Nadu,13.0218,80.1389,Naveen Shah,2023-07-04,Silver,27AAAA3290A1Z2,Project-Based
+CUST-00208,Kohinoor Engineering Works,Pharma & Cold Chain,Ahmedabad,Gujarat,22.9761,72.5816,Rahul Nair,2026-07-06,Silver,27AAAA3390A1Z8,Standing-Rental
+CUST-00209,Sunrise Manufacturing Co,Steel & Metals,Pune,Maharashtra,18.6085,73.7243,Kiran Salunkhe,2025-12-08,Bronze,27AAAA7284A1Z7,Project-Based
+CUST-00210,Crown Constructions Pvt Ltd,Pharma & Cold Chain,Mumbai,Maharashtra,19.0946,72.7657,Amit Mehta,2024-08-06,Bronze,27AAAA8505A1Z7,Project-Based
+CUST-00211,Anand Projects Ltd,Infrastructure/EPC,Hyderabad,Telangana,17.4614,78.5894,Vikram Patel,2023-12-31,Silver,27AAAA1327A1Z6,Project-Based
+CUST-00212,United Logistics Pvt Ltd,Manufacturing,Chennai,Tamil Nadu,13.1272,80.2468,Pooja Reddy,2020-02-18,Bronze,27AAAA3784A1Z2,Project-Based
+CUST-00213,Everest Infrastructure Ltd,Automotive,Surat,Gujarat,21.2495,72.741,Rajesh Yadav,2025-10-18,Bronze,27AAAA9747A1Z5,Standing-Rental
+CUST-00214,Kohinoor Industries Ltd,Steel & Metals,Ahmedabad,Gujarat,22.9622,72.4333,Vinod Patel,2020-06-22,Platinum,27AAAA9599A1Z6,Standing-Rental
+CUST-00215,Apex Freight Carriers,Warehousing & Logistics,Nashik,Maharashtra,20.0017,73.7718,Sunil Bhatt,2023-01-29,Silver,27AAAA5694A1Z3,Project-Based
+CUST-00216,Zenith Steel Pvt Ltd,FMCG Distribution,Mumbai,Maharashtra,19.0414,72.7819,Ravi Kulkarni,2024-12-22,Gold,27AAAA1910A1Z7,One-Time
+CUST-00217,Global Manufacturing Co,Construction,Delhi NCR,Delhi,28.5639,76.9726,Mahesh Naidu,2025-12-31,Silver,27AAAA1722A1Z4,One-Time
+CUST-00218,Zenith Engineering Works,Ports & Shipping,Nashik,Maharashtra,19.9153,73.8131,Sachin Gupta,2022-09-29,Silver,27AAAA3812A1Z7,Standing-Rental
+CUST-00219,Global Warehousing Solutions,Steel & Metals,Vadodara,Gujarat,22.1779,73.0823,Suresh Mehta,2023-09-15,Silver,27AAAA7550A1Z1,Project-Based
+CUST-00220,Om Energy Pvt Ltd,Construction,Chennai,Tamil Nadu,13.1834,80.1474,Pooja Patel,2021-12-18,Bronze,27AAAA7614A1Z2,Standing-Rental
+CUST-00221,Continental Enterprises,Construction,Bengaluru,Karnataka,13.0603,77.5913,Pankaj Jadhav,2022-10-13,Gold,27AAAA9900A1Z5,Project-Based
+CUST-00222,Everest Freight Carriers,Infrastructure/EPC,Nashik,Maharashtra,19.9815,73.751,Anil Chauhan,2022-04-14,Silver,27AAAA7265A1Z3,One-Time
+CUST-00223,Precision Industries Ltd,Manufacturing,Chennai,Tamil Nadu,12.9777,80.3823,Vinod Gupta,2022-05-20,Bronze,27AAAA2203A1Z8,Project-Based
+CUST-00224,Trident Infrastructure Ltd,Construction,Nashik,Maharashtra,19.9011,73.6436,Rajesh Bhatt,2020-09-27,Bronze,27AAAA3425A1Z1,Standing-Rental
+CUST-00225,Trident Enterprises,Automotive,Ahmedabad,Gujarat,22.9803,72.4247,Nitin Yadav,2024-12-07,Silver,27AAAA9920A1Z4,Project-Based
+CUST-00226,Anand Industries Ltd,Pharma & Cold Chain,Bengaluru,Karnataka,13.0475,77.7124,Ashok Joshi,2022-07-18,Silver,27AAAA7715A1Z3,Project-Based
+CUST-00227,Horizon Realty Ltd,Manufacturing,Vadodara,Gujarat,22.4496,73.1563,Ramesh Jadhav,2024-06-13,Gold,27AAAA5383A1Z4,One-Time
+CUST-00228,Metro Energy Pvt Ltd,Warehousing & Logistics,Vadodara,Gujarat,22.1774,73.3106,Vijay Yadav,2024-12-24,Bronze,27AAAA8539A1Z1,Standing-Rental
+CUST-00229,Titan Cold Chain Pvt Ltd,Automotive,Pune,Maharashtra,18.578,73.8962,Gopal Patel,2020-06-12,Bronze,27AAAA8452A1Z8,Project-Based
+CUST-00230,Anand Manufacturing Co,Real Estate,Ahmedabad,Gujarat,23.0817,72.7085,Manoj Rao,2020-05-21,Silver,27AAAA7043A1Z7,Project-Based
+CUST-00231,Vertex Energy Pvt Ltd,FMCG Distribution,Surat,Gujarat,21.0809,72.8429,Sandeep Kadam,2021-01-17,Platinum,27AAAA6143A1Z4,Standing-Rental
+CUST-00232,Pinnacle Steel Pvt Ltd,Steel & Metals,Vadodara,Gujarat,22.3328,73.2284,Manoj Rao,2024-01-21,Bronze,27AAAA8185A1Z5,Standing-Rental
+CUST-00233,Orion Enterprises,E-commerce Fulfilment,Mumbai,Maharashtra,18.9564,72.8096,Ramesh Salunkhe,2023-12-16,Bronze,27AAAA8856A1Z3,Standing-Rental
+CUST-00234,Precision Realty Ltd,FMCG Distribution,Chennai,Tamil Nadu,13.1107,80.2981,Harish Chauhan,2021-12-06,Bronze,27AAAA1322A1Z6,Project-Based
+CUST-00235,Metro Warehousing Solutions,Warehousing & Logistics,Ahmedabad,Gujarat,22.9154,72.4793,Naveen Jadhav,2020-04-30,Silver,27AAAA9496A1Z8,Project-Based
+CUST-00236,Bharat Industries Ltd,Pharma & Cold Chain,Ahmedabad,Gujarat,23.1172,72.5364,Rohit Kadam,2025-06-16,Gold,27AAAA9310A1Z5,Project-Based
+CUST-00237,Sagar Manufacturing Co,Steel & Metals,Hyderabad,Telangana,17.2985,78.5825,Sandeep Yadav,2023-08-09,Bronze,27AAAA1304A1Z7,Project-Based
+CUST-00238,Om Enterprises,Real Estate,Hyderabad,Telangana,17.5161,78.4964,Pooja Chauhan,2025-02-03,Silver,27AAAA8848A1Z1,Project-Based
+CUST-00239,Dynamic Industries Ltd,E-commerce Fulfilment,Ahmedabad,Gujarat,22.9162,72.4894,Ramesh Salunkhe,2025-06-17,Gold,27AAAA2935A1Z4,Project-Based
+CUST-00240,Horizon Steel Pvt Ltd,Warehousing & Logistics,Ahmedabad,Gujarat,23.0603,72.6951,Priya Jadhav,2022-11-01,Bronze,27AAAA9525A1Z7,Project-Based
+CUST-00241,Kohinoor Projects Ltd,E-commerce Fulfilment,Vadodara,Gujarat,22.1621,73.3186,Nitin Yadav,2024-07-04,Silver,27AAAA8032A1Z3,One-Time
+CUST-00242,Shree Steel Pvt Ltd,FMCG Distribution,Vadodara,Gujarat,22.3094,73.1623,Sachin Joshi,2023-05-23,Silver,27AAAA8984A1Z4,Project-Based
+CUST-00243,Orion Engineering Works,Pharma & Cold Chain,Vadodara,Gujarat,22.307,73.2243,Priya Reddy,2023-07-19,Bronze,27AAAA3566A1Z8,One-Time
+CUST-00244,Shree Industries Ltd,Real Estate,Nashik,Maharashtra,19.995,73.6503,Vinod Rao,2025-04-28,Bronze,27AAAA3232A1Z5,Standing-Rental
+CUST-00245,Continental Constructions Pvt Ltd,FMCG Distribution,Bengaluru,Karnataka,13.0181,77.7433,Rahul Rao,2020-08-26,Bronze,27AAAA6017A1Z4,Project-Based
+CUST-00246,Everest Steel Pvt Ltd,Construction,Chennai,Tamil Nadu,12.9694,80.3986,Rajesh Kadam,2022-06-26,Gold,27AAAA7498A1Z2,Project-Based
+CUST-00247,Prime Constructions Pvt Ltd,Manufacturing,Delhi NCR,Delhi,28.6544,77.0023,Arjun Kumar,2022-11-27,Bronze,27AAAA4620A1Z6,One-Time
+CUST-00248,Sagar Steel Pvt Ltd,Warehousing & Logistics,Pune,Maharashtra,18.459,73.9807,Naveen Iyer,2023-03-28,Bronze,27AAAA6115A1Z8,Standing-Rental
+CUST-00249,Bharat Logistics Pvt Ltd,Construction,Surat,Gujarat,21.09,72.8809,Naveen Kulkarni,2024-01-04,Bronze,27AAAA8978A1Z5,Project-Based
+CUST-00250,Continental Engineering Works,Manufacturing,Bengaluru,Karnataka,12.9029,77.5929,Ganesh More,2021-12-15,Bronze,27AAAA9224A1Z8,Standing-Rental
+CUST-00251,Prime Industries Ltd,Steel & Metals,Vadodara,Gujarat,22.3286,73.1579,Yogesh Reddy,2026-01-30,Silver,27AAAA4083A1Z6,Project-Based
+CUST-00252,Sai Enterprises,Infrastructure/EPC,Surat,Gujarat,21.2865,72.8701,Manoj Iyer,2024-07-24,Silver,27AAAA6535A1Z2,Project-Based
+CUST-00253,Metro Steel Pvt Ltd,Renewable Energy (Solar),Ahmedabad,Gujarat,23.0875,72.6494,Yogesh Kulkarni,2021-04-17,Silver,27AAAA8765A1Z7,Standing-Rental
+CUST-00254,Falcon Warehousing Solutions,E-commerce Fulfilment,Bengaluru,Karnataka,13.0612,77.644,Suresh Salunkhe,2021-02-09,Silver,27AAAA3106A1Z7,Standing-Rental
+CUST-00255,United Warehousing Solutions,Automotive,Surat,Gujarat,21.052,72.7488,Sachin Pillai,2023-09-10,Silver,27AAAA4568A1Z5,Standing-Rental
+CUST-00256,Metro Logistics Pvt Ltd,Construction,Surat,Gujarat,21.2619,72.9496,Harish Gupta,2023-12-19,Silver,27AAAA3715A1Z5,Project-Based
+CUST-00257,Anand Builders & Developers,Manufacturing,Nashik,Maharashtra,19.9975,73.8156,Pankaj Singh,2022-08-08,Bronze,27AAAA5248A1Z6,Project-Based
+CUST-00258,Global Enterprises,Automotive,Chennai,Tamil Nadu,12.9787,80.2955,Ajay Naidu,2024-05-04,Gold,27AAAA7680A1Z6,Standing-Rental
+CUST-00259,National Industries Ltd,Construction,Surat,Gujarat,21.3048,72.7955,Pooja Deshmukh,2023-05-03,Bronze,27AAAA9881A1Z2,Project-Based
+CUST-00260,Vishwa Steel Pvt Ltd,E-commerce Fulfilment,Chennai,Tamil Nadu,12.9423,80.2387,Vikram Pillai,2026-02-09,Silver,27AAAA1222A1Z4,Project-Based
+CUST-00261,Dynamic Steel Pvt Ltd,Automotive,Vadodara,Gujarat,22.2977,73.2989,Prakash Reddy,2024-08-18,Bronze,27AAAA2533A1Z7,Standing-Rental
+CUST-00262,Trident Energy Pvt Ltd,Construction,Nashik,Maharashtra,20.0069,73.9383,Mahesh Shah,2022-08-21,Silver,27AAAA9302A1Z7,Project-Based
+CUST-00263,Pinnacle Logistics Pvt Ltd,Warehousing & Logistics,Nashik,Maharashtra,20.0913,73.682,Ganesh Mehta,2024-11-01,Platinum,27AAAA9035A1Z6,Standing-Rental
+CUST-00264,Sunrise Logistics Pvt Ltd,Ports & Shipping,Vadodara,Gujarat,22.2574,73.1128,Ajay Yadav,2023-11-15,Silver,27AAAA3311A1Z6,Project-Based
+CUST-00265,Apex Steel Pvt Ltd,Ports & Shipping,Vadodara,Gujarat,22.3866,73.1394,Ajay Yadav,2021-02-21,Gold,27AAAA2856A1Z7,Project-Based
+CUST-00266,Continental Energy Pvt Ltd,E-commerce Fulfilment,Mumbai,Maharashtra,18.9936,72.9449,Sanjay Kumar,2023-06-23,Bronze,27AAAA4651A1Z7,Project-Based
+CUST-00267,Kohinoor Infrastructure Ltd,Infrastructure/EPC,Vadodara,Gujarat,22.1789,73.3146,Kiran Kumar,2022-01-22,Bronze,27AAAA7077A1Z7,Project-Based
+CUST-00268,Falcon Logistics Pvt Ltd,Real Estate,Mumbai,Maharashtra,19.1522,72.8341,Yogesh Mehta,2024-04-12,Silver,27AAAA5748A1Z2,Standing-Rental
+CUST-00269,Reliable Infrastructure Ltd,Pharma & Cold Chain,Mumbai,Maharashtra,19.0314,72.7927,Anand Deshmukh,2024-02-29,Silver,27AAAA7180A1Z5,Project-Based
+CUST-00270,Vertex Enterprises,Renewable Energy (Solar),Chennai,Tamil Nadu,12.9552,80.3426,Rohit More,2021-06-17,Silver,27AAAA5749A1Z6,Project-Based
+CUST-00271,Trident Warehousing Solutions,Construction,Vadodara,Gujarat,22.3883,73.3307,Sandeep Verma,2024-06-07,Silver,27AAAA1551A1Z5,Project-Based
+CUST-00272,Bharat Engineering Works,Manufacturing,Nashik,Maharashtra,19.9545,73.8603,Sneha Yadav,2025-03-15,Platinum,27AAAA2809A1Z7,Project-Based
+CUST-00273,United Cold Chain Pvt Ltd,Infrastructure/EPC,Surat,Gujarat,21.0287,72.8487,Rajesh Bhatt,2020-04-05,Silver,27AAAA6369A1Z1,Project-Based
+CUST-00274,Titan Freight Carriers,Renewable Energy (Solar),Nashik,Maharashtra,20.0596,73.6572,Priya Salunkhe,2025-09-25,Bronze,27AAAA1511A1Z4,Project-Based
+CUST-00275,Global Steel Pvt Ltd,Infrastructure/EPC,Vadodara,Gujarat,22.2238,73.1666,Arjun Deshmukh,2024-10-21,Bronze,27AAAA8436A1Z3,Project-Based
+CUST-00276,Sagar Energy Pvt Ltd,Construction,Delhi NCR,Delhi,28.6352,77.064,Manoj Bhatt,2023-12-28,Silver,27AAAA5894A1Z4,Project-Based
+CUST-00277,Anand Constructions Pvt Ltd,Automotive,Mumbai,Maharashtra,19.0389,72.8418,Kiran Kulkarni,2025-01-03,Silver,27AAAA8334A1Z5,Project-Based
+CUST-00278,Precision Engineering Works,Steel & Metals,Hyderabad,Telangana,17.4333,78.4662,Rahul Chauhan,2021-04-21,Silver,27AAAA7156A1Z5,Standing-Rental
+CUST-00279,Trident Builders & Developers,Pharma & Cold Chain,Delhi NCR,Delhi,28.8333,76.9634,Vinod Jadhav,2023-08-20,Platinum,27AAAA5119A1Z4,Project-Based
+CUST-00280,United Infrastructure Ltd,Construction,Nashik,Maharashtra,19.9763,73.7997,Sanjay Yadav,2023-07-04,Gold,27AAAA3831A1Z5,Project-Based
+CUST-00281,Apex Engineering Works,Ports & Shipping,Surat,Gujarat,21.0867,72.6884,Kavita Nair,2023-07-31,Gold,27AAAA1974A1Z2,Project-Based
+CUST-00282,Kohinoor Enterprises,Manufacturing,Hyderabad,Telangana,17.2615,78.6291,Vikram Verma,2022-08-20,Silver,27AAAA2119A1Z4,Project-Based
+CUST-00283,Crown Realty Ltd,Steel & Metals,Ahmedabad,Gujarat,23.1716,72.5351,Sameer Kulkarni,2020-12-21,Platinum,27AAAA9710A1Z4,Standing-Rental
+CUST-00284,Dynamic Realty Ltd,Ports & Shipping,Pune,Maharashtra,18.5304,73.9088,Vikas Singh,2020-10-08,Silver,27AAAA3296A1Z7,Project-Based
+CUST-00285,Sunrise Cold Chain Pvt Ltd,Warehousing & Logistics,Bengaluru,Karnataka,12.8238,77.4929,Rakesh Verma,2026-07-10,Silver,27AAAA1539A1Z3,Project-Based
+CUST-00286,Everest Manufacturing Co,E-commerce Fulfilment,Vadodara,Gujarat,22.2195,73.2001,Sneha Rao,2024-09-07,Silver,27AAAA7639A1Z3,Project-Based
+CUST-00287,Dynamic Infrastructure Ltd,E-commerce Fulfilment,Hyderabad,Telangana,17.2384,78.6327,Ashok Singh,2021-08-06,Gold,27AAAA8333A1Z6,Project-Based
+CUST-00288,Sunrise Freight Carriers,Renewable Energy (Solar),Surat,Gujarat,21.1175,72.9206,Sameer More,2020-02-20,Gold,27AAAA1843A1Z7,Project-Based
+CUST-00289,National Warehousing Solutions,Steel & Metals,Delhi NCR,Delhi,28.5576,77.0269,Sneha Singh,2021-01-09,Bronze,27AAAA8174A1Z8,Standing-Rental
+CUST-00290,Bharat Freight Carriers,Automotive,Vadodara,Gujarat,22.2343,73.1941,Sachin Kulkarni,2022-03-17,Silver,27AAAA9931A1Z2,Project-Based
+CUST-00291,National Projects Ltd,FMCG Distribution,Nashik,Maharashtra,20.1351,73.7927,Rohit Yadav,2020-11-01,Bronze,27AAAA6884A1Z2,One-Time
+CUST-00292,Dynamic Projects Ltd,Warehousing & Logistics,Chennai,Tamil Nadu,13.1168,80.2042,Dinesh Verma,2024-11-08,Gold,27AAAA7708A1Z2,Standing-Rental
+CUST-00293,United Projects Ltd,E-commerce Fulfilment,Delhi NCR,Delhi,28.8007,77.0454,Ramesh More,2025-02-28,Silver,27AAAA6066A1Z7,Project-Based
+CUST-00294,United Steel Pvt Ltd,Real Estate,Hyderabad,Telangana,17.2644,78.5855,Arjun Joshi,2024-03-06,Bronze,27AAAA1628A1Z1,Project-Based
+CUST-00295,Sagar Enterprises,Automotive,Vadodara,Gujarat,22.1811,73.2565,Rajesh Kulkarni,2020-09-21,Bronze,27AAAA9002A1Z4,Project-Based
+CUST-00296,Apex Builders & Developers,Ports & Shipping,Nashik,Maharashtra,19.9739,73.8637,Sanjay Gupta,2023-11-13,Silver,27AAAA4733A1Z2,Project-Based
+CUST-00297,Shree Projects Ltd,FMCG Distribution,Delhi NCR,Delhi,28.7911,76.9718,Anil Nair,2022-06-20,Bronze,27AAAA3070A1Z2,Project-Based
+CUST-00298,Dynamic Cold Chain Pvt Ltd,Real Estate,Delhi NCR,Delhi,28.5556,77.0078,Pooja Nair,2023-10-07,Bronze,27AAAA7056A1Z7,Project-Based
+CUST-00299,Everest Realty Ltd,Pharma & Cold Chain,Bengaluru,Karnataka,13.0876,77.4739,Sameer Sharma,2021-08-15,Bronze,27AAAA8044A1Z7,Project-Based
+CUST-00300,Continental Builders & Developers,Automotive,Delhi NCR,Delhi,28.5996,77.0172,Prakash Gupta,2023-04-17,Silver,27AAAA2248A1Z2,Standing-Rental
+CUST-00301,Sagar Logistics Pvt Ltd,Infrastructure/EPC,Pune,Maharashtra,18.5049,73.7116,Priya Patel,2024-10-10,Bronze,27AAAA8341A1Z1,Project-Based
+CUST-00302,United Industries Ltd,Pharma & Cold Chain,Pune,Maharashtra,18.5682,73.941,Ramesh Kulkarni,2025-05-07,Gold,27AAAA5180A1Z4,One-Time
+CUST-00303,Precision Enterprises,Manufacturing,Bengaluru,Karnataka,13.084,77.7194,Vikram Nair,2025-12-31,Silver,27AAAA9680A1Z8,Project-Based
+CUST-00304,National Energy Pvt Ltd,Pharma & Cold Chain,Hyderabad,Telangana,17.2936,78.6245,Rajesh Rao,2024-08-10,Bronze,27AAAA6216A1Z3,Standing-Rental
+CUST-00305,Sunrise Engineering Works,Construction,Delhi NCR,Delhi,28.7674,77.1494,Arjun Chauhan,2021-08-31,Gold,27AAAA6691A1Z7,Standing-Rental
+CUST-00306,Sunrise Energy Pvt Ltd,Automotive,Nashik,Maharashtra,19.9046,73.7407,Ajay Chauhan,2025-03-28,Gold,27AAAA7150A1Z2,Standing-Rental
+CUST-00307,Sunrise Enterprises,Warehousing & Logistics,Nashik,Maharashtra,20.0626,73.9242,Kiran Deshmukh,2020-11-03,Gold,27AAAA9109A1Z6,Project-Based
+CUST-00308,Dynamic Manufacturing Co,Pharma & Cold Chain,Bengaluru,Karnataka,13.0745,77.4616,Amit Nair,2020-06-18,Silver,27AAAA6355A1Z2,One-Time
+CUST-00309,Crown Energy Pvt Ltd,Construction,Mumbai,Maharashtra,19.1741,72.9195,Harish Patel,2020-05-31,Bronze,27AAAA7404A1Z3,Standing-Rental
+CUST-00310,Shree Logistics Pvt Ltd,Manufacturing,Vadodara,Gujarat,22.2634,73.0683,Sandeep Reddy,2022-08-01,Gold,27AAAA8670A1Z1,Project-Based
+CUST-00311,Reliable Realty Ltd,Renewable Energy (Solar),Surat,Gujarat,21.3149,72.9704,Ravi Patel,2022-01-14,Bronze,27AAAA7433A1Z1,Project-Based
+CUST-00312,Everest Industries Ltd,Real Estate,Mumbai,Maharashtra,18.9826,72.7507,Rajesh Salunkhe,2025-03-27,Bronze,27AAAA2565A1Z6,Project-Based
+CUST-00313,Horizon Energy Pvt Ltd,Steel & Metals,Surat,Gujarat,21.0323,72.9412,Naveen Pillai,2024-06-04,Silver,27AAAA1039A1Z5,Project-Based
+CUST-00314,Continental Steel Pvt Ltd,Steel & Metals,Pune,Maharashtra,18.3877,73.7309,Ravi More,2026-02-17,Gold,27AAAA6179A1Z3,Project-Based
+CUST-00315,Kohinoor Constructions Pvt Ltd,Pharma & Cold Chain,Nashik,Maharashtra,20.0659,73.8354,Ganesh Joshi,2023-08-12,Gold,27AAAA5994A1Z5,Standing-Rental
+CUST-00316,Vishwa Enterprises,Renewable Energy (Solar),Hyderabad,Telangana,17.4635,78.6135,Harish Rao,2025-04-21,Bronze,27AAAA8632A1Z4,Project-Based
+CUST-00317,Metro Constructions Pvt Ltd,Manufacturing,Nashik,Maharashtra,19.8845,73.7465,Dinesh Salunkhe,2020-09-18,Silver,27AAAA8115A1Z6,Project-Based
+CUST-00318,Vishwa Freight Carriers,Real Estate,Chennai,Tamil Nadu,13.1359,80.1792,Vikas Mehta,2021-12-04,Silver,27AAAA3141A1Z1,Standing-Rental
+CUST-00319,Bharat Manufacturing Co,Ports & Shipping,Ahmedabad,Gujarat,22.9218,72.4612,Priya Joshi,2020-08-26,Silver,27AAAA3563A1Z6,Project-Based
+CUST-00320,Falcon Energy Pvt Ltd,Warehousing & Logistics,Vadodara,Gujarat,22.4329,73.1212,Pooja Shah,2020-11-10,Silver,27AAAA3534A1Z7,Project-Based
+CUST-00321,Apex Manufacturing Co,Renewable Energy (Solar),Pune,Maharashtra,18.5363,73.788,Sandeep Rao,2026-05-04,Bronze,27AAAA1335A1Z1,Project-Based
+CUST-00322,Everest Engineering Works,Manufacturing,Mumbai,Maharashtra,19.0691,72.8293,Sandeep Yadav,2020-06-01,Bronze,27AAAA4100A1Z8,Project-Based
+CUST-00323,Orion Energy Pvt Ltd,Infrastructure/EPC,Ahmedabad,Gujarat,23.065,72.6344,Dinesh Shah,2023-11-18,Silver,27AAAA8377A1Z4,Standing-Rental
+CUST-00324,National Steel Pvt Ltd,Warehousing & Logistics,Delhi NCR,Delhi,28.7426,77.0788,Ravi Iyer,2020-03-31,Silver,27AAAA6580A1Z6,Project-Based
+CUST-00325,Horizon Manufacturing Co,Renewable Energy (Solar),Nashik,Maharashtra,20.1458,73.8679,Sandeep More,2023-03-06,Platinum,27AAAA5312A1Z2,One-Time
+CUST-00326,Shree Manufacturing Co,Renewable Energy (Solar),Vadodara,Gujarat,22.1787,73.3112,Ramesh Shah,2025-04-05,Bronze,27AAAA4927A1Z3,Standing-Rental
+CUST-00327,Sai Infrastructure Ltd,Pharma & Cold Chain,Bengaluru,Karnataka,12.8253,77.5748,Dinesh Singh,2022-01-11,Bronze,27AAAA8211A1Z2,One-Time
+CUST-00328,Trident Realty Ltd,Manufacturing,Surat,Gujarat,21.2748,72.833,Suresh Pawar,2023-10-12,Silver,27AAAA7238A1Z1,Project-Based
+CUST-00329,Crown Warehousing Solutions,Pharma & Cold Chain,Pune,Maharashtra,18.5278,73.9716,Rajesh Jadhav,2022-04-17,Silver,27AAAA5686A1Z6,Project-Based
+CUST-00330,Vishwa Logistics Pvt Ltd,Pharma & Cold Chain,Pune,Maharashtra,18.5213,73.9083,Ravi Gupta,2025-05-29,Bronze,27AAAA3964A1Z4,Project-Based
+CUST-00331,United Manufacturing Co,Infrastructure/EPC,Nashik,Maharashtra,20.0241,73.7852,Anand Yadav,2022-04-29,Silver,27AAAA7001A1Z2,One-Time
+CUST-00332,Prime Engineering Works,Automotive,Vadodara,Gujarat,22.3361,73.1256,Nitin Pillai,2024-07-01,Bronze,27AAAA4582A1Z2,Project-Based
+CUST-00333,Vertex Builders & Developers,Construction,Mumbai,Maharashtra,18.9369,72.9842,Deepak Nair,2025-10-29,Silver,27AAAA5564A1Z5,One-Time
+CUST-00334,Titan Manufacturing Co,E-commerce Fulfilment,Surat,Gujarat,21.3065,72.7671,Sandeep Pawar,2020-11-26,Silver,27AAAA5656A1Z2,Project-Based
+CUST-00335,Horizon Cold Chain Pvt Ltd,Warehousing & Logistics,Hyderabad,Telangana,17.5184,78.4685,Anil More,2023-08-01,Bronze,27AAAA2244A1Z2,Project-Based
+CUST-00336,Titan Steel Pvt Ltd,Real Estate,Mumbai,Maharashtra,18.9591,72.9353,Vikram Patel,2023-02-13,Bronze,27AAAA4962A1Z5,Standing-Rental
+CUST-00337,Pinnacle Manufacturing Co,Pharma & Cold Chain,Ahmedabad,Gujarat,23.0243,72.4516,Rakesh Salunkhe,2021-08-23,Silver,27AAAA2205A1Z5,Project-Based
+CUST-00338,Om Manufacturing Co,Pharma & Cold Chain,Nashik,Maharashtra,19.9255,73.827,Dinesh Patel,2020-06-01,Bronze,27AAAA3549A1Z7,One-Time
+CUST-00339,Sunrise Projects Ltd,Steel & Metals,Pune,Maharashtra,18.4167,73.8653,Vijay More,2022-08-17,Bronze,27AAAA8905A1Z4,Project-Based
+CUST-00340,Metro Freight Carriers,Automotive,Mumbai,Maharashtra,19.0946,72.8263,Kiran Sharma,2022-11-22,Silver,27AAAA3839A1Z3,Project-Based
+CUST-00341,Precision Logistics Pvt Ltd,Warehousing & Logistics,Mumbai,Maharashtra,19.0353,72.9914,Vikas Sharma,2020-04-06,Bronze,27AAAA7110A1Z3,Standing-Rental
+CUST-00342,Shree Constructions Pvt Ltd,Renewable Energy (Solar),Mumbai,Maharashtra,19.2233,72.9624,Manoj Jadhav,2021-12-05,Platinum,27AAAA1709A1Z7,Project-Based
+CUST-00343,Metro Builders & Developers,Steel & Metals,Surat,Gujarat,21.0222,72.7676,Gopal Kumar,2025-02-25,Bronze,27AAAA8136A1Z4,Standing-Rental
+CUST-00344,Titan Engineering Works,E-commerce Fulfilment,Vadodara,Gujarat,22.2898,73.2428,Sneha Gupta,2020-07-12,Bronze,27AAAA2791A1Z6,One-Time
+CUST-00345,Kohinoor Manufacturing Co,Infrastructure/EPC,Nashik,Maharashtra,19.8566,73.8978,Vinod Nair,2023-11-03,Bronze,27AAAA2162A1Z2,Project-Based
+CUST-00346,Anand Freight Carriers,Automotive,Surat,Gujarat,21.2632,72.8855,Pankaj Pawar,2023-01-11,Bronze,27AAAA2117A1Z8,Standing-Rental
+CUST-00347,Global Freight Carriers,Real Estate,Vadodara,Gujarat,22.4177,73.0641,Ganesh Bhatt,2023-05-26,Silver,27AAAA5553A1Z6,Project-Based
+CUST-00348,Vishwa Warehousing Solutions,Construction,Chennai,Tamil Nadu,13.078,80.1353,Amit Chauhan,2026-05-22,Gold,27AAAA6648A1Z6,Project-Based
+CUST-00349,Crown Industries Ltd,Renewable Energy (Solar),Pune,Maharashtra,18.5117,73.8507,Neha Yadav,2022-02-25,Bronze,27AAAA2029A1Z4,One-Time
+CUST-00350,Trident Projects Ltd,Automotive,Vadodara,Gujarat,22.2604,73.187,Amit Bhatt,2021-10-30,Silver,27AAAA5823A1Z8,Project-Based
+CUST-00351,Skyline Projects Ltd,Construction,Surat,Gujarat,21.2335,72.8323,Sneha Jadhav,2023-05-11,Bronze,27AAAA2659A1Z3,Project-Based
+CUST-00352,Trident Constructions Pvt Ltd,Pharma & Cold Chain,Surat,Gujarat,21.2714,72.7731,Neha Singh,2021-03-04,Silver,27AAAA9000A1Z4,Project-Based
+CUST-00353,Vishwa Infrastructure Ltd,Real Estate,Mumbai,Maharashtra,19.1636,72.8482,Dinesh Nair,2024-12-30,Bronze,27AAAA9235A1Z8,Project-Based
+CUST-00354,Vertex Infrastructure Ltd,Pharma & Cold Chain,Surat,Gujarat,21.254,72.7689,Suresh Reddy,2022-11-28,Bronze,27AAAA5226A1Z1,Project-Based
+CUST-00355,Zenith Industries Ltd,Manufacturing,Surat,Gujarat,21.0214,72.7241,Prakash Verma,2026-02-08,Gold,27AAAA2790A1Z3,Project-Based
+CUST-00356,Everest Warehousing Solutions,Real Estate,Vadodara,Gujarat,22.4227,73.2329,Ravi Yadav,2025-12-20,Gold,27AAAA7782A1Z8,Standing-Rental
+CUST-00357,Skyline Enterprises,Infrastructure/EPC,Bengaluru,Karnataka,12.9983,77.4631,Rohit Patel,2022-09-17,Bronze,27AAAA2949A1Z5,Project-Based
+CUST-00358,Global Projects Ltd,FMCG Distribution,Pune,Maharashtra,18.3859,73.9335,Prakash Nair,2021-10-25,Silver,27AAAA4871A1Z7,Standing-Rental
+CUST-00359,Horizon Industries Ltd,E-commerce Fulfilment,Bengaluru,Karnataka,12.8465,77.4922,Mahesh Rao,2022-01-27,Platinum,27AAAA8914A1Z2,Project-Based
+CUST-00360,Prime Steel Pvt Ltd,Pharma & Cold Chain,Delhi NCR,Delhi,28.643,77.0563,Ajay More,2026-01-12,Silver,27AAAA9325A1Z5,Standing-Rental
+CUST-00361,Om Freight Carriers,Warehousing & Logistics,Mumbai,Maharashtra,19.0537,72.8738,Manoj Bhatt,2021-02-11,Silver,27AAAA1850A1Z3,Project-Based
+CUST-00362,Orion Projects Ltd,Real Estate,Delhi NCR,Delhi,28.6685,76.9642,Vinod Kumar,2021-07-19,Silver,27AAAA3139A1Z7,Project-Based
+CUST-00363,Pinnacle Enterprises,Real Estate,Hyderabad,Telangana,17.2532,78.3826,Vikas Joshi,2024-06-19,Silver,27AAAA7030A1Z8,Standing-Rental
+CUST-00364,Precision Cold Chain Pvt Ltd,Pharma & Cold Chain,Chennai,Tamil Nadu,13.1602,80.4184,Pooja More,2023-10-10,Bronze,27AAAA4431A1Z6,Project-Based
+CUST-00365,Vishwa Projects Ltd,Steel & Metals,Vadodara,Gujarat,22.4125,73.1606,Rohit Bhatt,2023-05-12,Bronze,27AAAA8193A1Z5,Project-Based
+CUST-00366,Dynamic Energy Pvt Ltd,Manufacturing,Bengaluru,Karnataka,12.954,77.508,Amit More,2023-01-09,Silver,27AAAA1130A1Z1,Standing-Rental
+CUST-00367,Bharat Cold Chain Pvt Ltd,Infrastructure/EPC,Nashik,Maharashtra,20.1188,73.7339,Ashok More,2021-08-19,Silver,27AAAA1763A1Z7,Standing-Rental
+CUST-00368,Prime Manufacturing Co,Warehousing & Logistics,Nashik,Maharashtra,19.9393,73.9194,Deepak Salunkhe,2021-07-17,Silver,27AAAA4634A1Z1,Project-Based
+CUST-00369,Apex Industries Ltd,Manufacturing,Chennai,Tamil Nadu,13.1697,80.2745,Vikas Deshmukh,2020-05-19,Bronze,27AAAA6957A1Z6,Project-Based
+CUST-00370,Reliable Warehousing Solutions,Pharma & Cold Chain,Surat,Gujarat,21.2315,72.7046,Sanjay Salunkhe,2025-04-12,Gold,27AAAA5422A1Z7,One-Time
+CUST-00371,Kohinoor Cold Chain Pvt Ltd,Pharma & Cold Chain,Mumbai,Maharashtra,19.0234,72.7347,Deepak Kumar,2021-06-12,Bronze,27AAAA6060A1Z5,Project-Based
+CUST-00372,Sagar Freight Carriers,Infrastructure/EPC,Delhi NCR,Delhi,28.8348,77.192,Sachin Singh,2026-02-11,Silver,27AAAA2993A1Z1,Project-Based
+CUST-00373,Vishwa Cold Chain Pvt Ltd,Warehousing & Logistics,Chennai,Tamil Nadu,13.1633,80.309,Ramesh Shah,2025-06-27,Bronze,27AAAA1279A1Z3,Project-Based
+CUST-00374,Horizon Engineering Works,Real Estate,Nashik,Maharashtra,19.9543,73.9217,Vinod Chauhan,2024-02-24,Bronze,27AAAA8058A1Z4,One-Time
+CUST-00375,Crown Engineering Works,Construction,Ahmedabad,Gujarat,23.0653,72.6172,Vinod Patel,2024-06-15,Silver,27AAAA9630A1Z3,Project-Based
+CUST-00376,Vertex Steel Pvt Ltd,Pharma & Cold Chain,Ahmedabad,Gujarat,23.0537,72.4874,Ravi Iyer,2022-06-22,Bronze,27AAAA4909A1Z1,Project-Based
+CUST-00377,Falcon Cold Chain Pvt Ltd,Automotive,Mumbai,Maharashtra,19.2108,72.8249,Yogesh Sharma,2022-03-30,Bronze,27AAAA3316A1Z6,Standing-Rental
+CUST-00378,Continental Logistics Pvt Ltd,Warehousing & Logistics,Ahmedabad,Gujarat,22.9336,72.4549,Nitin Salunkhe,2025-05-01,Silver,27AAAA2861A1Z1,Project-Based
+CUST-00379,Vishwa Energy Pvt Ltd,Infrastructure/EPC,Pune,Maharashtra,18.496,73.9219,Sneha Chauhan,2020-02-17,Silver,27AAAA7415A1Z3,Standing-Rental
+CUST-00380,Apex Constructions Pvt Ltd,Warehousing & Logistics,Surat,Gujarat,21.0602,72.7388,Harish Kadam,2022-10-20,Bronze,27AAAA3116A1Z5,Project-Based
+CUST-00381,Sai Steel Pvt Ltd,Warehousing & Logistics,Surat,Gujarat,21.1843,72.9271,Pankaj Sharma,2025-10-01,Bronze,27AAAA5270A1Z3,Standing-Rental
+CUST-00382,Vertex Logistics Pvt Ltd,Real Estate,Ahmedabad,Gujarat,23.0281,72.5849,Gopal Iyer,2022-07-11,Gold,27AAAA8782A1Z7,Project-Based
+CUST-00383,Apex Enterprises,Warehousing & Logistics,Nashik,Maharashtra,20.1045,73.6827,Sneha Rao,2023-07-03,Silver,27AAAA5782A1Z2,Project-Based
+CUST-00384,Om Projects Ltd,Real Estate,Surat,Gujarat,21.0993,72.7839,Mahesh Mehta,2021-11-22,Gold,27AAAA4238A1Z1,Project-Based
+CUST-00385,Precision Infrastructure Ltd,FMCG Distribution,Chennai,Tamil Nadu,13.0213,80.2483,Priya Verma,2025-09-18,Bronze,27AAAA9498A1Z1,Project-Based
+CUST-00386,Vertex Warehousing Solutions,Automotive,Ahmedabad,Gujarat,22.9114,72.6298,Kavita Reddy,2026-06-18,Gold,27AAAA4809A1Z4,Project-Based
+CUST-00387,Zenith Manufacturing Co,E-commerce Fulfilment,Bengaluru,Karnataka,12.8445,77.5053,Suresh Rao,2021-04-14,Silver,27AAAA2254A1Z8,Project-Based
+CUST-00388,Vertex Industries Ltd,Renewable Energy (Solar),Mumbai,Maharashtra,18.992,72.8677,Arjun Salunkhe,2020-05-30,Bronze,27AAAA5884A1Z4,Standing-Rental
+CUST-00389,Sagar Cold Chain Pvt Ltd,Automotive,Nashik,Maharashtra,20.1115,73.7133,Ramesh Gupta,2022-05-01,Silver,27AAAA2657A1Z7,Project-Based
+CUST-00390,Vishwa Industries Ltd,Renewable Energy (Solar),Delhi NCR,Delhi,28.6332,77.0042,Yogesh Patel,2021-03-27,Silver,27AAAA3278A1Z5,Project-Based
+CUST-00391,Sagar Industries Ltd,E-commerce Fulfilment,Chennai,Tamil Nadu,12.959,80.3371,Ashok Salunkhe,2022-12-15,Silver,27AAAA2740A1Z4,One-Time
+CUST-00392,Trident Manufacturing Co,Pharma & Cold Chain,Ahmedabad,Gujarat,23.119,72.5541,Anand Singh,2023-05-16,Bronze,27AAAA7755A1Z4,Standing-Rental
+CUST-00393,Skyline Industries Ltd,Construction,Delhi NCR,Delhi,28.6336,77.0625,Dinesh Chauhan,2021-07-29,Bronze,27AAAA9545A1Z2,One-Time
+CUST-00394,National Infrastructure Ltd,Infrastructure/EPC,Mumbai,Maharashtra,19.048,72.9225,Suresh Singh,2022-11-03,Silver,27AAAA2506A1Z3,Project-Based
+CUST-00395,Anand Steel Pvt Ltd,Manufacturing,Surat,Gujarat,21.086,72.7781,Nitin Singh,2021-03-20,Bronze,27AAAA6595A1Z5,Standing-Rental
+CUST-00396,Sai Energy Pvt Ltd,Infrastructure/EPC,Bengaluru,Karnataka,13.04,77.7192,Sunil Reddy,2023-03-12,Bronze,27AAAA9015A1Z7,Project-Based
+CUST-00397,Skyline Realty Ltd,Warehousing & Logistics,Delhi NCR,Delhi,28.7421,77.0807,Pankaj Singh,2024-10-09,Platinum,27AAAA5583A1Z1,Project-Based
+CUST-00398,Dynamic Logistics Pvt Ltd,Construction,Bengaluru,Karnataka,12.9387,77.6033,Suresh Nair,2025-03-12,Silver,27AAAA4835A1Z3,One-Time
+CUST-00399,Reliable Builders & Developers,Automotive,Mumbai,Maharashtra,19.001,72.889,Kiran Chauhan,2022-09-17,Silver,27AAAA5265A1Z1,Project-Based
+CUST-00400,Shree Builders & Developers,Manufacturing,Hyderabad,Telangana,17.2563,78.472,Rakesh Shah,2021-07-03,Silver,27AAAA5736A1Z7,Standing-Rental
+CUST-00401,Kohinoor Steel Pvt Ltd,Warehousing & Logistics,Hyderabad,Telangana,17.3907,78.3719,Pooja Rao,2021-10-29,Gold,27AAAA2574A1Z6,Project-Based
+CUST-00402,Shree Freight Carriers,E-commerce Fulfilment,Ahmedabad,Gujarat,22.9183,72.4869,Dinesh Verma,2023-09-12,Gold,27AAAA9671A1Z5,Project-Based
+CUST-00403,Everest Constructions Pvt Ltd,Infrastructure/EPC,Surat,Gujarat,21.2521,72.7012,Deepak Mehta,2024-10-11,Bronze,27AAAA4458A1Z4,One-Time
+CUST-00404,Reliable Energy Pvt Ltd,Steel & Metals,Chennai,Tamil Nadu,13.0756,80.2733,Mahesh Joshi,2023-06-13,Bronze,27AAAA3802A1Z1,Project-Based
+CUST-00405,Sunrise Warehousing Solutions,Construction,Nashik,Maharashtra,19.9119,73.8002,Sachin Rao,2020-12-23,Platinum,27AAAA1635A1Z5,Project-Based
+CUST-00406,Falcon Builders & Developers,Infrastructure/EPC,Nashik,Maharashtra,20.101,73.8468,Sunil Iyer,2024-08-11,Bronze,27AAAA5997A1Z7,One-Time
+CUST-00407,Orion Steel Pvt Ltd,Renewable Energy (Solar),Chennai,Tamil Nadu,13.1427,80.1229,Naveen Singh,2021-11-20,Gold,27AAAA6539A1Z1,Project-Based
+CUST-00408,Sai Freight Carriers,Ports & Shipping,Vadodara,Gujarat,22.4001,73.1521,Deepak Gupta,2021-05-08,Silver,27AAAA3691A1Z6,One-Time
+CUST-00409,Metro Cold Chain Pvt Ltd,Manufacturing,Pune,Maharashtra,18.4755,73.7104,Ravi Nair,2026-07-05,Silver,27AAAA5981A1Z7,Project-Based
+CUST-00410,Orion Constructions Pvt Ltd,Automotive,Delhi NCR,Delhi,28.7102,77.1919,Ajay Kadam,2021-07-08,Platinum,27AAAA4999A1Z5,Project-Based
+CUST-00411,Global Industries Ltd,FMCG Distribution,Chennai,Tamil Nadu,12.9503,80.3431,Sachin Deshmukh,2023-08-06,Gold,27AAAA9282A1Z6,Standing-Rental
+CUST-00412,Sai Realty Ltd,Construction,Surat,Gujarat,21.2723,72.7022,Priya Sharma,2021-09-08,Silver,27AAAA6244A1Z7,Standing-Rental
+CUST-00413,Everest Enterprises,Renewable Energy (Solar),Mumbai,Maharashtra,19.1451,73.0126,Gopal Chauhan,2021-07-12,Silver,27AAAA8893A1Z4,Project-Based
+CUST-00414,Apex Cold Chain Pvt Ltd,Infrastructure/EPC,Surat,Gujarat,21.2427,72.7539,Kavita Rao,2024-12-06,Bronze,27AAAA9949A1Z6,Standing-Rental
+CUST-00415,Reliable Enterprises,E-commerce Fulfilment,Surat,Gujarat,21.1498,72.7663,Sanjay Iyer,2020-12-15,Gold,27AAAA5607A1Z8,Standing-Rental
+CUST-00416,Anand Enterprises,Real Estate,Nashik,Maharashtra,20.084,73.7967,Amit Reddy,2021-08-13,Silver,27AAAA6510A1Z2,Project-Based
+CUST-00417,Prime Logistics Pvt Ltd,Infrastructure/EPC,Chennai,Tamil Nadu,13.1721,80.3447,Rahul Gupta,2025-01-29,Silver,27AAAA3457A1Z8,Project-Based
+CUST-00418,Vishwa Manufacturing Co,Warehousing & Logistics,Ahmedabad,Gujarat,22.8882,72.6441,Sameer Joshi,2021-06-24,Bronze,27AAAA9594A1Z5,Project-Based
+CUST-00419,Sunrise Constructions Pvt Ltd,Infrastructure/EPC,Delhi NCR,Delhi,28.6456,77.0066,Vinod Deshmukh,2023-05-02,Silver,27AAAA3055A1Z3,Project-Based
+CUST-00420,National Enterprises,Automotive,Pune,Maharashtra,18.4415,73.7156,Rohit Jadhav,2026-04-11,Bronze,27AAAA1900A1Z3,Standing-Rental
+CUST-00421,Anand Energy Pvt Ltd,Manufacturing,Delhi NCR,Delhi,28.7522,77.1109,Vikas Pillai,2024-04-06,Silver,27AAAA2340A1Z3,Project-Based
+CUST-00422,Om Cold Chain Pvt Ltd,Automotive,Chennai,Tamil Nadu,13.059,80.2451,Ashok Salunkhe,2022-05-04,Gold,27AAAA8784A1Z2,Project-Based
+CUST-00423,Falcon Steel Pvt Ltd,Construction,Nashik,Maharashtra,19.8881,73.7224,Naveen Salunkhe,2026-07-02,Silver,27AAAA5309A1Z2,Project-Based
+CUST-00424,Horizon Constructions Pvt Ltd,Infrastructure/EPC,Bengaluru,Karnataka,13.026,77.5149,Rakesh Bhatt,2026-06-27,Silver,27AAAA6502A1Z6,Standing-Rental
+CUST-00425,Titan Constructions Pvt Ltd,Warehousing & Logistics,Pune,Maharashtra,18.6673,73.8547,Naveen Shah,2020-03-11,Bronze,27AAAA3473A1Z2,Standing-Rental
+CUST-00426,Sai Manufacturing Co,Automotive,Delhi NCR,Delhi,28.5546,77.1552,Deepak Naidu,2022-04-02,Bronze,27AAAA5663A1Z6,One-Time
+CUST-00427,Vertex Cold Chain Pvt Ltd,E-commerce Fulfilment,Delhi NCR,Delhi,28.6269,77.0348,Rohit Kumar,2026-06-18,Bronze,27AAAA2443A1Z8,Project-Based
+CUST-00428,Apex Infrastructure Ltd,E-commerce Fulfilment,Chennai,Tamil Nadu,12.9815,80.23,Sachin Yadav,2022-11-07,Bronze,27AAAA9252A1Z1,Project-Based
+CUST-00429,Everest Cold Chain Pvt Ltd,Steel & Metals,Delhi NCR,Delhi,28.8091,77.2469,Rakesh Shah,2025-02-27,Silver,27AAAA7920A1Z4,Project-Based
+CUST-00430,Titan Infrastructure Ltd,Ports & Shipping,Delhi NCR,Delhi,28.8192,77.0231,Priya Naidu,2025-09-09,Gold,27AAAA4631A1Z2,Standing-Rental
+CUST-00431,Anand Energy Pvt Ltd #431,E-commerce Fulfilment,Delhi NCR,Delhi,28.6186,77.0455,Arjun Deshmukh,2025-12-29,Bronze,27AAAA8598A1Z4,Standing-Rental
+CUST-00432,Pinnacle Freight Carriers,Infrastructure/EPC,Chennai,Tamil Nadu,13.1973,80.1529,Arjun Singh,2026-06-26,Bronze,27AAAA8394A1Z8,Project-Based
+CUST-00433,Crown Enterprises,FMCG Distribution,Pune,Maharashtra,18.6137,73.8088,Vikram Pillai,2022-08-31,Gold,27AAAA3463A1Z4,Project-Based
+CUST-00434,Kohinoor Builders & Developers,FMCG Distribution,Hyderabad,Telangana,17.4051,78.3948,Mahesh Gupta,2025-07-19,Silver,27AAAA4115A1Z2,Standing-Rental
+CUST-00435,Vertex Realty Ltd,Construction,Hyderabad,Telangana,17.294,78.4956,Naveen Yadav,2020-09-21,Bronze,27AAAA5342A1Z2,Standing-Rental
+CUST-00436,Dynamic Infrastructure Ltd #436,Infrastructure/EPC,Surat,Gujarat,21.1986,72.812,Manoj Mehta,2022-08-25,Bronze,27AAAA8781A1Z5,Standing-Rental
+CUST-00437,Sunrise Builders & Developers,Pharma & Cold Chain,Chennai,Tamil Nadu,13.0569,80.3567,Sneha Yadav,2021-03-02,Silver,27AAAA6341A1Z1,One-Time
+CUST-00438,Global Realty Ltd,Warehousing & Logistics,Mumbai,Maharashtra,18.9292,72.7646,Rahul More,2025-05-13,Silver,27AAAA6819A1Z3,Standing-Rental
+CUST-00439,Anand Engineering Works,FMCG Distribution,Ahmedabad,Gujarat,23.0053,72.612,Kiran Shah,2021-07-21,Bronze,27AAAA3200A1Z2,Project-Based
+CUST-00440,Anand Cold Chain Pvt Ltd,Steel & Metals,Vadodara,Gujarat,22.3235,73.0978,Sunil Nair,2023-10-02,Silver,27AAAA6383A1Z2,Standing-Rental
+CUST-00441,Trident Projects Ltd #441,Real Estate,Delhi NCR,Delhi,28.6294,77.1418,Deepak Bhatt,2025-02-20,Bronze,27AAAA4273A1Z8,Project-Based
+CUST-00442,Titan Industries Ltd #442,Steel & Metals,Pune,Maharashtra,18.3725,73.9632,Sandeep Reddy,2021-09-29,Silver,27AAAA3863A1Z2,Project-Based
+CUST-00443,Zenith Cold Chain Pvt Ltd,Pharma & Cold Chain,Bengaluru,Karnataka,12.909,77.5966,Sandeep Mehta,2021-04-14,Silver,27AAAA6407A1Z5,One-Time
+CUST-00444,Falcon Manufacturing Co,Ports & Shipping,Delhi NCR,Delhi,28.7446,77.1353,Kiran Reddy,2025-02-23,Silver,27AAAA5647A1Z1,Project-Based
+CUST-00445,Horizon Warehousing Solutions,Pharma & Cold Chain,Surat,Gujarat,21.3199,72.75,Sachin Salunkhe,2021-08-08,Bronze,27AAAA2431A1Z7,Project-Based
+CUST-00446,Skyline Warehousing Solutions,Infrastructure/EPC,Nashik,Maharashtra,19.959,73.7768,Nitin Salunkhe,2026-02-24,Gold,27AAAA4585A1Z4,Standing-Rental
+CUST-00447,Bharat Industries Ltd #447,Renewable Energy (Solar),Bengaluru,Karnataka,13.1146,77.5345,Manoj Rao,2025-12-25,Silver,27AAAA2975A1Z3,Project-Based
+CUST-00448,Horizon Enterprises,E-commerce Fulfilment,Ahmedabad,Gujarat,23.1513,72.5208,Vijay Jadhav,2022-02-07,Silver,27AAAA6251A1Z8,Standing-Rental
+CUST-00449,United Enterprises #449,Automotive,Hyderabad,Telangana,17.2866,78.3878,Arjun Nair,2021-09-05,Platinum,27AAAA2530A1Z8,Standing-Rental
+CUST-00450,Crown Steel Pvt Ltd,Warehousing & Logistics,Delhi NCR,Delhi,28.7069,77.0129,Anand Kadam,2023-08-04,Silver,27AAAA6895A1Z1,Project-Based
+CUST-00451,Sai Projects Ltd,FMCG Distribution,Bengaluru,Karnataka,12.9222,77.4483,Sameer Sharma,2024-09-26,Silver,27AAAA9987A1Z8,Standing-Rental
+CUST-00452,Prime Enterprises,Warehousing & Logistics,Bengaluru,Karnataka,13.0444,77.5186,Mahesh Reddy,2022-12-01,Bronze,27AAAA3985A1Z6,Standing-Rental
+CUST-00453,National Logistics Pvt Ltd #453,Ports & Shipping,Surat,Gujarat,21.2993,72.8497,Ganesh Kadam,2022-12-21,Silver,27AAAA9804A1Z1,Standing-Rental
+CUST-00454,Orion Manufacturing Co #454,Infrastructure/EPC,Nashik,Maharashtra,20.1039,73.7466,Rakesh Chauhan,2024-10-19,Platinum,27AAAA1351A1Z5,Project-Based
+CUST-00455,Sagar Constructions Pvt Ltd,Construction,Delhi NCR,Delhi,28.6164,77.1574,Ravi Pawar,2026-03-01,Silver,27AAAA2886A1Z5,Project-Based
+CUST-00456,Precision Manufacturing Co,Automotive,Ahmedabad,Gujarat,23.0715,72.4925,Arjun More,2025-06-21,Silver,27AAAA9239A1Z8,Standing-Rental
+CUST-00457,Dynamic Projects Ltd #457,Renewable Energy (Solar),Bengaluru,Karnataka,12.958,77.531,Suresh Reddy,2024-05-18,Gold,27AAAA4151A1Z2,Project-Based
+CUST-00458,Horizon Builders & Developers #458,Ports & Shipping,Vadodara,Gujarat,22.1745,73.2106,Rajesh Pillai,2023-08-06,Platinum,27AAAA5070A1Z6,Project-Based
+CUST-00459,Sunrise Manufacturing Co #459,Renewable Energy (Solar),Pune,Maharashtra,18.4334,73.9155,Anil Gupta,2020-11-06,Bronze,27AAAA9026A1Z6,Project-Based
+CUST-00460,Bharat Freight Carriers #460,E-commerce Fulfilment,Bengaluru,Karnataka,12.8409,77.4652,Neha Kadam,2024-05-21,Bronze,27AAAA7928A1Z6,Standing-Rental
+CUST-00461,Everest Enterprises #461,E-commerce Fulfilment,Ahmedabad,Gujarat,22.8988,72.7201,Neha Yadav,2024-09-21,Bronze,27AAAA5184A1Z5,Project-Based
+CUST-00462,Horizon Industries Ltd #462,Ports & Shipping,Mumbai,Maharashtra,19.1882,72.8815,Vijay Yadav,2025-10-09,Silver,27AAAA9450A1Z3,Project-Based
+CUST-00463,Apex Manufacturing Co #463,Automotive,Vadodara,Gujarat,22.1655,73.2643,Sanjay Singh,2025-07-13,Silver,27AAAA8566A1Z8,Project-Based
+CUST-00464,Sagar Realty Ltd #464,Construction,Ahmedabad,Gujarat,23.0092,72.5588,Ramesh Iyer,2025-06-07,Bronze,27AAAA8211A1Z5,Project-Based
+CUST-00465,Kohinoor Warehousing Solutions,FMCG Distribution,Delhi NCR,Delhi,28.664,76.9653,Ganesh Shah,2024-05-09,Silver,27AAAA9549A1Z6,Standing-Rental
+CUST-00466,Crown Freight Carriers #466,Infrastructure/EPC,Mumbai,Maharashtra,19.1598,73.0267,Arjun Nair,2025-02-07,Silver,27AAAA6153A1Z1,Project-Based
+CUST-00467,Shree Projects Ltd #467,Infrastructure/EPC,Ahmedabad,Gujarat,23.0384,72.4807,Sachin Joshi,2020-11-28,Silver,27AAAA8515A1Z8,Project-Based
+CUST-00468,Pinnacle Infrastructure Ltd,E-commerce Fulfilment,Bengaluru,Karnataka,12.9376,77.4841,Arjun Sharma,2023-06-25,Platinum,27AAAA5501A1Z3,Project-Based
+CUST-00469,Horizon Warehousing Solutions #469,Infrastructure/EPC,Bengaluru,Karnataka,12.9493,77.7418,Dinesh Gupta,2022-10-17,Silver,27AAAA4232A1Z8,Project-Based
+CUST-00470,Crown Builders & Developers #470,Manufacturing,Hyderabad,Telangana,17.382,78.5822,Kiran Reddy,2025-05-08,Gold,27AAAA6601A1Z4,One-Time
+CUST-00471,United Energy Pvt Ltd #471,E-commerce Fulfilment,Nashik,Maharashtra,20.1231,73.8569,Kavita More,2022-03-08,Bronze,27AAAA9169A1Z6,Project-Based
+CUST-00472,Sunrise Realty Ltd #472,Ports & Shipping,Delhi NCR,Delhi,28.8405,77.1706,Harish Pillai,2023-04-12,Bronze,27AAAA6598A1Z8,One-Time
+CUST-00473,Bharat Constructions Pvt Ltd #473,Real Estate,Mumbai,Maharashtra,18.9844,72.945,Priya Kumar,2023-06-04,Bronze,27AAAA2878A1Z2,Project-Based
+CUST-00474,Dynamic Realty Ltd #474,Automotive,Nashik,Maharashtra,20.0776,73.8555,Amit Shah,2024-08-03,Bronze,27AAAA4221A1Z2,Project-Based
+CUST-00475,Titan Projects Ltd #475,Manufacturing,Bengaluru,Karnataka,12.9128,77.7353,Kiran Reddy,2021-05-17,Gold,27AAAA1400A1Z1,Project-Based
+CUST-00476,Pinnacle Industries Ltd #476,Renewable Energy (Solar),Delhi NCR,Delhi,28.6872,77.1798,Rahul Pawar,2022-09-14,Bronze,27AAAA9526A1Z5,Project-Based
+CUST-00477,Kohinoor Realty Ltd #477,Ports & Shipping,Delhi NCR,Delhi,28.7918,77.0314,Sanjay Pawar,2023-10-13,Bronze,27AAAA7321A1Z1,Project-Based
+CUST-00478,Continental Enterprises #478,Pharma & Cold Chain,Surat,Gujarat,21.0378,72.9488,Naveen Chauhan,2025-10-04,Silver,27AAAA7537A1Z3,Project-Based
+CUST-00479,Sai Manufacturing Co #479,Ports & Shipping,Bengaluru,Karnataka,13.0292,77.4496,Anil Sharma,2022-12-21,Bronze,27AAAA7995A1Z4,Standing-Rental
+CUST-00480,Falcon Engineering Works #480,Ports & Shipping,Bengaluru,Karnataka,12.9795,77.7296,Vikram Bhatt,2024-06-11,Gold,27AAAA6694A1Z3,Project-Based
+CUST-00481,Vertex Infrastructure Ltd #481,Automotive,Mumbai,Maharashtra,19.0845,72.8341,Pankaj Pillai,2022-02-13,Bronze,27AAAA1390A1Z6,Standing-Rental
+CUST-00482,Anand Projects Ltd #482,Infrastructure/EPC,Bengaluru,Karnataka,13.0589,77.5706,Yogesh Reddy,2023-01-10,Gold,27AAAA4066A1Z3,One-Time
+CUST-00483,Falcon Logistics Pvt Ltd #483,Construction,Bengaluru,Karnataka,13.0331,77.7352,Priya Gupta,2025-02-16,Bronze,27AAAA3469A1Z8,Project-Based
+CUST-00484,Vishwa Manufacturing Co #484,E-commerce Fulfilment,Delhi NCR,Delhi,28.5849,77.1741,Ashok Pawar,2021-09-15,Bronze,27AAAA1172A1Z2,Project-Based
+CUST-00485,Horizon Steel Pvt Ltd #485,Real Estate,Surat,Gujarat,21.223,72.7601,Sandeep Kulkarni,2025-01-07,Gold,27AAAA4018A1Z7,Project-Based
+CUST-00486,Kohinoor Industries Ltd #486,Infrastructure/EPC,Vadodara,Gujarat,22.3776,73.331,Sneha Kadam,2025-06-23,Bronze,27AAAA4395A1Z7,Project-Based
+CUST-00487,Om Constructions Pvt Ltd #487,Renewable Energy (Solar),Chennai,Tamil Nadu,13.1197,80.275,Ajay Pawar,2021-02-17,Bronze,27AAAA6928A1Z5,Standing-Rental
+CUST-00488,Horizon Logistics Pvt Ltd #488,E-commerce Fulfilment,Mumbai,Maharashtra,19.0221,72.9164,Anand Reddy,2022-05-18,Bronze,27AAAA6325A1Z8,Project-Based
+CUST-00489,Continental Warehousing Solutions #489,Warehousing & Logistics,Hyderabad,Telangana,17.4542,78.4415,Priya Nair,2026-01-26,Silver,27AAAA4858A1Z6,One-Time
+CUST-00490,Prime Enterprises #490,Construction,Ahmedabad,Gujarat,22.9862,72.7049,Ramesh Kumar,2021-05-05,Bronze,27AAAA4760A1Z5,Standing-Rental
+CUST-00491,Continental Warehousing Solutions #491,Steel & Metals,Mumbai,Maharashtra,19.2009,72.9917,Rohit More,2021-06-17,Gold,27AAAA7424A1Z6,Project-Based
+CUST-00492,Falcon Cold Chain Pvt Ltd #492,Real Estate,Bengaluru,Karnataka,12.9213,77.5953,Arjun Sharma,2023-07-17,Silver,27AAAA6128A1Z6,Project-Based
+CUST-00493,Everest Engineering Works #493,Construction,Delhi NCR,Delhi,28.759,77.2284,Rajesh Shah,2021-06-11,Bronze,27AAAA3893A1Z3,Project-Based
+CUST-00494,Falcon Builders & Developers #494,FMCG Distribution,Bengaluru,Karnataka,13.0443,77.645,Rajesh Iyer,2022-06-30,Bronze,27AAAA4062A1Z3,Project-Based
+CUST-00495,Continental Warehousing Solutions #495,Automotive,Surat,Gujarat,21.1737,72.9787,Deepak Bhatt,2024-02-16,Silver,27AAAA9417A1Z3,Project-Based
+CUST-00496,Trident Energy Pvt Ltd #496,Real Estate,Ahmedabad,Gujarat,22.9079,72.5012,Naveen Singh,2026-01-09,Bronze,27AAAA8675A1Z4,Project-Based
+CUST-00497,Pinnacle Manufacturing Co #497,Ports & Shipping,Hyderabad,Telangana,17.3487,78.6262,Anand Jadhav,2021-06-15,Silver,27AAAA8618A1Z8,Standing-Rental
+CUST-00498,Apex Realty Ltd #498,Real Estate,Chennai,Tamil Nadu,13.0133,80.1417,Anand Kumar,2022-12-24,Silver,27AAAA2073A1Z5,Project-Based
+CUST-00499,National Infrastructure Ltd #499,Steel & Metals,Bengaluru,Karnataka,12.9131,77.5523,Vinod Bhatt,2026-04-03,Bronze,27AAAA9505A1Z5,Project-Based
+CUST-00500,Trident Steel Pvt Ltd #500,Warehousing & Logistics,Delhi NCR,Delhi,28.6621,77.0294,Sunil Pawar,2022-09-26,Gold,27AAAA3576A1Z3,Project-Based

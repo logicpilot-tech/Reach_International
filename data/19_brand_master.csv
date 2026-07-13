@@ -1,0 +1,16 @@
+BrandID,BrandName,IsAuthorizedDealer,WarrantyTermsMonths,OEMPartsLeadTimeDays,DealerMarginPct
+BRD-001,Case,No,12,15,6.19
+BRD-002,Crown,No,12,30,8.29
+BRD-003,Genie,No,12,15,4.47
+BRD-004,Godrej,No,12,28,8.88
+BRD-005,Haulotte,No,12,29,7.93
+BRD-006,Hyster,No,12,29,4.64
+BRD-007,Hyundai MHE,Yes,24,8,14.88
+BRD-008,JCB,Yes,24,9,12.48
+BRD-009,JLG,No,12,23,8.63
+BRD-010,Komatsu,No,12,30,8.11
+BRD-011,Manitou,No,12,27,6.22
+BRD-012,Skyjack,No,12,23,6.77
+BRD-013,TVS,No,12,18,4.32
+BRD-014,Toyota,No,12,32,7.16
+BRD-015,Voltas,No,12,31,7.79

@@ -1,0 +1,347 @@
+OrderMonth,MachineType,OrderType,Revenue_INR
+2023-07,Boom Lift,Rental,3023677.8400000003
+2023-07,Boom Lift,Sale,5775868.84
+2023-07,Forklift,Rental,2665965.14
+2023-07,Material Handler,Rental,694885.9199999999
+2023-07,Material Handler,Sale,1923871.44
+2023-07,Reach Truck,Rental,1887694.1600000001
+2023-07,Scissor Lift,Rental,1183531.33
+2023-07,Scissor Lift,Sale,2740911.19
+2023-07,Stacker,Rental,146719.01
+2023-08,Boom Lift,Rental,2493010.39
+2023-08,Boom Lift,Sale,3279464.26
+2023-08,Forklift,Rental,1346179.06
+2023-08,Forklift,Sale,5545624.74
+2023-08,Material Handler,Rental,385690.26
+2023-08,Reach Truck,Rental,411997.68
+2023-08,Scissor Lift,Rental,1952293.8499999999
+2023-08,Scissor Lift,Sale,1275139.25
+2023-08,Stacker,Rental,57211.1
+2023-09,Boom Lift,Rental,1642544.19
+2023-09,Forklift,Rental,1009339.2
+2023-09,Forklift,Sale,3203778.95
+2023-09,Material Handler,Rental,611553.42
+2023-09,Reach Truck,Rental,457006.47
+2023-09,Reach Truck,Sale,1511285.85
+2023-09,Scissor Lift,Rental,1749960.02
+2023-09,Scissor Lift,Sale,2142754.4
+2023-09,Stacker,Rental,279977.43
+2023-10,Boom Lift,Rental,3835004.2699999996
+2023-10,Forklift,Rental,643345.05
+2023-10,Forklift,Sale,5645353.7
+2023-10,Material Handler,Rental,1522531.81
+2023-10,Reach Truck,Rental,300258.45
+2023-10,Scissor Lift,Rental,2079174.09
+2023-10,Scissor Lift,Sale,2272868.46
+2023-10,Stacker,Rental,9939.71
+2023-10,Stacker,Sale,590244.94
+2023-11,Boom Lift,Rental,2733654.81
+2023-11,Boom Lift,Sale,2807877.04
+2023-11,Forklift,Rental,914678.63
+2023-11,Forklift,Sale,1262225.67
+2023-11,Material Handler,Rental,2270761.73
+2023-11,Material Handler,Sale,1714201.72
+2023-11,Reach Truck,Rental,212708.93
+2023-11,Reach Truck,Sale,1179489.84
+2023-11,Scissor Lift,Rental,1972616.91
+2023-11,Stacker,Rental,231186.77000000002
+2023-11,Stacker,Sale,519736.86
+2023-12,Boom Lift,Rental,1767075.71
+2023-12,Boom Lift,Sale,5035397.5
+2023-12,Forklift,Rental,994112.5700000001
+2023-12,Forklift,Sale,2435696.69
+2023-12,Material Handler,Rental,649380.95
+2023-12,Material Handler,Sale,2221457.84
+2023-12,Reach Truck,Rental,434520.69
+2023-12,Reach Truck,Sale,3433725.84
+2023-12,Scissor Lift,Rental,1033734.93
+2023-12,Scissor Lift,Sale,4840368.21
+2023-12,Stacker,Rental,286467.12
+2023-12,Stacker,Sale,433775.62
+2024-01,Boom Lift,Rental,1444794.74
+2024-01,Boom Lift,Sale,3497599.42
+2024-01,Forklift,Rental,1056681.35
+2024-01,Material Handler,Rental,726948.27
+2024-01,Material Handler,Sale,2045098.78
+2024-01,Reach Truck,Rental,829209.06
+2024-01,Reach Truck,Sale,2770436.74
+2024-01,Scissor Lift,Rental,2455168.47
+2024-01,Scissor Lift,Sale,1161938.48
+2024-01,Stacker,Rental,472083.20999999996
+2024-02,Boom Lift,Rental,1445477.12
+2024-02,Boom Lift,Sale,18170839.52
+2024-02,Forklift,Rental,819783.67
+2024-02,Forklift,Sale,1211008.08
+2024-02,Material Handler,Rental,1278455.18
+2024-02,Reach Truck,Rental,802652.19
+2024-02,Scissor Lift,Rental,563039.3200000001
+2024-02,Stacker,Rental,303792.61
+2024-03,Boom Lift,Rental,1665913.54
+2024-03,Boom Lift,Sale,4845673.87
+2024-03,Forklift,Rental,1283941.19
+2024-03,Forklift,Sale,1276907.97
+2024-03,Material Handler,Rental,355080.0
+2024-03,Reach Truck,Rental,433877.75
+2024-03,Scissor Lift,Rental,1161742.09
+2024-03,Scissor Lift,Sale,1107395.2
+2024-03,Stacker,Rental,206898.04
+2024-03,Stacker,Sale,389025.21
+2024-04,Boom Lift,Rental,1807384.8599999999
+2024-04,Boom Lift,Sale,2394324.49
+2024-04,Forklift,Rental,1308376.29
+2024-04,Forklift,Sale,1139138.14
+2024-04,Material Handler,Rental,1942217.28
+2024-04,Reach Truck,Rental,967405.58
+2024-04,Reach Truck,Sale,1900063.84
+2024-04,Scissor Lift,Rental,1425348.52
+2024-04,Stacker,Rental,377224.78
+2024-04,Stacker,Sale,405233.25
+2024-05,Boom Lift,Rental,1349595.93
+2024-05,Boom Lift,Sale,3121961.42
+2024-05,Forklift,Rental,1764479.35
+2024-05,Forklift,Sale,3168228.98
+2024-05,Material Handler,Rental,1129142.51
+2024-05,Material Handler,Sale,7386551.22
+2024-05,Reach Truck,Rental,532444.15
+2024-05,Scissor Lift,Rental,1605410.46
+2024-05,Stacker,Rental,48027.3
+2024-06,Boom Lift,Rental,2281749.5100000002
+2024-06,Boom Lift,Sale,2696511.63
+2024-06,Forklift,Rental,917089.43
+2024-06,Material Handler,Rental,697205.59
+2024-06,Reach Truck,Rental,616162.98
+2024-06,Scissor Lift,Rental,2142732.67
+2024-06,Scissor Lift,Sale,2772369.35
+2024-07,Boom Lift,Rental,3678324.0
+2024-07,Boom Lift,Sale,2390422.02
+2024-07,Forklift,Rental,1132006.51
+2024-07,Forklift,Sale,1006415.25
+2024-07,Material Handler,Rental,3016835.11
+2024-07,Material Handler,Sale,2127876.65
+2024-07,Reach Truck,Rental,568876.05
+2024-07,Reach Truck,Sale,1420266.21
+2024-07,Scissor Lift,Rental,967348.35
+2024-07,Scissor Lift,Sale,1349711.39
+2024-07,Stacker,Rental,140504.41
+2024-08,Boom Lift,Rental,1295416.44
+2024-08,Boom Lift,Sale,5572952.699999999
+2024-08,Forklift,Rental,1510886.71
+2024-08,Forklift,Sale,2522912.6
+2024-08,Material Handler,Rental,688672.95
+2024-08,Reach Truck,Rental,467450.32
+2024-08,Reach Truck,Sale,3457556.86
+2024-08,Scissor Lift,Rental,841998.81
+2024-08,Scissor Lift,Sale,965186.98
+2024-08,Stacker,Rental,245671.69999999998
+2024-09,Boom Lift,Rental,2377807.34
+2024-09,Boom Lift,Sale,2154606.66
+2024-09,Forklift,Rental,1092795.33
+2024-09,Forklift,Sale,2896694.77
+2024-09,Material Handler,Rental,1375609.08
+2024-09,Reach Truck,Rental,529793.2
+2024-09,Scissor Lift,Rental,1217204.54
+2024-09,Scissor Lift,Sale,1501616.51
+2024-09,Stacker,Rental,479286.33
+2024-09,Stacker,Sale,980560.09
+2024-10,Boom Lift,Rental,2612800.63
+2024-10,Boom Lift,Sale,2695492.0
+2024-10,Forklift,Rental,2036954.55
+2024-10,Material Handler,Rental,985608.55
+2024-10,Reach Truck,Rental,266978.49
+2024-10,Scissor Lift,Rental,1734300.8699999999
+2024-10,Scissor Lift,Sale,949318.16
+2024-10,Stacker,Rental,355636.61
+2024-10,Stacker,Sale,475755.8
+2024-11,Boom Lift,Rental,1234866.8
+2024-11,Boom Lift,Sale,6011524.16
+2024-11,Forklift,Rental,1255830.61
+2024-11,Forklift,Sale,3247581.59
+2024-11,Material Handler,Rental,661310.23
+2024-11,Material Handler,Sale,4526952.029999999
+2024-11,Reach Truck,Rental,476223.61
+2024-11,Scissor Lift,Rental,1152741.32
+2024-11,Scissor Lift,Sale,2418887.01
+2024-11,Stacker,Rental,592025.01
+2024-12,Boom Lift,Rental,1405922.94
+2024-12,Boom Lift,Sale,6127267.07
+2024-12,Forklift,Rental,1081348.27
+2024-12,Forklift,Sale,1162787.14
+2024-12,Material Handler,Rental,1428053.81
+2024-12,Material Handler,Sale,2012598.98
+2024-12,Reach Truck,Rental,939126.93
+2024-12,Reach Truck,Sale,1994090.76
+2024-12,Scissor Lift,Rental,464877.61
+2024-12,Scissor Lift,Sale,1212526.93
+2024-12,Stacker,Rental,1087645.3
+2025-01,Boom Lift,Rental,1132291.32
+2025-01,Boom Lift,Sale,5438866.03
+2025-01,Forklift,Rental,1120956.55
+2025-01,Forklift,Sale,2936616.1900000004
+2025-01,Material Handler,Rental,781773.56
+2025-01,Material Handler,Sale,3189512.3
+2025-01,Reach Truck,Rental,588761.94
+2025-01,Scissor Lift,Rental,1784073.7
+2025-01,Scissor Lift,Sale,2300765.9
+2025-01,Stacker,Rental,429728.13
+2025-02,Boom Lift,Rental,1765736.45
+2025-02,Boom Lift,Sale,5486330.18
+2025-02,Forklift,Rental,942577.87
+2025-02,Material Handler,Rental,605692.99
+2025-02,Reach Truck,Rental,980374.0199999999
+2025-02,Scissor Lift,Rental,1533701.0
+2025-02,Stacker,Rental,502919.14
+2025-03,Boom Lift,Rental,2043502.1500000001
+2025-03,Boom Lift,Sale,7524035.49
+2025-03,Forklift,Rental,422848.33
+2025-03,Forklift,Sale,5203056.16
+2025-03,Material Handler,Rental,290316.29
+2025-03,Material Handler,Sale,2322777.0
+2025-03,Reach Truck,Rental,183228.34
+2025-03,Scissor Lift,Rental,2731299.24
+2025-03,Scissor Lift,Sale,2612453.6100000003
+2025-03,Stacker,Rental,91922.34999999999
+2025-04,Boom Lift,Rental,3827537.82
+2025-04,Boom Lift,Sale,3089722.51
+2025-04,Forklift,Rental,2106956.43
+2025-04,Material Handler,Rental,784469.63
+2025-04,Material Handler,Sale,2537746.01
+2025-04,Reach Truck,Rental,294225.66
+2025-04,Reach Truck,Sale,1648673.52
+2025-04,Scissor Lift,Rental,731355.89
+2025-04,Scissor Lift,Sale,3684504.7699999996
+2025-04,Stacker,Rental,272498.45
+2025-05,Boom Lift,Rental,3325252.92
+2025-05,Boom Lift,Sale,11683668.200000001
+2025-05,Forklift,Rental,1210818.22
+2025-05,Material Handler,Rental,422821.27
+2025-05,Material Handler,Sale,1780945.97
+2025-05,Reach Truck,Rental,672675.6599999999
+2025-05,Scissor Lift,Rental,1973281.85
+2025-05,Scissor Lift,Sale,3675879.03
+2025-05,Stacker,Rental,286972.62
+2025-05,Stacker,Sale,514941.75
+2025-06,Boom Lift,Rental,1151606.85
+2025-06,Forklift,Rental,1404343.7
+2025-06,Forklift,Sale,6324070.75
+2025-06,Material Handler,Rental,154928.41999999998
+2025-06,Material Handler,Sale,2638726.44
+2025-06,Reach Truck,Rental,715470.07
+2025-06,Reach Truck,Sale,1530904.88
+2025-06,Scissor Lift,Rental,2112976.23
+2025-06,Scissor Lift,Sale,886463.76
+2025-06,Stacker,Rental,394124.31999999995
+2025-07,Boom Lift,Rental,3349389.32
+2025-07,Boom Lift,Sale,8759461.64
+2025-07,Forklift,Rental,614811.51
+2025-07,Forklift,Sale,1674773.16
+2025-07,Material Handler,Rental,947784.9
+2025-07,Material Handler,Sale,2489661.69
+2025-07,Reach Truck,Rental,761544.37
+2025-07,Reach Truck,Sale,3425214.63
+2025-07,Scissor Lift,Rental,1210102.61
+2025-07,Scissor Lift,Sale,2236835.17
+2025-07,Stacker,Rental,344807.29000000004
+2025-07,Stacker,Sale,473503.11
+2025-08,Boom Lift,Rental,552309.61
+2025-08,Forklift,Rental,1363457.7
+2025-08,Forklift,Sale,2297490.4000000004
+2025-08,Material Handler,Rental,649341.83
+2025-08,Reach Truck,Rental,752372.67
+2025-08,Reach Truck,Sale,1828553.53
+2025-08,Scissor Lift,Rental,1496962.19
+2025-08,Scissor Lift,Sale,860567.58
+2025-08,Stacker,Rental,274480.06
+2025-09,Boom Lift,Rental,1178351.5
+2025-09,Forklift,Rental,1080264.42
+2025-09,Forklift,Sale,2152002.12
+2025-09,Material Handler,Rental,1197877.3599999999
+2025-09,Material Handler,Sale,4081438.12
+2025-09,Reach Truck,Rental,146148.96000000002
+2025-09,Scissor Lift,Rental,1965448.1099999999
+2025-09,Scissor Lift,Sale,995641.16
+2025-09,Stacker,Rental,365883.14
+2025-09,Stacker,Sale,436594.54
+2025-10,Boom Lift,Rental,2047898.99
+2025-10,Forklift,Rental,818510.1900000001
+2025-10,Forklift,Sale,3353164.73
+2025-10,Material Handler,Rental,1711743.41
+2025-10,Reach Truck,Rental,629098.05
+2025-10,Scissor Lift,Rental,2317470.46
+2025-10,Scissor Lift,Sale,2526937.5
+2025-10,Stacker,Rental,208245.7
+2025-11,Boom Lift,Rental,3393761.21
+2025-11,Boom Lift,Sale,2605765.67
+2025-11,Forklift,Rental,1456665.91
+2025-11,Material Handler,Rental,458479.04000000004
+2025-11,Material Handler,Sale,1809001.86
+2025-11,Reach Truck,Rental,402220.76
+2025-11,Reach Truck,Sale,1431253.17
+2025-11,Scissor Lift,Rental,1206763.97
+2025-11,Stacker,Rental,77846.93
+2025-12,Boom Lift,Rental,1023759.08
+2025-12,Forklift,Rental,2291016.58
+2025-12,Forklift,Sale,2587461.8
+2025-12,Material Handler,Rental,936324.11
+2025-12,Material Handler,Sale,2906304.97
+2025-12,Reach Truck,Rental,1078212.3
+2025-12,Scissor Lift,Rental,1142712.01
+2025-12,Stacker,Rental,162503.62
+2026-01,Boom Lift,Rental,1669942.22
+2026-01,Boom Lift,Sale,3384360.12
+2026-01,Forklift,Rental,1448004.26
+2026-01,Material Handler,Rental,1219515.95
+2026-01,Reach Truck,Rental,655803.85
+2026-01,Reach Truck,Sale,2817909.48
+2026-01,Scissor Lift,Rental,1951698.97
+2026-01,Scissor Lift,Sale,947696.13
+2026-01,Stacker,Rental,151075.59
+2026-02,Boom Lift,Rental,563884.45
+2026-02,Boom Lift,Sale,2943476.0
+2026-02,Forklift,Rental,1197319.47
+2026-02,Forklift,Sale,12235061.66
+2026-02,Material Handler,Rental,418486.20999999996
+2026-02,Reach Truck,Rental,422678.13
+2026-02,Scissor Lift,Rental,1404961.18
+2026-02,Stacker,Rental,330966.7
+2026-03,Boom Lift,Rental,765869.94
+2026-03,Boom Lift,Sale,5909152.46
+2026-03,Forklift,Rental,982760.37
+2026-03,Forklift,Sale,3181576.3899999997
+2026-03,Material Handler,Rental,760136.08
+2026-03,Material Handler,Sale,1955034.86
+2026-03,Reach Truck,Rental,271344.05
+2026-03,Scissor Lift,Rental,1333003.69
+2026-03,Scissor Lift,Sale,2439735.21
+2026-03,Stacker,Rental,669992.5599999999
+2026-04,Boom Lift,Rental,1840390.18
+2026-04,Boom Lift,Sale,3397087.66
+2026-04,Forklift,Rental,1508126.95
+2026-04,Forklift,Sale,3259424.49
+2026-04,Material Handler,Rental,1032277.8200000001
+2026-04,Material Handler,Sale,2927687.81
+2026-04,Reach Truck,Rental,228901.32
+2026-04,Reach Truck,Sale,1454887.94
+2026-04,Scissor Lift,Rental,1315894.33
+2026-04,Scissor Lift,Sale,995988.02
+2026-04,Stacker,Rental,18220.82
+2026-05,Boom Lift,Rental,2177939.55
+2026-05,Boom Lift,Sale,6526066.39
+2026-05,Forklift,Rental,1184011.1
+2026-05,Forklift,Sale,1166073.25
+2026-05,Material Handler,Rental,1133414.79
+2026-05,Reach Truck,Rental,556647.55
+2026-05,Reach Truck,Sale,2105493.12
+2026-05,Scissor Lift,Rental,1267906.09
+2026-05,Scissor Lift,Sale,3507032.1
+2026-05,Stacker,Rental,312051.7
+2026-06,Boom Lift,Rental,264294.99
+2026-06,Boom Lift,Sale,7902540.4399999995
+2026-06,Forklift,Rental,468244.21
+2026-06,Forklift,Sale,994952.82
+2026-06,Material Handler,Rental,728584.87
+2026-06,Reach Truck,Rental,402360.66
+2026-06,Reach Truck,Sale,1558659.82
+2026-06,Scissor Lift,Rental,777916.73
+2026-06,Scissor Lift,Sale,2169607.44
+2026-06,Stacker,Rental,192470.7
+2026-06,Stacker,Sale,397776.79

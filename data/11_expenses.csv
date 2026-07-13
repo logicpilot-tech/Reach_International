@@ -1,0 +1,361 @@
+ExpenseID,Month,Category,Department,Amount_INR
+EXP-00001,2023-07,Salaries & Wages,HR,2778677.29
+EXP-00002,2023-07,Fuel & Diesel,Operations,614100.05
+EXP-00003,2023-07,Spares & Consumables,Workshop,499470.56
+EXP-00004,2023-07,Transport & Logistics,Operations,278117.36
+EXP-00005,2023-07,Rent & Facilities,Accounts,251557.58
+EXP-00006,2023-07,Insurance,Accounts,189415.99
+EXP-00007,2023-07,Marketing & Business Dev,Sales,101555.79
+EXP-00008,2023-07,AMC & Third-Party Service,Maintenance,127255.81
+EXP-00009,2023-07,Utilities,Accounts,97887.02
+EXP-00010,2023-07,IT & Software,Accounts,69565.2
+EXP-00011,2023-08,Salaries & Wages,HR,2511316.05
+EXP-00012,2023-08,Fuel & Diesel,Operations,606830.93
+EXP-00013,2023-08,Spares & Consumables,Workshop,534796.49
+EXP-00014,2023-08,Transport & Logistics,Operations,283348.73
+EXP-00015,2023-08,Rent & Facilities,Accounts,247124.43
+EXP-00016,2023-08,Insurance,Accounts,179650.39
+EXP-00017,2023-08,Marketing & Business Dev,Sales,88131.66
+EXP-00018,2023-08,AMC & Third-Party Service,Maintenance,126405.21
+EXP-00019,2023-08,Utilities,Accounts,94843.13
+EXP-00020,2023-08,IT & Software,Accounts,63071.15
+EXP-00021,2023-09,Salaries & Wages,HR,2557883.87
+EXP-00022,2023-09,Fuel & Diesel,Operations,597109.67
+EXP-00023,2023-09,Spares & Consumables,Workshop,431054.93
+EXP-00024,2023-09,Transport & Logistics,Operations,256525.79
+EXP-00025,2023-09,Rent & Facilities,Accounts,235759.19
+EXP-00026,2023-09,Insurance,Accounts,174411.74
+EXP-00027,2023-09,Marketing & Business Dev,Sales,114420.18
+EXP-00028,2023-09,AMC & Third-Party Service,Maintenance,142404.39
+EXP-00029,2023-09,Utilities,Accounts,86423.85
+EXP-00030,2023-09,IT & Software,Accounts,60420.45
+EXP-00031,2023-10,Salaries & Wages,HR,2695028.14
+EXP-00032,2023-10,Fuel & Diesel,Operations,522881.98
+EXP-00033,2023-10,Spares & Consumables,Workshop,486733.46
+EXP-00034,2023-10,Transport & Logistics,Operations,316148.85
+EXP-00035,2023-10,Rent & Facilities,Accounts,242744.69
+EXP-00036,2023-10,Insurance,Accounts,175195.22
+EXP-00037,2023-10,Marketing & Business Dev,Sales,87175.24
+EXP-00038,2023-10,AMC & Third-Party Service,Maintenance,125776.16
+EXP-00039,2023-10,Utilities,Accounts,90419.83
+EXP-00040,2023-10,IT & Software,Accounts,62233.3
+EXP-00041,2023-11,Salaries & Wages,HR,2531306.23
+EXP-00042,2023-11,Fuel & Diesel,Operations,540316.72
+EXP-00043,2023-11,Spares & Consumables,Workshop,538435.72
+EXP-00044,2023-11,Transport & Logistics,Operations,351276.42
+EXP-00045,2023-11,Rent & Facilities,Accounts,250801.97
+EXP-00046,2023-11,Insurance,Accounts,180964.56
+EXP-00047,2023-11,Marketing & Business Dev,Sales,122386.36
+EXP-00048,2023-11,AMC & Third-Party Service,Maintenance,133769.59
+EXP-00049,2023-11,Utilities,Accounts,93141.78
+EXP-00050,2023-11,IT & Software,Accounts,60641.34
+EXP-00051,2023-12,Salaries & Wages,HR,2848949.79
+EXP-00052,2023-12,Fuel & Diesel,Operations,707895.96
+EXP-00053,2023-12,Spares & Consumables,Workshop,520009.01
+EXP-00054,2023-12,Transport & Logistics,Operations,288192.76
+EXP-00055,2023-12,Rent & Facilities,Accounts,261427.58
+EXP-00056,2023-12,Insurance,Accounts,187215.28
+EXP-00057,2023-12,Marketing & Business Dev,Sales,133083.27
+EXP-00058,2023-12,AMC & Third-Party Service,Maintenance,128314.96
+EXP-00059,2023-12,Utilities,Accounts,87580.53
+EXP-00060,2023-12,IT & Software,Accounts,64346.84
+EXP-00061,2024-01,Salaries & Wages,HR,2855845.06
+EXP-00062,2024-01,Fuel & Diesel,Operations,718772.83
+EXP-00063,2024-01,Spares & Consumables,Workshop,512108.39
+EXP-00064,2024-01,Transport & Logistics,Operations,374268.36
+EXP-00065,2024-01,Rent & Facilities,Accounts,263007.41
+EXP-00066,2024-01,Insurance,Accounts,192459.46
+EXP-00067,2024-01,Marketing & Business Dev,Sales,107578.5
+EXP-00068,2024-01,AMC & Third-Party Service,Maintenance,161980.73
+EXP-00069,2024-01,Utilities,Accounts,102775.73
+EXP-00070,2024-01,IT & Software,Accounts,73887.7
+EXP-00071,2024-02,Salaries & Wages,HR,2914769.82
+EXP-00072,2024-02,Fuel & Diesel,Operations,599208.68
+EXP-00073,2024-02,Spares & Consumables,Workshop,497160.16
+EXP-00074,2024-02,Transport & Logistics,Operations,331604.35
+EXP-00075,2024-02,Rent & Facilities,Accounts,282349.01
+EXP-00076,2024-02,Insurance,Accounts,209552.09
+EXP-00077,2024-02,Marketing & Business Dev,Sales,135508.1
+EXP-00078,2024-02,AMC & Third-Party Service,Maintenance,142155.83
+EXP-00079,2024-02,Utilities,Accounts,106249.86
+EXP-00080,2024-02,IT & Software,Accounts,67590.86
+EXP-00081,2024-03,Salaries & Wages,HR,2891619.57
+EXP-00082,2024-03,Fuel & Diesel,Operations,709935.49
+EXP-00083,2024-03,Spares & Consumables,Workshop,481549.87
+EXP-00084,2024-03,Transport & Logistics,Operations,410440.88
+EXP-00085,2024-03,Rent & Facilities,Accounts,283974.55
+EXP-00086,2024-03,Insurance,Accounts,207502.78
+EXP-00087,2024-03,Marketing & Business Dev,Sales,124776.07
+EXP-00088,2024-03,AMC & Third-Party Service,Maintenance,182074.66
+EXP-00089,2024-03,Utilities,Accounts,108052.91
+EXP-00090,2024-03,IT & Software,Accounts,68484.63
+EXP-00091,2024-04,Salaries & Wages,HR,3168143.09
+EXP-00092,2024-04,Fuel & Diesel,Operations,649286.13
+EXP-00093,2024-04,Spares & Consumables,Workshop,471271.3
+EXP-00094,2024-04,Transport & Logistics,Operations,411905.86
+EXP-00095,2024-04,Rent & Facilities,Accounts,285002.59
+EXP-00096,2024-04,Insurance,Accounts,207597.43
+EXP-00097,2024-04,Marketing & Business Dev,Sales,130549.83
+EXP-00098,2024-04,AMC & Third-Party Service,Maintenance,136831.06
+EXP-00099,2024-04,Utilities,Accounts,97950.46
+EXP-00100,2024-04,IT & Software,Accounts,79521.81
+EXP-00101,2024-05,Salaries & Wages,HR,3086163.96
+EXP-00102,2024-05,Fuel & Diesel,Operations,602380.43
+EXP-00103,2024-05,Spares & Consumables,Workshop,551299.71
+EXP-00104,2024-05,Transport & Logistics,Operations,304338.19
+EXP-00105,2024-05,Rent & Facilities,Accounts,274418.97
+EXP-00106,2024-05,Insurance,Accounts,195332.5
+EXP-00107,2024-05,Marketing & Business Dev,Sales,90227.03
+EXP-00108,2024-05,AMC & Third-Party Service,Maintenance,140829.73
+EXP-00109,2024-05,Utilities,Accounts,99870.19
+EXP-00110,2024-05,IT & Software,Accounts,72398.99
+EXP-00111,2024-06,Salaries & Wages,HR,2862946.22
+EXP-00112,2024-06,Fuel & Diesel,Operations,591801.11
+EXP-00113,2024-06,Spares & Consumables,Workshop,498498.83
+EXP-00114,2024-06,Transport & Logistics,Operations,324771.5
+EXP-00115,2024-06,Rent & Facilities,Accounts,264183.75
+EXP-00116,2024-06,Insurance,Accounts,182499.33
+EXP-00117,2024-06,Marketing & Business Dev,Sales,114890.89
+EXP-00118,2024-06,AMC & Third-Party Service,Maintenance,153940.48
+EXP-00119,2024-06,Utilities,Accounts,88284.2
+EXP-00120,2024-06,IT & Software,Accounts,73705.19
+EXP-00121,2024-07,Salaries & Wages,HR,2731393.62
+EXP-00122,2024-07,Fuel & Diesel,Operations,675583.5
+EXP-00123,2024-07,Spares & Consumables,Workshop,403134.75
+EXP-00124,2024-07,Transport & Logistics,Operations,317581.54
+EXP-00125,2024-07,Rent & Facilities,Accounts,255065.75
+EXP-00126,2024-07,Insurance,Accounts,188882.65
+EXP-00127,2024-07,Marketing & Business Dev,Sales,115381.8
+EXP-00128,2024-07,AMC & Third-Party Service,Maintenance,137640.11
+EXP-00129,2024-07,Utilities,Accounts,94758.77
+EXP-00130,2024-07,IT & Software,Accounts,66585.74
+EXP-00131,2024-08,Salaries & Wages,HR,2616826.99
+EXP-00132,2024-08,Fuel & Diesel,Operations,607735.78
+EXP-00133,2024-08,Spares & Consumables,Workshop,523590.19
+EXP-00134,2024-08,Transport & Logistics,Operations,260492.29
+EXP-00135,2024-08,Rent & Facilities,Accounts,244888.26
+EXP-00136,2024-08,Insurance,Accounts,182701.26
+EXP-00137,2024-08,Marketing & Business Dev,Sales,95946.17
+EXP-00138,2024-08,AMC & Third-Party Service,Maintenance,128585.73
+EXP-00139,2024-08,Utilities,Accounts,89405.1
+EXP-00140,2024-08,IT & Software,Accounts,59026.55
+EXP-00141,2024-09,Salaries & Wages,HR,2670265.28
+EXP-00142,2024-09,Fuel & Diesel,Operations,568364.88
+EXP-00143,2024-09,Spares & Consumables,Workshop,470497.15
+EXP-00144,2024-09,Transport & Logistics,Operations,344288.93
+EXP-00145,2024-09,Rent & Facilities,Accounts,232305.41
+EXP-00146,2024-09,Insurance,Accounts,170460.66
+EXP-00147,2024-09,Marketing & Business Dev,Sales,97033.88
+EXP-00148,2024-09,AMC & Third-Party Service,Maintenance,142548.31
+EXP-00149,2024-09,Utilities,Accounts,85534.01
+EXP-00150,2024-09,IT & Software,Accounts,61543.23
+EXP-00151,2024-10,Salaries & Wages,HR,2457535.01
+EXP-00152,2024-10,Fuel & Diesel,Operations,564475.87
+EXP-00153,2024-10,Spares & Consumables,Workshop,525300.64
+EXP-00154,2024-10,Transport & Logistics,Operations,262900.01
+EXP-00155,2024-10,Rent & Facilities,Accounts,243438.96
+EXP-00156,2024-10,Insurance,Accounts,172649.68
+EXP-00157,2024-10,Marketing & Business Dev,Sales,126524.72
+EXP-00158,2024-10,AMC & Third-Party Service,Maintenance,152453.35
+EXP-00159,2024-10,Utilities,Accounts,84399.22
+EXP-00160,2024-10,IT & Software,Accounts,71290.05
+EXP-00161,2024-11,Salaries & Wages,HR,2627088.67
+EXP-00162,2024-11,Fuel & Diesel,Operations,629223.19
+EXP-00163,2024-11,Spares & Consumables,Workshop,416882.39
+EXP-00164,2024-11,Transport & Logistics,Operations,301974.27
+EXP-00165,2024-11,Rent & Facilities,Accounts,243067.77
+EXP-00166,2024-11,Insurance,Accounts,179393.22
+EXP-00167,2024-11,Marketing & Business Dev,Sales,100860.23
+EXP-00168,2024-11,AMC & Third-Party Service,Maintenance,123571.83
+EXP-00169,2024-11,Utilities,Accounts,84075.24
+EXP-00170,2024-11,IT & Software,Accounts,60619.87
+EXP-00171,2024-12,Salaries & Wages,HR,2927721.71
+EXP-00172,2024-12,Fuel & Diesel,Operations,604163.53
+EXP-00173,2024-12,Spares & Consumables,Workshop,559968.9
+EXP-00174,2024-12,Transport & Logistics,Operations,337524.0
+EXP-00175,2024-12,Rent & Facilities,Accounts,260921.85
+EXP-00176,2024-12,Insurance,Accounts,188052.59
+EXP-00177,2024-12,Marketing & Business Dev,Sales,125409.72
+EXP-00178,2024-12,AMC & Third-Party Service,Maintenance,142943.38
+EXP-00179,2024-12,Utilities,Accounts,99678.05
+EXP-00180,2024-12,IT & Software,Accounts,68481.87
+EXP-00181,2025-01,Salaries & Wages,HR,2781718.34
+EXP-00182,2025-01,Fuel & Diesel,Operations,628838.19
+EXP-00183,2025-01,Spares & Consumables,Workshop,405195.48
+EXP-00184,2025-01,Transport & Logistics,Operations,339260.18
+EXP-00185,2025-01,Rent & Facilities,Accounts,268565.86
+EXP-00186,2025-01,Insurance,Accounts,200881.24
+EXP-00187,2025-01,Marketing & Business Dev,Sales,142933.16
+EXP-00188,2025-01,AMC & Third-Party Service,Maintenance,139878.18
+EXP-00189,2025-01,Utilities,Accounts,100527.84
+EXP-00190,2025-01,IT & Software,Accounts,77710.08
+EXP-00191,2025-02,Salaries & Wages,HR,3059369.11
+EXP-00192,2025-02,Fuel & Diesel,Operations,609955.16
+EXP-00193,2025-02,Spares & Consumables,Workshop,496788.97
+EXP-00194,2025-02,Transport & Logistics,Operations,420220.34
+EXP-00195,2025-02,Rent & Facilities,Accounts,278352.26
+EXP-00196,2025-02,Insurance,Accounts,206024.47
+EXP-00197,2025-02,Marketing & Business Dev,Sales,106370.93
+EXP-00198,2025-02,AMC & Third-Party Service,Maintenance,174465.68
+EXP-00199,2025-02,Utilities,Accounts,102593.41
+EXP-00200,2025-02,IT & Software,Accounts,79142.33
+EXP-00201,2025-03,Salaries & Wages,HR,2944219.64
+EXP-00202,2025-03,Fuel & Diesel,Operations,615819.07
+EXP-00203,2025-03,Spares & Consumables,Workshop,452195.96
+EXP-00204,2025-03,Transport & Logistics,Operations,379780.73
+EXP-00205,2025-03,Rent & Facilities,Accounts,273707.53
+EXP-00206,2025-03,Insurance,Accounts,202665.06
+EXP-00207,2025-03,Marketing & Business Dev,Sales,128562.54
+EXP-00208,2025-03,AMC & Third-Party Service,Maintenance,151199.96
+EXP-00209,2025-03,Utilities,Accounts,98654.23
+EXP-00210,2025-03,IT & Software,Accounts,71579.01
+EXP-00211,2025-04,Salaries & Wages,HR,2984395.51
+EXP-00212,2025-04,Fuel & Diesel,Operations,713920.38
+EXP-00213,2025-04,Spares & Consumables,Workshop,464756.16
+EXP-00214,2025-04,Transport & Logistics,Operations,367767.03
+EXP-00215,2025-04,Rent & Facilities,Accounts,286195.13
+EXP-00216,2025-04,Insurance,Accounts,203181.63
+EXP-00217,2025-04,Marketing & Business Dev,Sales,104082.45
+EXP-00218,2025-04,AMC & Third-Party Service,Maintenance,176692.26
+EXP-00219,2025-04,Utilities,Accounts,108167.91
+EXP-00220,2025-04,IT & Software,Accounts,78538.77
+EXP-00221,2025-05,Salaries & Wages,HR,2850999.44
+EXP-00222,2025-05,Fuel & Diesel,Operations,644904.97
+EXP-00223,2025-05,Spares & Consumables,Workshop,463547.14
+EXP-00224,2025-05,Transport & Logistics,Operations,407418.5
+EXP-00225,2025-05,Rent & Facilities,Accounts,262461.54
+EXP-00226,2025-05,Insurance,Accounts,203514.61
+EXP-00227,2025-05,Marketing & Business Dev,Sales,100751.03
+EXP-00228,2025-05,AMC & Third-Party Service,Maintenance,139465.67
+EXP-00229,2025-05,Utilities,Accounts,104169.44
+EXP-00230,2025-05,IT & Software,Accounts,77050.1
+EXP-00231,2025-06,Salaries & Wages,HR,2645490.06
+EXP-00232,2025-06,Fuel & Diesel,Operations,581852.33
+EXP-00233,2025-06,Spares & Consumables,Workshop,402063.56
+EXP-00234,2025-06,Transport & Logistics,Operations,370239.85
+EXP-00235,2025-06,Rent & Facilities,Accounts,266302.34
+EXP-00236,2025-06,Insurance,Accounts,186828.17
+EXP-00237,2025-06,Marketing & Business Dev,Sales,102074.69
+EXP-00238,2025-06,AMC & Third-Party Service,Maintenance,128988.7
+EXP-00239,2025-06,Utilities,Accounts,88927.34
+EXP-00240,2025-06,IT & Software,Accounts,63896.39
+EXP-00241,2025-07,Salaries & Wages,HR,2760314.95
+EXP-00242,2025-07,Fuel & Diesel,Operations,542968.84
+EXP-00243,2025-07,Spares & Consumables,Workshop,454558.62
+EXP-00244,2025-07,Transport & Logistics,Operations,299443.42
+EXP-00245,2025-07,Rent & Facilities,Accounts,249895.25
+EXP-00246,2025-07,Insurance,Accounts,183196.56
+EXP-00247,2025-07,Marketing & Business Dev,Sales,97510.98
+EXP-00248,2025-07,AMC & Third-Party Service,Maintenance,133778.63
+EXP-00249,2025-07,Utilities,Accounts,97153.93
+EXP-00250,2025-07,IT & Software,Accounts,73049.5
+EXP-00251,2025-08,Salaries & Wages,HR,2595781.41
+EXP-00252,2025-08,Fuel & Diesel,Operations,559365.59
+EXP-00253,2025-08,Spares & Consumables,Workshop,450000.87
+EXP-00254,2025-08,Transport & Logistics,Operations,321198.9
+EXP-00255,2025-08,Rent & Facilities,Accounts,248630.39
+EXP-00256,2025-08,Insurance,Accounts,175895.81
+EXP-00257,2025-08,Marketing & Business Dev,Sales,94363.32
+EXP-00258,2025-08,AMC & Third-Party Service,Maintenance,158451.53
+EXP-00259,2025-08,Utilities,Accounts,90521.18
+EXP-00260,2025-08,IT & Software,Accounts,60382.76
+EXP-00261,2025-09,Salaries & Wages,HR,2590541.01
+EXP-00262,2025-09,Fuel & Diesel,Operations,624913.9
+EXP-00263,2025-09,Spares & Consumables,Workshop,453022.55
+EXP-00264,2025-09,Transport & Logistics,Operations,286195.26
+EXP-00265,2025-09,Rent & Facilities,Accounts,237231.89
+EXP-00266,2025-09,Insurance,Accounts,178013.03
+EXP-00267,2025-09,Marketing & Business Dev,Sales,104061.69
+EXP-00268,2025-09,AMC & Third-Party Service,Maintenance,117966.79
+EXP-00269,2025-09,Utilities,Accounts,84897.53
+EXP-00270,2025-09,IT & Software,Accounts,67494.87
+EXP-00271,2025-10,Salaries & Wages,HR,2468847.08
+EXP-00272,2025-10,Fuel & Diesel,Operations,560090.73
+EXP-00273,2025-10,Spares & Consumables,Workshop,457136.37
+EXP-00274,2025-10,Transport & Logistics,Operations,293958.64
+EXP-00275,2025-10,Rent & Facilities,Accounts,244687.93
+EXP-00276,2025-10,Insurance,Accounts,170683.24
+EXP-00277,2025-10,Marketing & Business Dev,Sales,124645.47
+EXP-00278,2025-10,AMC & Third-Party Service,Maintenance,150341.45
+EXP-00279,2025-10,Utilities,Accounts,93739.46
+EXP-00280,2025-10,IT & Software,Accounts,65438.2
+EXP-00281,2025-11,Salaries & Wages,HR,2676863.13
+EXP-00282,2025-11,Fuel & Diesel,Operations,561045.8
+EXP-00283,2025-11,Spares & Consumables,Workshop,387172.39
+EXP-00284,2025-11,Transport & Logistics,Operations,328404.5
+EXP-00285,2025-11,Rent & Facilities,Accounts,246752.22
+EXP-00286,2025-11,Insurance,Accounts,187717.65
+EXP-00287,2025-11,Marketing & Business Dev,Sales,87858.5
+EXP-00288,2025-11,AMC & Third-Party Service,Maintenance,124175.55
+EXP-00289,2025-11,Utilities,Accounts,95409.81
+EXP-00290,2025-11,IT & Software,Accounts,73656.62
+EXP-00291,2025-12,Salaries & Wages,HR,2777107.99
+EXP-00292,2025-12,Fuel & Diesel,Operations,688981.97
+EXP-00293,2025-12,Spares & Consumables,Workshop,521976.31
+EXP-00294,2025-12,Transport & Logistics,Operations,375056.37
+EXP-00295,2025-12,Rent & Facilities,Accounts,261395.92
+EXP-00296,2025-12,Insurance,Accounts,190100.5
+EXP-00297,2025-12,Marketing & Business Dev,Sales,117135.78
+EXP-00298,2025-12,AMC & Third-Party Service,Maintenance,163356.07
+EXP-00299,2025-12,Utilities,Accounts,101844.04
+EXP-00300,2025-12,IT & Software,Accounts,75461.33
+EXP-00301,2026-01,Salaries & Wages,HR,2993472.39
+EXP-00302,2026-01,Fuel & Diesel,Operations,728004.7
+EXP-00303,2026-01,Spares & Consumables,Workshop,404727.51
+EXP-00304,2026-01,Transport & Logistics,Operations,291315.98
+EXP-00305,2026-01,Rent & Facilities,Accounts,266417.42
+EXP-00306,2026-01,Insurance,Accounts,189801.88
+EXP-00307,2026-01,Marketing & Business Dev,Sales,117825.77
+EXP-00308,2026-01,AMC & Third-Party Service,Maintenance,141857.05
+EXP-00309,2026-01,Utilities,Accounts,104762.36
+EXP-00310,2026-01,IT & Software,Accounts,66918.96
+EXP-00311,2026-02,Salaries & Wages,HR,3092018.35
+EXP-00312,2026-02,Fuel & Diesel,Operations,575539.41
+EXP-00313,2026-02,Spares & Consumables,Workshop,603309.19
+EXP-00314,2026-02,Transport & Logistics,Operations,345732.76
+EXP-00315,2026-02,Rent & Facilities,Accounts,274320.1
+EXP-00316,2026-02,Insurance,Accounts,200255.73
+EXP-00317,2026-02,Marketing & Business Dev,Sales,129679.2
+EXP-00318,2026-02,AMC & Third-Party Service,Maintenance,177984.01
+EXP-00319,2026-02,Utilities,Accounts,104336.27
+EXP-00320,2026-02,IT & Software,Accounts,69471.35
+EXP-00321,2026-03,Salaries & Wages,HR,2978244.31
+EXP-00322,2026-03,Fuel & Diesel,Operations,666993.99
+EXP-00323,2026-03,Spares & Consumables,Workshop,471295.92
+EXP-00324,2026-03,Transport & Logistics,Operations,424626.54
+EXP-00325,2026-03,Rent & Facilities,Accounts,284289.43
+EXP-00326,2026-03,Insurance,Accounts,208508.72
+EXP-00327,2026-03,Marketing & Business Dev,Sales,103844.32
+EXP-00328,2026-03,AMC & Third-Party Service,Maintenance,163501.94
+EXP-00329,2026-03,Utilities,Accounts,98209.0
+EXP-00330,2026-03,IT & Software,Accounts,72914.54
+EXP-00331,2026-04,Salaries & Wages,HR,3093350.73
+EXP-00332,2026-04,Fuel & Diesel,Operations,613181.72
+EXP-00333,2026-04,Spares & Consumables,Workshop,550734.71
+EXP-00334,2026-04,Transport & Logistics,Operations,329719.13
+EXP-00335,2026-04,Rent & Facilities,Accounts,282905.3
+EXP-00336,2026-04,Insurance,Accounts,197638.72
+EXP-00337,2026-04,Marketing & Business Dev,Sales,140192.22
+EXP-00338,2026-04,AMC & Third-Party Service,Maintenance,138830.49
+EXP-00339,2026-04,Utilities,Accounts,96923.76
+EXP-00340,2026-04,IT & Software,Accounts,77201.72
+EXP-00341,2026-05,Salaries & Wages,HR,2862821.93
+EXP-00342,2026-05,Fuel & Diesel,Operations,579620.38
+EXP-00343,2026-05,Spares & Consumables,Workshop,429344.13
+EXP-00344,2026-05,Transport & Logistics,Operations,356520.85
+EXP-00345,2026-05,Rent & Facilities,Accounts,267279.87
+EXP-00346,2026-05,Insurance,Accounts,203970.34
+EXP-00347,2026-05,Marketing & Business Dev,Sales,128523.39
+EXP-00348,2026-05,AMC & Third-Party Service,Maintenance,155528.11
+EXP-00349,2026-05,Utilities,Accounts,101201.55
+EXP-00350,2026-05,IT & Software,Accounts,68778.36
+EXP-00351,2026-06,Salaries & Wages,HR,2776863.96
+EXP-00352,2026-06,Fuel & Diesel,Operations,677199.86
+EXP-00353,2026-06,Spares & Consumables,Workshop,557283.26
+EXP-00354,2026-06,Transport & Logistics,Operations,296986.07
+EXP-00355,2026-06,Rent & Facilities,Accounts,257197.36
+EXP-00356,2026-06,Insurance,Accounts,194158.82
+EXP-00357,2026-06,Marketing & Business Dev,Sales,98261.11
+EXP-00358,2026-06,AMC & Third-Party Service,Maintenance,142726.51
+EXP-00359,2026-06,Utilities,Accounts,88887.16
+EXP-00360,2026-06,IT & Software,Accounts,74706.03

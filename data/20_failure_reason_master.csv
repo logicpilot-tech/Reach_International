@@ -1,0 +1,98 @@
+FailureReasonID,FailureCategory,RootCause,IsBreakdownRelated
+FR-0001,Battery/Electrical Fault,Ageing Component,Yes
+FR-0002,Battery/Electrical Fault,Contaminated Fluid/Fuel,Yes
+FR-0003,Battery/Electrical Fault,Lack of Preventive Maintenance,Yes
+FR-0004,Battery/Electrical Fault,Manufacturing Defect,Yes
+FR-0005,Battery/Electrical Fault,Normal Wear & Tear,Yes
+FR-0006,Battery/Electrical Fault,Operator Error,Yes
+FR-0007,Battery/Electrical Fault,Overloading Beyond Capacity,Yes
+FR-0008,Battery/Electrical Fault,Poor Site Conditions,Yes
+FR-0009,Brake Failure,Ageing Component,Yes
+FR-0010,Brake Failure,Contaminated Fluid/Fuel,Yes
+FR-0011,Brake Failure,Lack of Preventive Maintenance,Yes
+FR-0012,Brake Failure,Manufacturing Defect,Yes
+FR-0013,Brake Failure,Normal Wear & Tear,Yes
+FR-0014,Brake Failure,Operator Error,Yes
+FR-0015,Brake Failure,Overloading Beyond Capacity,Yes
+FR-0016,Brake Failure,Poor Site Conditions,Yes
+FR-0017,Control Panel Fault,Ageing Component,Yes
+FR-0018,Control Panel Fault,Contaminated Fluid/Fuel,Yes
+FR-0019,Control Panel Fault,Lack of Preventive Maintenance,Yes
+FR-0020,Control Panel Fault,Manufacturing Defect,Yes
+FR-0021,Control Panel Fault,Normal Wear & Tear,Yes
+FR-0022,Control Panel Fault,Operator Error,Yes
+FR-0023,Control Panel Fault,Overloading Beyond Capacity,Yes
+FR-0024,Control Panel Fault,Poor Site Conditions,Yes
+FR-0025,Cooling System Fault,Ageing Component,Yes
+FR-0026,Cooling System Fault,Contaminated Fluid/Fuel,Yes
+FR-0027,Cooling System Fault,Lack of Preventive Maintenance,Yes
+FR-0028,Cooling System Fault,Manufacturing Defect,Yes
+FR-0029,Cooling System Fault,Normal Wear & Tear,Yes
+FR-0030,Cooling System Fault,Operator Error,Yes
+FR-0031,Cooling System Fault,Overloading Beyond Capacity,Yes
+FR-0032,Cooling System Fault,Poor Site Conditions,Yes
+FR-0033,Engine Overheating,Ageing Component,Yes
+FR-0034,Engine Overheating,Contaminated Fluid/Fuel,Yes
+FR-0035,Engine Overheating,Lack of Preventive Maintenance,Yes
+FR-0036,Engine Overheating,Manufacturing Defect,Yes
+FR-0037,Engine Overheating,Normal Wear & Tear,Yes
+FR-0038,Engine Overheating,Operator Error,Yes
+FR-0039,Engine Overheating,Overloading Beyond Capacity,Yes
+FR-0040,Engine Overheating,Poor Site Conditions,Yes
+FR-0041,Fork/Boom Structural Wear,Ageing Component,Yes
+FR-0042,Fork/Boom Structural Wear,Contaminated Fluid/Fuel,Yes
+FR-0043,Fork/Boom Structural Wear,Lack of Preventive Maintenance,Yes
+FR-0044,Fork/Boom Structural Wear,Manufacturing Defect,Yes
+FR-0045,Fork/Boom Structural Wear,Normal Wear & Tear,Yes
+FR-0046,Fork/Boom Structural Wear,Operator Error,Yes
+FR-0047,Fork/Boom Structural Wear,Overloading Beyond Capacity,Yes
+FR-0048,Fork/Boom Structural Wear,Poor Site Conditions,Yes
+FR-0049,Fuel System Issue,Ageing Component,Yes
+FR-0050,Fuel System Issue,Contaminated Fluid/Fuel,Yes
+FR-0051,Fuel System Issue,Lack of Preventive Maintenance,Yes
+FR-0052,Fuel System Issue,Manufacturing Defect,Yes
+FR-0053,Fuel System Issue,Normal Wear & Tear,Yes
+FR-0054,Fuel System Issue,Operator Error,Yes
+FR-0055,Fuel System Issue,Overloading Beyond Capacity,Yes
+FR-0056,Fuel System Issue,Poor Site Conditions,Yes
+FR-0057,Hydraulic Leak,Ageing Component,Yes
+FR-0058,Hydraulic Leak,Contaminated Fluid/Fuel,Yes
+FR-0059,Hydraulic Leak,Lack of Preventive Maintenance,Yes
+FR-0060,Hydraulic Leak,Manufacturing Defect,Yes
+FR-0061,Hydraulic Leak,Normal Wear & Tear,Yes
+FR-0062,Hydraulic Leak,Operator Error,Yes
+FR-0063,Hydraulic Leak,Overloading Beyond Capacity,Yes
+FR-0064,Hydraulic Leak,Poor Site Conditions,Yes
+FR-0065,N/A - Scheduled,Scheduled Maintenance,No
+FR-0066,Operator-Induced Damage,Ageing Component,Yes
+FR-0067,Operator-Induced Damage,Contaminated Fluid/Fuel,Yes
+FR-0068,Operator-Induced Damage,Lack of Preventive Maintenance,Yes
+FR-0069,Operator-Induced Damage,Manufacturing Defect,Yes
+FR-0070,Operator-Induced Damage,Normal Wear & Tear,Yes
+FR-0071,Operator-Induced Damage,Operator Error,Yes
+FR-0072,Operator-Induced Damage,Overloading Beyond Capacity,Yes
+FR-0073,Operator-Induced Damage,Poor Site Conditions,Yes
+FR-0074,Sensor Malfunction,Ageing Component,Yes
+FR-0075,Sensor Malfunction,Contaminated Fluid/Fuel,Yes
+FR-0076,Sensor Malfunction,Lack of Preventive Maintenance,Yes
+FR-0077,Sensor Malfunction,Manufacturing Defect,Yes
+FR-0078,Sensor Malfunction,Normal Wear & Tear,Yes
+FR-0079,Sensor Malfunction,Operator Error,Yes
+FR-0080,Sensor Malfunction,Overloading Beyond Capacity,Yes
+FR-0081,Sensor Malfunction,Poor Site Conditions,Yes
+FR-0082,Tyre Damage,Ageing Component,Yes
+FR-0083,Tyre Damage,Contaminated Fluid/Fuel,Yes
+FR-0084,Tyre Damage,Lack of Preventive Maintenance,Yes
+FR-0085,Tyre Damage,Manufacturing Defect,Yes
+FR-0086,Tyre Damage,Normal Wear & Tear,Yes
+FR-0087,Tyre Damage,Operator Error,Yes
+FR-0088,Tyre Damage,Overloading Beyond Capacity,Yes
+FR-0089,Tyre Damage,Poor Site Conditions,Yes
+FR-0090,Wiring Fault,Ageing Component,Yes
+FR-0091,Wiring Fault,Contaminated Fluid/Fuel,Yes
+FR-0092,Wiring Fault,Lack of Preventive Maintenance,Yes
+FR-0093,Wiring Fault,Manufacturing Defect,Yes
+FR-0094,Wiring Fault,Normal Wear & Tear,Yes
+FR-0095,Wiring Fault,Operator Error,Yes
+FR-0096,Wiring Fault,Overloading Beyond Capacity,Yes
+FR-0097,Wiring Fault,Poor Site Conditions,Yes
